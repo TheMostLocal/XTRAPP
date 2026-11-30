@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-11-30T13:06:00.197Z",
+  "updatedAt": "2026-11-30T13:22:06.794Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -1765,7 +1765,7 @@
         ],
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPrice": 104.7188,
+        "lastPrice": 104.6953,
         "lastPriceSource": "github"
       },
       {
@@ -7521,7 +7521,7 @@
         ],
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "VLO-2026-10-16-runner-1792194396",
@@ -8666,7 +8666,7 @@
         ],
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "EOG-2026-10-16-runner-1792194396",
@@ -9061,7 +9061,7 @@
         ],
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "OXY-2026-10-16-runner-1792194396",
@@ -13412,7 +13412,7 @@
         ],
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "TEAM-2026-10-17-runner-1792203754",
@@ -16759,7 +16759,7 @@
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "ESTC-2026-10-26-runner-1793023818-opt",
@@ -19517,7 +19517,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "PFE-2026-10-29-runner-1793298852-opt",
@@ -20801,7 +20801,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "REGN-2026-11-02-runner-1793632279",
@@ -21297,7 +21297,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "VRTX-2026-11-02-runner-1793632279",
@@ -21772,7 +21772,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -22238,7 +22238,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -23075,7 +23075,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -23838,7 +23838,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -24280,7 +24280,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "NDAQ-2026-11-05-runner-1793891255",
@@ -25972,7 +25972,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_rolledForMomentum": 1,
         "_lastRollDate": "2026-11-30"
       },
@@ -26450,7 +26450,7 @@
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "EOG-2026-11-09-runner-1794236974-opt",
@@ -26940,7 +26940,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "optionValue": 5.15
       },
       {
@@ -27432,7 +27432,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "optionValue": 0.86
       },
       {
@@ -27891,7 +27891,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "PPG-2026-11-09-runner-1794236975",
@@ -28743,7 +28743,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "A-2026-11-11-runner-1794409756-opt",
@@ -29211,7 +29211,7 @@
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "optionValue": 20.4,
         "_exitSignal": {
           "reason": "horizon",
@@ -29675,7 +29675,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "optionValue": 10.4
       },
       {
@@ -30139,7 +30139,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "optionValue": 2.15
       },
       {
@@ -30480,7 +30480,7 @@
           }
         ],
         "entryReason": "blend",
-        "horizonDays": null,
+        "horizonDays": 25,
         "horizonType": "core",
         "minHoldDays": 15,
         "targetPrice": null,
@@ -30599,12 +30599,14 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
           "price": 106
-        }
+        },
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-11-30"
       },
       {
         "id": "XOM-2026-11-12-runner-1794496082-opt",
@@ -31898,7 +31900,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -33083,7 +33085,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -33344,7 +33346,7 @@
       },
       {
         "id": "CC=F-2026-11-17-runner-1794928086",
-        "pnl": -22.54,
+        "pnl": -12.38,
         "won": false,
         "fees": 0.42,
         "mode": "explore",
@@ -33555,14 +33557,14 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 5372,
+        "lastPrice": 5308,
         "peakPrice": 5007,
         "rationale": [
           "SWING · conf 0.82 · score 0.39. Triggers: crossAsset -1.00, momentum -0.34",
           "SHORT horizon (~10 sessions, min hold 2): research-driven alt trade (tactical) · exploratory size",
           "RESEARCH future/softs · composite -0.35 (drivers -0.58, supplyChain -0.09, news -0.57, seasonality +0.14) · 4 headline(s) · stop 12.0% / target 24.0% · size x0.34"
         ],
-        "returnPct": -2.72,
+        "returnPct": -1.49,
         "stopPrice": 5857.6,
         "updatedAt": "2026-11-17T15:08:06+00:00",
         "valuation": {
@@ -33723,7 +33725,7 @@
       },
       {
         "id": "HO=F-2026-11-17-runner-1794928086",
-        "pnl": 59.12,
+        "pnl": 60.83,
         "won": false,
         "fees": 0.38,
         "mode": "explore",
@@ -33954,14 +33956,14 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 3.706,
+        "lastPrice": 3.6971,
         "peakPrice": 3.6016,
         "rationale": [
           "SWING · conf 0.88 · score 0.38. Triggers: crossAsset -1.00, trend -0.59",
           "SHORT horizon (~10 sessions, min hold 2): research-driven alt trade (tactical)",
           "RESEARCH future/energy · composite -0.24 (drivers -0.42, supplyChain -0.23, news +0.11, seasonality -0.44) · 12 headline(s) · stop 12.0% / target 24.0% · size x0.30"
         ],
-        "returnPct": 7.7,
+        "returnPct": 7.92,
         "stopPrice": 4.497024,
         "updatedAt": "2026-11-17T15:08:06+00:00",
         "valuation": {
@@ -35060,7 +35062,7 @@
       {
         "id": "VALE-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": -45.32,
+        "pnl": -40.9,
         "won": false,
         "fees": 0.89,
         "mode": "explore",
@@ -35425,7 +35427,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "dividendCarry": 4.42
       },
       {
@@ -36140,12 +36142,12 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "MOS-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": -70.55,
+        "pnl": -69.21,
         "won": false,
         "fees": 0.53,
         "mode": "explore",
@@ -36502,7 +36504,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "dividendCarry": 1.34,
         "_exitSignal": {
           "reason": "horizon",
@@ -36513,7 +36515,7 @@
       {
         "id": "GC=F-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": 17.61,
+        "pnl": 19.78,
         "won": false,
         "fees": 0.96,
         "mode": "explore",
@@ -36717,14 +36719,14 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 3679.3999,
+        "lastPrice": 3675.2,
         "peakPrice": 3457.5,
         "rationale": [
           "SWING · conf 0.75 · score 0.23. Triggers: momentum -0.54, trend -0.44",
           "SHORT horizon (~10 sessions, min hold 2): research-driven alt trade (tactical)",
           "RESEARCH future/precious · composite -0.15 (drivers -0.09, supplyChain -0.47, news +0.12, seasonality -0.06) · 35 headline(s) · stop 8.6% / target 17.2% · size x0.60"
         ],
-        "returnPct": 0.92,
+        "returnPct": 1.03,
         "stopPrice": 4033.123634,
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "valuation": {
@@ -37590,7 +37592,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -39618,7 +39620,7 @@
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "_exitSignal": {
           "reason": "horizon",
           "date": "2026-11-30",
@@ -40246,7 +40248,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "ENPH-2026-11-24-runner-1795532767",
@@ -40567,7 +40569,7 @@
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "TEM-2026-11-25-runner-1795619282",
@@ -40877,7 +40879,7 @@
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "FIG-2026-11-25-runner-1795619284",
@@ -41182,7 +41184,7 @@
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
         "_runnerSynced": true,
-        "lastPriceSource": "finnhub"
+        "lastPriceSource": "github"
       },
       {
         "id": "NOW-2026-11-27-runner-1795792041",
@@ -41927,7 +41929,7 @@
       },
       {
         "date": "2026-11-30",
-        "value": 94276.85
+        "value": 94296.65
       }
     ],
     "transactions": [
@@ -46234,59 +46236,6 @@
       "voidedAt": "2026-10-18T17:25:48.509Z",
       "voidReason": "oversell: sold 2000 more than the ledger held",
       "cashReversed": -24490
-    },
-    {
-      "id": "txn:tx-1782171181419-e8595",
-      "ts": "2026-06-22T23:33:01.419Z",
-      "fee": 0,
-      "qty": 2000,
-      "date": "2026-06-22T23:33:01.419Z",
-      "type": "sell",
-      "price": 21.16,
-      "action": "sell",
-      "reason": "position-removed",
-      "shares": 2000,
-      "ticker": "SNK",
-      "entryId": "SNK-1781937967070-uogkm",
-      "proceeds": 42320
-    },
-    {
-      "id": "txn:tx-1782099038659-c4plw",
-      "ts": "2026-06-22T03:30:38.659Z",
-      "fee": 30,
-      "qty": 2000,
-      "cost": 31970,
-      "date": "2026-06-22T03:30:38.659Z",
-      "type": "buy",
-      "notes": "Good entry",
-      "price": 15.97,
-      "action": "buy",
-      "shares": 2000,
-      "ticker": "SNK",
-      "entryId": "SNK-1782099038647-jzvn1",
-      "proceeds": 0,
-      "entryDate": "2026-06-22T12:00:00.000Z",
-      "entryPrice": 15.97,
-      "realizedPL": 0
-    },
-    {
-      "id": "txn:tx-1782101366224-i4hsh",
-      "ts": "2026-06-22T04:09:26.224Z",
-      "fee": 30,
-      "qty": 100,
-      "cost": 27338,
-      "date": "2026-06-22T04:09:26.224Z",
-      "type": "buy",
-      "notes": "Good entry",
-      "price": 273.08,
-      "action": "buy",
-      "shares": 100,
-      "ticker": "AAPL",
-      "entryId": "AAPL-1782101366221-bvz3g",
-      "proceeds": 0,
-      "entryDate": "2025-12-30T12:00:00.000Z",
-      "entryPrice": 273.08,
-      "realizedPL": 0
     }
   ],
   "cashPosition": 94640,
