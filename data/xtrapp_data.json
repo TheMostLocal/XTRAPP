@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-10T14:49:18.823Z",
+  "updatedAt": "2026-12-10T15:04:18.829Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -50886,7 +50886,7 @@
       "peerRelativeStrength": 1.1126
     },
     "runnerJournalAt": "2026-12-10T14:35:42.251704+00:00",
-    "mirroredAt": "2026-12-10T14:47:19.426Z",
+    "mirroredAt": "2026-12-10T15:03:19.521Z",
     "learning": {
       "at": "2026-12-10T14:35:42Z",
       "flat": 2,
