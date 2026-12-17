@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-17T20:58:53.411Z",
+  "updatedAt": "2026-12-17T21:01:45.045Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -662,7 +662,9 @@
         "rolledForMomentum": 0,
         "signalsThatHelped": [],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.17,
+        "lastPriceSource": "github"
       },
       {
         "id": "CCJ-2026-06-22-1782098049708-1",
@@ -834,7 +836,9 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 67.89,
+        "lastPriceSource": "github"
       },
       {
         "id": "UPS-2026-06-22-1782098049710-2",
@@ -1010,7 +1014,9 @@
         "rolledForMomentum": 0,
         "signalsThatHelped": [],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 109.22,
+        "lastPriceSource": "github"
       },
       {
         "id": "BZFD-2026-06-22-1782098049711-3",
@@ -1192,7 +1198,9 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.5769,
+        "lastPriceSource": "github"
       },
       {
         "id": "NOC-2026-06-22-1782098049713-4",
@@ -1393,7 +1401,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 547.395,
+        "lastPriceSource": "github"
       },
       {
         "id": "PEG-2026-06-22-1782098049714-5",
@@ -1593,7 +1603,9 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 72.56,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZF=F-2026-06-21-1782018714968-1",
@@ -1762,7 +1774,9 @@
           "trend"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 104.4297,
+        "lastPriceSource": "github"
       },
       {
         "id": "FSLR-2026-06-21-1782018714970-2",
@@ -1956,7 +1970,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 146.22,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-06-21-1782018714971-3",
@@ -2161,7 +2177,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 27.28,
+        "lastPriceSource": "github"
       },
       {
         "id": "EU-2026-06-21-1782018714972-4",
@@ -2348,7 +2366,9 @@
           "trend"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.4128,
+        "lastPriceSource": "github"
       },
       {
         "id": "AAL-2026-06-21-1782018714974-5",
@@ -2537,7 +2557,9 @@
           "researchGrade"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 11.93,
+        "lastPriceSource": "github"
       },
       {
         "id": "UMC-2026-06-16-1781573221723-2",
@@ -2662,7 +2684,9 @@
           "trend"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 13.61,
+        "lastPriceSource": "github"
       },
       {
         "id": "DELL-2026-06-16-1781573221723-3",
@@ -2787,7 +2811,9 @@
           "peerGrade"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 346.58,
+        "lastPriceSource": "github"
       },
       {
         "id": "TOELY-2026-06-16-1781573221723-1",
@@ -3014,7 +3040,9 @@
           "trend"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 877.03728,
+        "lastPriceSource": "github"
       },
       {
         "id": "000725.SZ-2026-06-16-1781573221723-0",
@@ -3137,7 +3165,9 @@
           "momentum"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.648798585,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-06-16-1781573221723-4",
@@ -3262,7 +3292,9 @@
           "trend"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 840.84,
+        "lastPriceSource": "github"
       },
       {
         "id": "ARM-2026-06-18-1781751939570-2",
@@ -3441,7 +3473,9 @@
         "rolledForMomentum": 0,
         "signalsThatHelped": [],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 190.05,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-06-21-1782018714957-0",
@@ -3618,7 +3652,9 @@
           "meanReversion"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.735,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZR=F-2026-06-18-1781752006376-0",
@@ -3783,7 +3819,9 @@
         "rolledForMomentum": 0,
         "signalsThatHelped": [],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 19.25,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-06-20-1781975171800-0",
@@ -3958,7 +3996,9 @@
           "meanReversion"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.735,
+        "lastPriceSource": "github"
       },
       {
         "id": "INDO-2026-06-20-1781975171803-1",
@@ -4134,7 +4174,9 @@
           "meanReversion"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.56,
+        "lastPriceSource": "github"
       },
       {
         "id": "3231.TW-2026-06-20-1781975171804-2",
@@ -4319,7 +4361,9 @@
           "crossAsset"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 4.31802371,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-06-20-1781975171805-3",
@@ -4532,7 +4576,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 27.28,
+        "lastPriceSource": "github"
       },
       {
         "id": "000660.KS-2026-06-20-1781975171806-4",
@@ -4737,7 +4783,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 877.03728,
+        "lastPriceSource": "github"
       },
       {
         "id": "TSM-2026-06-20-1781975171807-5",
@@ -4951,7 +4999,9 @@
           "supplyChain"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 356.11,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-06-18-1781751939570-0",
@@ -5153,7 +5203,9 @@
           "trendEngine"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 840.84,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZR=F-2026-06-18-1781751939570-1",
@@ -5320,7 +5372,9 @@
           "crossAsset"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 19.25,
+        "lastPriceSource": "github"
       },
       {
         "id": "LNVGY-2026-06-16-1781573221723-5",
@@ -5443,7 +5497,9 @@
           "peerGrade"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 49.44,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-10-14-1792013920056-4",
@@ -5559,7 +5615,7 @@
         "direction": "short",
         "entryDate": "2026-10-14",
         "exitPrice": 1.63,
-        "lastPrice": 1.63,
+        "lastPrice": 1.735,
         "peakPrice": 1.25,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 30)",
@@ -5731,7 +5787,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "regimeCallCorrect": false,
@@ -5785,7 +5841,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 61.41,
+        "lastPrice": 49.135,
         "rationale": [
           "Fundamentals: Solid fundamentals; watch the weakest step below. (conviction 68)",
           "Research grade B (70/100 percentile)",
@@ -5942,7 +5998,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "regimeCallCorrect": false,
@@ -6375,7 +6431,7 @@
         "direction": "short",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 0.2029,
+        "lastPrice": 2.7857,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 13)",
           "Research grade C- (32/100 percentile)",
@@ -6532,7 +6588,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "regimeCallCorrect": false,
@@ -6588,7 +6644,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 430,
+        "lastPrice": 356.11,
         "rationale": [
           "Fundamentals: High-quality business at a defensible price. (conviction 75)",
           "Research grade A- (80/100 percentile)",
@@ -6749,7 +6805,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "regimeCallCorrect": false,
@@ -6934,7 +6990,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": 16.415,
-        "lastPrice": 16.415,
+        "lastPrice": 13.61,
         "peakPrice": 21.43,
         "rationale": [
           "Fundamentals: High-quality business at a defensible price. (conviction 75)",
@@ -7116,7 +7172,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "regimeCallCorrect": false,
@@ -7371,7 +7427,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 393.970001,
         "fxAtEntry": 1,
-        "lastPrice": 393.970001,
+        "lastPrice": 352.17,
         "peakPrice": 478.07,
         "rationale": [
           "SWING · conf 0.88 · score 0.50. Triggers: trend +1.00, momentum +0.92, peerGrade +0.62, optionsMarket +0.50, health +0.46, fundamentals +0.39"
@@ -7486,7 +7542,8 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "VLO-2026-10-16-runner-1792194396",
@@ -7733,7 +7790,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 368.399994,
         "fxAtEntry": 1,
-        "lastPrice": 368.399994,
+        "lastPrice": 347.945,
         "peakPrice": 444.71,
         "rationale": [
           "SWING · conf 0.87 · score 0.48. Triggers: momentum +0.86, trend +0.84, peerGrade +0.66, optionsMarket +0.50, health +0.41, fundamentals +0.40"
@@ -7848,7 +7905,8 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PSX-2026-10-16-runner-1792194396",
@@ -8112,7 +8170,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 262.48999,
         "fxAtEntry": 1,
-        "lastPrice": 262.48999,
+        "lastPrice": 241.63,
         "peakPrice": 293.17,
         "rationale": [
           "SWING · conf 0.85 · score 0.43. Triggers: momentum +0.83, trend +0.70, peerGrade +0.50, optionsMarket +0.50, pattern +0.48, health +0.42, fundamentals +0.40"
@@ -8233,7 +8291,8 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHEL-2026-10-16-runner-1792194396",
@@ -8502,7 +8561,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 98.86,
         "fxAtEntry": 1,
-        "lastPrice": 98.86,
+        "lastPrice": 92.25,
         "peakPrice": 108.64,
         "rationale": [
           "CORE · conf 0.85 · score 0.43. Triggers: peerGrade +0.96, pattern +0.53, momentum +0.51, optionsMarket +0.50, researchGrade +0.48, fundamentals +0.42, trend +0.42, health +0.39"
@@ -8628,7 +8687,8 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "EOG-2026-10-16-runner-1792194396",
@@ -8906,7 +8966,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 147.835007,
         "fxAtEntry": 1,
-        "lastPrice": 147.835007,
+        "lastPrice": 138.17,
         "peakPrice": 165.215,
         "rationale": [
           "CORE · conf 0.83 · score 0.40. Triggers: peerGrade +0.92, pattern +0.92, optionsMarket +0.50, researchGrade +0.48, fundamentals +0.47, health +0.45"
@@ -9022,7 +9082,8 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "OXY-2026-10-16-runner-1792194396",
@@ -9307,7 +9368,7 @@
         "entryDate": "2026-10-16",
         "exitPrice": 56.625,
         "fxAtEntry": 1,
-        "lastPrice": 56.625,
+        "lastPrice": 49.135,
         "peakPrice": 64.6401,
         "rationale": [
           "CORE · conf 0.88 · score 0.39. Triggers: pattern +0.99, peerGrade +0.80, optionsMarket +0.50, health +0.44, fundamentals +0.42, researchGrade +0.39"
@@ -9423,7 +9484,8 @@
           "researchGrade"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ACN-2026-10-17-runner-1792195684",
@@ -9677,7 +9739,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 232.82,
         "fxAtEntry": 1,
-        "lastPrice": 232.82,
+        "lastPrice": 215.22,
         "peakPrice": 270.755,
         "rationale": [
           "CORE · conf 0.80 · score 0.43. Triggers: momentum +0.94, trend +0.90, peerGrade +0.72, optionsMarket +0.50, fundamentals +0.34, researchGrade +0.34, health +0.34"
@@ -9797,7 +9859,8 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "COP-2026-10-17-runner-1792195684",
@@ -10077,7 +10140,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 135.755,
         "fxAtEntry": 1,
-        "lastPrice": 135.755,
+        "lastPrice": 127.09,
         "peakPrice": 153.52,
         "rationale": [
           "CORE · conf 0.83 · score 0.40. Triggers: peerGrade +0.84, momentum +0.61, optionsMarket +0.50, pattern +0.48, researchGrade +0.41, trend +0.40, fundamentals +0.39, health +0.37"
@@ -10213,7 +10276,8 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NEM-2026-10-17-runner-1792195684",
@@ -10463,7 +10527,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 112.98,
         "fxAtEntry": 1,
-        "lastPrice": 112.98,
+        "lastPrice": 104.49,
         "peakPrice": 126.535,
         "rationale": [
           "CORE · conf 0.89 · score 0.40. Triggers: momentum +0.70, peerGrade +0.61, optionsMarket +0.50, fundamentals +0.46, researchGrade +0.46, health +0.44, crossAsset +0.42"
@@ -10582,7 +10646,8 @@
           "crossAsset"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CVX-2026-10-17-runner-1792195684",
@@ -10864,7 +10929,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 207.945,
         "fxAtEntry": 1,
-        "lastPrice": 207.945,
+        "lastPrice": 196.68,
         "peakPrice": 235.38,
         "rationale": [
           "CORE · conf 0.83 · score 0.39. Triggers: peerGrade +0.88, optionsIV +0.50, optionsMarket +0.50, pattern +0.48, momentum +0.47, researchGrade +0.42, fundamentals +0.38, health +0.34"
@@ -11001,7 +11066,8 @@
           "health"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "META-2026-10-17-runner-1792195684",
@@ -11253,7 +11319,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 639.61,
         "fxAtEntry": 1,
-        "lastPrice": 639.61,
+        "lastPrice": 703.82,
         "peakPrice": 709.325,
         "rationale": [
           "CORE · conf 0.80 · score 0.35. Triggers: trend +0.59, optionsIV +0.50, optionsMarket +0.50, health +0.48, fundamentals +0.45, momentum +0.40, peerGrade +0.37"
@@ -11373,7 +11439,8 @@
           "peerGrade"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHOP-2026-10-17-runner-1792195684",
@@ -11542,7 +11609,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 154.49,
         "fxAtEntry": 1,
-        "lastPrice": 154.49,
+        "lastPrice": 166.14,
         "peakPrice": 176.84,
         "rationale": [
           "SWING · conf 0.74 · score 0.34. Triggers: trend +0.93, momentum +0.87, optionsMarket +0.50, health +0.41, fundamentals +0.35"
@@ -11652,7 +11719,8 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PLTR-2026-10-17-runner-1792203754",
@@ -11904,7 +11972,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 165.67,
         "fxAtEntry": 1,
-        "lastPrice": 165.67,
+        "lastPrice": 195.38,
         "peakPrice": 200.135,
         "rationale": [
           "CORE · conf 0.80 · score 0.36. Triggers: momentum +0.91, trend +0.62, peerGrade +0.50, optionsMarket +0.50, health +0.38, fundamentals +0.33"
@@ -12019,7 +12087,8 @@
           "fundamentals"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MSFT-2026-10-17-runner-1792203754",
@@ -12290,7 +12359,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 520.78,
         "fxAtEntry": 1,
-        "lastPrice": 520.78,
+        "lastPrice": 438.78,
         "peakPrice": 558.69,
         "rationale": [
           "CORE · conf 0.81 · score 0.35. Triggers: momentum +0.80, peerGrade +0.67, optionsIV +0.50, optionsMarket +0.50, fundamentals +0.38, trend +0.38, health +0.38, pattern +0.36"
@@ -12418,7 +12487,8 @@
           "pattern"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SSNLF-2026-10-17-runner-1792203754",
@@ -12668,7 +12738,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 65.209999,
         "fxAtEntry": 1,
-        "lastPrice": 65.209999,
+        "lastPrice": 65.21,
         "peakPrice": 65.21,
         "rationale": [
           "CORE · conf 0.72 · score 0.33. Triggers: peerGrade +0.83, researchGrade +0.80, health +0.66, fundamentals +0.63, optionsMarket +0.50"
@@ -12778,7 +12848,8 @@
           "optionsMarket"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-10-17-runner-1792203754",
@@ -13011,7 +13082,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 803.12,
         "fxAtEntry": 1,
-        "lastPrice": 803.12,
+        "lastPrice": 840.84,
         "peakPrice": 980.46,
         "rationale": [
           "CORE · conf 0.73 · score 0.33. Triggers: peerGrade +0.80, health +0.60, researchGrade +0.57, fundamentals +0.56, optionsMarket +0.50"
@@ -13121,7 +13192,8 @@
           "optionsMarket"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "GME-2026-10-17-runner-1792203754",
@@ -13257,7 +13329,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 24.665,
         "fxAtEntry": 1,
-        "lastPrice": 24.665,
+        "lastPrice": 21.175,
         "peakPrice": 26.81,
         "rationale": [
           "SWING · conf 0.62 · score 0.30. Triggers: trend +1.00, pattern +0.83, momentum +0.69, optionsMarket +0.50"
@@ -13361,7 +13433,8 @@
           "optionsMarket"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TEAM-2026-10-17-runner-1792203754",
@@ -13549,7 +13622,7 @@
         "entryDate": "2026-10-17",
         "exitPrice": 205.565,
         "fxAtEntry": 1,
-        "lastPrice": 205.565,
+        "lastPrice": 128.21,
         "peakPrice": 226.32,
         "rationale": [
           "SWING · conf 0.67 · score 0.29. Triggers: trend +1.00, pattern +1.00, momentum +1.00, optionsMarket +0.50"
@@ -13656,7 +13729,8 @@
           "optionsMarket"
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-10-09-1791533157298-0",
@@ -13715,7 +13789,7 @@
         "direction": "long",
         "entryDate": "2026-10-09",
         "exitPrice": null,
-        "lastPrice": 27.79,
+        "lastPrice": 27.28,
         "rationale": [
           "Fundamentals: Mixed - strengths offset by real weaknesses; price discipline matters. (conviction 56)",
           "Research grade B- (59/100 percentile)",
@@ -13934,7 +14008,7 @@
         "direction": "short",
         "entryDate": "2026-10-09",
         "exitPrice": null,
-        "lastPrice": 2.13,
+        "lastPrice": 2.505,
         "rationale": [
           "Fundamentals: Mixed - strengths offset by real weaknesses; price discipline matters. (conviction 47)",
           "Research grade C- (34/100 percentile)",
@@ -14148,7 +14222,7 @@
         "direction": "short",
         "entryDate": "2026-10-09",
         "exitPrice": null,
-        "lastPrice": 205.28,
+        "lastPrice": 205.49,
         "rationale": [
           "Fundamentals: Weak fundamentals for an institutional-scale name - caution. (conviction 41)",
           "Research grade C- (31/100 percentile)",
@@ -14306,7 +14380,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "regimeCallCorrect": false,
         "leveragedEtfMultiplier": null,
         "_fromRepo": true,
@@ -14367,7 +14441,7 @@
         "direction": "short",
         "entryDate": "2026-10-09",
         "exitPrice": null,
-        "lastPrice": 103.53,
+        "lastPrice": 139.94,
         "rationale": [
           "Fundamentals: Weak fundamentals for an institutional-scale name - caution. (conviction 38)",
           "Research grade C- (37/100 percentile)",
@@ -14726,7 +14800,7 @@
         "direction": "short",
         "entryDate": "2026-10-09",
         "exitPrice": 1.25,
-        "lastPrice": 1.25,
+        "lastPrice": 1.36,
         "peakPrice": 1.055,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 44)",
@@ -14897,7 +14971,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "regimeCallCorrect": false,
         "leveragedEtfMultiplier": null,
         "_fromRepo": true,
@@ -14985,7 +15059,7 @@
         "direction": "short",
         "entryDate": "2026-10-09",
         "exitPrice": 0.2381,
-        "lastPrice": 0.2381,
+        "lastPrice": 2.7857,
         "peakPrice": 0.1949,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 42)",
@@ -15158,7 +15232,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "regimeCallCorrect": false,
         "leveragedEtfMultiplier": null,
         "_fromRepo": true,
@@ -15373,7 +15447,7 @@
         "entryDate": "2026-10-23",
         "exitPrice": 183.74,
         "fxAtEntry": 1,
-        "lastPrice": 183.74,
+        "lastPrice": 149.93,
         "peakPrice": 186.64,
         "rationale": [
           "SWING · conf 0.80 · score 0.35. Triggers: peerGrade +0.70, catalyst +0.50, pattern +0.48, momentum +0.39, trend +0.35, researchGrade +0.33",
@@ -15536,7 +15610,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BP-2026-10-23-runner-1792775954",
@@ -15754,7 +15829,7 @@
         "entryDate": "2026-10-23",
         "exitPrice": 47.6,
         "fxAtEntry": 1,
-        "lastPrice": 47.6,
+        "lastPrice": 41.315,
         "peakPrice": 51.3,
         "rationale": [
           "SWING · conf 0.78 · score 0.31. Triggers: pattern +0.48, peerGrade +0.48, trend +0.47, momentum +0.40, catalyst +0.38",
@@ -15899,7 +15974,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DVN-2026-10-23-runner-1792775954",
@@ -16165,7 +16241,7 @@
         "entryDate": "2026-10-23",
         "exitPrice": 45.19,
         "fxAtEntry": 1,
-        "lastPrice": 45.19,
+        "lastPrice": 39.735,
         "peakPrice": 52.245,
         "rationale": [
           "SWING · conf 0.83 · score 0.30. Triggers: pattern +1.00, peerGrade +0.56",
@@ -16295,7 +16371,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AMGN-2026-10-26-runner-1793023818-opt",
@@ -16524,7 +16601,7 @@
           "employees": 31500,
           "fromPeakPct": 0
         },
-        "lastPrice": 471.665,
+        "lastPrice": 471.82,
         "peakPrice": 471.665,
         "rationale": [
           "SWING · conf 0.78 · score 0.32. Triggers: peerGrade +0.77, catalyst +0.50, momentum +0.46",
@@ -16707,7 +16784,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "ESTC-2026-10-26-runner-1793023818-opt",
@@ -16949,7 +17027,7 @@
           "employees": 4019,
           "fromPeakPct": 0
         },
-        "lastPrice": 91.85,
+        "lastPrice": 77.04,
         "peakPrice": 106.71,
         "rationale": [
           "SWING · conf 0.69 · score 0.30. Triggers: momentum +0.96, pattern +0.85, trend +0.68, catalyst +0.45, fundamentals +0.34, health +0.34",
@@ -17150,7 +17228,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "OKE-2026-10-26-runner-1793023818-opt",
@@ -17426,7 +17505,7 @@
           "employees": 6326,
           "fromPeakPct": 0
         },
-        "lastPrice": 88.24,
+        "lastPrice": 88.2,
         "peakPrice": 97.145,
         "rationale": [
           "SWING · conf 0.76 · score 0.28. Triggers: crossAsset +1.00, pattern +0.72, fundamentals +0.35",
@@ -17611,7 +17690,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NVDA-2026-10-26-runner-1793023818-opt",
@@ -17895,7 +17975,7 @@
           "employees": 42000,
           "fromPeakPct": 0
         },
-        "lastPrice": 190.414993,
+        "lastPrice": 137.9,
         "peakPrice": 217.98,
         "rationale": [
           "SWING · conf 0.68 · score 0.28. Triggers: peerGrade +0.75, health +0.52, fundamentals +0.48, catalyst +0.45, researchGrade +0.39",
@@ -18090,7 +18170,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PBRG-2026-10-28-runner-1793212117",
@@ -18461,7 +18542,7 @@
         "exitPrice": 728,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 728,
+        "lastPrice": 623.28,
         "peakPrice": 961.86,
         "rationale": [
           "SWING · conf 0.93 · score 0.49. Triggers: momentum +1.00, pattern +0.60, crossAsset +0.58, trend +0.54",
@@ -18628,7 +18709,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TSM-2026-10-29-runner-1793298852-opt",
@@ -18842,7 +18924,7 @@
           "employees": 76907,
           "fromPeakPct": 0
         },
-        "lastPrice": 379.755,
+        "lastPrice": 356.11,
         "peakPrice": 430.735,
         "rationale": [
           "SWING · conf 0.80 · score 0.36. Triggers: peerGrade +0.84, researchGrade +0.63, health +0.60, fundamentals +0.56",
@@ -19031,7 +19113,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "A-2026-10-29-runner-1793298852-opt",
@@ -19277,7 +19360,7 @@
           "employees": 18100,
           "fromPeakPct": 0
         },
-        "lastPrice": 176.13,
+        "lastPrice": 184.685,
         "peakPrice": 180.26,
         "rationale": [
           "SWING · conf 0.84 · score 0.33. Triggers: momentum +0.73, crossAsset +0.58, trend +0.52",
@@ -19459,7 +19542,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PFE-2026-10-29-runner-1793298852-opt",
@@ -19620,7 +19704,7 @@
           "employees": 75000,
           "fromPeakPct": -18.83
         },
-        "lastPrice": 30.53,
+        "lastPrice": 25.985,
         "peakPrice": 30.565,
         "rationale": [
           "SWING · conf 0.83 · score 0.30. Triggers: peerGrade +0.82, crossAsset +0.58, catalyst +0.50, momentum +0.50, pattern +0.48",
@@ -19813,7 +19897,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "XOM-2026-11-02-runner-1793632279-opt",
@@ -20038,7 +20123,7 @@
           "employees": 57900,
           "fromPeakPct": -22.8
         },
-        "lastPrice": 164.59,
+        "lastPrice": 149.93,
         "optionNet": -2.1,
         "peakPrice": 183.44,
         "rationale": [
@@ -20261,11 +20346,12 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "LLY-2026-11-02-runner-1793632279",
-        "pnl": -253.08,
+        "pnl": -261.74,
         "won": false,
         "fees": 2.2,
         "mode": "explore",
@@ -20543,13 +20629,13 @@
           "employees": 50000,
           "fromPeakPct": 0
         },
-        "lastPrice": 1328.715,
+        "lastPrice": 1325.94,
         "peakPrice": 1466.155,
         "rationale": [
           "SWING · conf 0.75 · score 0.34. Triggers: peerGrade +0.86, trend +0.72, momentum +0.66, pattern +0.48, health +0.40, fundamentals +0.35",
           "MEDIUM horizon (~40 sessions, min hold 5): conf 0.75 on slow signals (lean 0.64); steered long→medium (book 54% long vs 25% target)"
         ],
-        "returnPct": 0,
+        "returnPct": -5.95,
         "stopPrice": 1240.6328,
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "components": {
@@ -20743,11 +20829,17 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 1325.94
+        }
       },
       {
         "id": "REGN-2026-11-02-runner-1793632279",
-        "pnl": 301.17,
+        "pnl": 274.8,
         "won": false,
         "fees": 2.09,
         "mode": "explore",
@@ -21043,13 +21135,13 @@
           "employees": 15410,
           "fromPeakPct": 0
         },
-        "lastPrice": 1028.11,
+        "lastPrice": 1022.06,
         "peakPrice": 1066.48,
         "rationale": [
           "SWING · conf 0.68 · score 0.28. Triggers: pattern +1.00, peerGrade +0.83, momentum +0.58, health +0.54, fundamentals +0.48",
           "MEDIUM horizon (~40 sessions, min hold 5): conf 0.68 on slow signals (lean 0.60); steered long→medium (book 52% long vs 25% target)"
         ],
-        "returnPct": 0,
+        "returnPct": 6.57,
         "stopPrice": 843.9288,
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "components": {
@@ -21111,7 +21203,7 @@
           }
         ],
         "entryReason": "blend",
-        "horizonDays": 40,
+        "horizonDays": 61,
         "horizonType": "swing",
         "minHoldDays": 5,
         "targetPrice": 1198.7625,
@@ -21239,11 +21331,14 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-12-17"
       },
       {
         "id": "VRTX-2026-11-02-runner-1793632279",
-        "pnl": -172.38,
+        "pnl": -173.1,
         "won": false,
         "fees": 1.39,
         "mode": "explore",
@@ -21530,13 +21625,13 @@
           "employees": 6400,
           "fromPeakPct": 0
         },
-        "lastPrice": 527.645,
+        "lastPrice": 527.5,
         "peakPrice": 571.15,
         "rationale": [
           "CORE · conf 0.75 · score 0.28. Triggers: pattern +1.00, peerGrade +0.70, momentum +0.51, health +0.38, fundamentals +0.36",
           "LONG horizon (~180 sessions, min hold 15): conf 0.75 on slow signals (lean 0.81) · earnings 2026-11-02 (0d, beat rate 0.5)"
         ],
-        "returnPct": 0,
+        "returnPct": -6.21,
         "stopPrice": 421.83,
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "components": {
@@ -21714,11 +21809,17 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 527.5
+        }
       },
       {
         "id": "NUE-2026-11-03-runner-1793718445",
-        "pnl": -304.63,
+        "pnl": -297.73,
         "won": false,
         "fees": 1.77,
         "mode": "explore",
@@ -21985,13 +22086,13 @@
           "employees": 33000,
           "fromPeakPct": 0
         },
-        "lastPrice": 253.1,
+        "lastPrice": 253.64,
         "peakPrice": 276.94,
         "rationale": [
           "CORE · conf 0.80 · score 0.35. Triggers: crossAsset +0.91, health +0.50, pattern +0.48, fundamentals +0.44, trend +0.34, peerGrade +0.33",
           "LONG horizon (~180 sessions, min hold 15): conf 0.80 on slow signals (lean 0.83) · earnings 2027-01-25 (83d, beat rate 0.75)"
         ],
-        "returnPct": 0,
+        "returnPct": -8.41,
         "stopPrice": 207.705,
         "updatedAt": "2026-11-03T15:07:25+00:00",
         "components": {
@@ -22175,7 +22276,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 253.64
+        }
       },
       {
         "id": "SQQQ-2026-11-04-runner-1793805126",
@@ -22382,7 +22489,7 @@
         "exitPrice": 45.895,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 45.895,
+        "lastPrice": 41.88,
         "peakPrice": 49.095,
         "rationale": [
           "CORE · conf 0.87 · score 0.43. Triggers: trend +0.59, fundamentals +0.50, health +0.50, momentum +0.34",
@@ -22543,11 +22650,12 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AMGN-2026-11-05-runner-1793891255",
-        "pnl": -92.82,
+        "pnl": -84.46,
         "won": false,
         "fees": 2.18,
         "mode": "explore",
@@ -22812,13 +22920,13 @@
           "employees": 31500,
           "fromPeakPct": 0
         },
-        "lastPrice": 470.9,
+        "lastPrice": 471.82,
         "peakPrice": 487.18,
         "rationale": [
           "CORE · conf 0.80 · score 0.42. Triggers: crossAsset +1.00, peerGrade +0.96, trend +0.53, optionsIV +0.50, momentum +0.50",
           "LONG horizon (~180 sessions, min hold 15): conf 0.80 on slow signals (lean 0.57) · earnings 2027-02-02 (89d, beat rate 1.0)"
         ],
-        "returnPct": 0,
+        "returnPct": -1.93,
         "stopPrice": 360.84,
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "components": {
@@ -23008,7 +23116,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 471.82
+        }
       },
       {
         "id": "ZSL-2026-11-05-runner-1793891255",
@@ -23168,7 +23282,7 @@
           "employees": 957,
           "fromPeakPct": 0
         },
-        "lastPrice": 39.9,
+        "lastPrice": 46.57,
         "peakPrice": 39.9,
         "rationale": [
           "SWING · conf 0.71 · score 0.41. Triggers: trend +1.00, crossAsset +1.00, momentum +0.72",
@@ -23325,11 +23439,12 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AZN-2026-11-05-runner-1793891255",
-        "pnl": -353.33,
+        "pnl": -354.57,
         "won": false,
         "fees": 2.16,
         "mode": "explore",
@@ -23581,13 +23696,13 @@
           "employees": 96100,
           "fromPeakPct": 0
         },
-        "lastPrice": 175.855,
+        "lastPrice": 175.8,
         "peakPrice": 192.2,
         "rationale": [
           "CORE · conf 0.78 · score 0.40. Triggers: crossAsset +1.00, peerGrade +0.94, trend +0.58, momentum +0.48, health +0.33",
           "LONG horizon (~180 sessions, min hold 15): conf 0.78 on slow signals (lean 0.62) · earnings 2027-02-09 (96d, beat rate 0.75)"
         ],
-        "returnPct": 0,
+        "returnPct": -8.22,
         "stopPrice": 143.6513,
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "components": {
@@ -23766,11 +23881,17 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 175.8
+        }
       },
       {
         "id": "IDXX-2026-11-05-runner-1793891255",
-        "pnl": 78.83,
+        "pnl": 77.48,
         "won": false,
         "fees": 2.03,
         "mode": "explore",
@@ -24022,13 +24143,13 @@
           "employees": 11000,
           "fromPeakPct": 0
         },
-        "lastPrice": 706.64,
+        "lastPrice": 706.41,
         "peakPrice": 726.78,
         "rationale": [
           "SWING · conf 0.69 · score 0.33. Triggers: trend +1.00, crossAsset +1.00, peerGrade +0.51, momentum +0.50",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.43) · earnings 2027-02-01 (88d, beat rate 1.0)"
         ],
-        "returnPct": 0,
+        "returnPct": 1.91,
         "stopPrice": 610.016,
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "components": {
@@ -24086,7 +24207,7 @@
           }
         ],
         "entryReason": "blend",
-        "horizonDays": 40,
+        "horizonDays": 58,
         "horizonType": "swing",
         "minHoldDays": 5,
         "targetPrice": 866.5,
@@ -24203,7 +24324,10 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-12-17"
       },
       {
         "id": "NDAQ-2026-11-05-runner-1793891255",
@@ -24435,7 +24559,7 @@
           "employees": 9593,
           "fromPeakPct": 0
         },
-        "lastPrice": 110.25,
+        "lastPrice": 110.86,
         "peakPrice": 110.28,
         "rationale": [
           "SWING · conf 0.65 · score 0.28. Triggers: pattern +1.00, crossAsset +0.81, trend +0.55, momentum +0.44, health +0.34",
@@ -24614,7 +24738,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DIS-2026-11-05-runner-1793891255-opt",
@@ -24858,7 +24983,7 @@
           "employees": 231000,
           "fromPeakPct": -0.86
         },
-        "lastPrice": 119.5,
+        "lastPrice": 126.15,
         "peakPrice": 119.855,
         "rationale": [
           "SWING · conf 0.70 · score 0.24. Triggers: pattern +0.82, crossAsset +0.81, catalyst +0.50, trend +0.43, momentum +0.39",
@@ -25049,7 +25174,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SPXS-2026-11-06-runner-1793977764",
@@ -25275,7 +25401,7 @@
         "exitPrice": 28.13,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 28.13,
+        "lastPrice": 28.76,
         "peakPrice": 28.25,
         "rationale": [
           "CORE · conf 0.67 · score 0.28. Triggers: pattern +0.80, trend +0.52, fundamentals +0.45, health +0.45, momentum +0.45",
@@ -25444,11 +25570,12 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PG-2026-11-06-runner-1793977764",
-        "pnl": 149.37,
+        "pnl": 147.43,
         "won": false,
         "fees": 2,
         "mode": "explore",
@@ -25715,13 +25842,13 @@
           "employees": 104000,
           "fromPeakPct": -4.59
         },
-        "lastPrice": 171.64,
+        "lastPrice": 171.56,
         "peakPrice": 177.52,
         "rationale": [
           "CORE · conf 0.69 · score 0.23. Triggers: pattern +0.82, peerGrade +0.73, trend +0.45, momentum +0.41",
           "LONG horizon (~180 sessions, min hold 15): conf 0.69 on slow signals (lean 0.65) · earnings 2027-01-21 (76d, beat rate 1.0)"
         ],
-        "returnPct": 0,
+        "returnPct": 3.68,
         "stopPrice": 124.1063,
         "updatedAt": "2026-11-06T15:09:24+00:00",
         "components": {
@@ -25779,7 +25906,7 @@
           }
         ],
         "entryReason": "pattern-nudge",
-        "horizonDays": null,
+        "horizonDays": 48,
         "horizonType": "core",
         "minHoldDays": 15,
         "targetPrice": null,
@@ -25896,7 +26023,10 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-12-17"
       },
       {
         "id": "CBOE-2026-11-06-runner-1793977764",
@@ -26184,7 +26314,7 @@
           "employees": 1661,
           "fromPeakPct": 0
         },
-        "lastPrice": 362.7,
+        "lastPrice": 363.13,
         "peakPrice": 377.87,
         "rationale": [
           "SWING · conf 0.66 · score 0.21. Triggers: trend +0.74, momentum +0.60, health +0.41, fundamentals +0.39, pattern +0.36",
@@ -26372,7 +26502,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "EOG-2026-11-09-runner-1794236974-opt",
@@ -26680,7 +26811,7 @@
           "employees": 3400,
           "fromPeakPct": 0
         },
-        "lastPrice": 155.47,
+        "lastPrice": 138.17,
         "optionNet": 5.6,
         "peakPrice": 158.11,
         "rationale": [
@@ -26891,11 +27022,12 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHEL-2026-11-09-runner-1794236975-opt",
-        "pnl": -667.8,
+        "pnl": 1224.63,
         "won": false,
         "fees": 7.8,
         "mode": "explore",
@@ -27172,7 +27304,7 @@
           "employees": 84000,
           "fromPeakPct": -8.7
         },
-        "lastPrice": 92.265,
+        "lastPrice": 92.25,
         "optionNet": -1.25,
         "peakPrice": 100.07,
         "rationale": [
@@ -27180,7 +27312,7 @@
           "BULL PUT CREDIT PUTS 90/95 exp 2027-01-15 (67d) ×6 · credit $1.25/sh ($750 received) · max loss $2,250 · max gain $750 · breakeven $93.75 · IV upper: IV 37% vs 20-day realised 27% (x1.38; IV rank needs 20 days of history)",
           "MEDIUM horizon (~40 sessions, min hold 5): conf 0.75 on slow signals (lean 0.73); steered long→medium (book 57% long vs 25% target) · earnings 2027-02-04 (87d, beat rate 0.75)"
         ],
-        "returnPct": -29.68,
+        "returnPct": 163.28,
         "stopPrice": null,
         "updatedAt": "2026-11-09T15:09:35+00:00",
         "components": {
@@ -27382,11 +27514,13 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 3.29
       },
       {
         "id": "IPAR-2026-11-09-runner-1794236975",
-        "pnl": -123.11,
+        "pnl": -135.62,
         "won": false,
         "fees": 1.93,
         "mode": "explore",
@@ -27673,13 +27807,13 @@
           "employees": 662,
           "fromPeakPct": 0
         },
-        "lastPrice": 131.54,
+        "lastPrice": 131.1,
         "peakPrice": 144.555,
         "rationale": [
           "SWING · conf 0.67 · score 0.24. Triggers: pattern +1.00, trend +0.70, momentum +0.38",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.44)"
         ],
-        "returnPct": 0,
+        "returnPct": -3.51,
         "stopPrice": 119.5656,
         "updatedAt": "2026-11-09T15:09:35+00:00",
         "components": {
@@ -27861,7 +27995,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "PPG-2026-11-09-runner-1794236975",
@@ -28092,7 +28227,7 @@
           "employees": 43500,
           "fromPeakPct": -5.43
         },
-        "lastPrice": 123.05,
+        "lastPrice": 113.8,
         "peakPrice": 126.74,
         "rationale": [
           "SWING · conf 0.72 · score 0.24. Triggers: pattern +0.77, trend +0.43",
@@ -28266,11 +28401,12 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BRK-B-2026-11-10-runner-1794323488",
-        "pnl": -54.8,
+        "pnl": -50.76,
         "won": false,
         "fees": 1.13,
         "mode": "explore",
@@ -28522,13 +28658,13 @@
           "employees": 387800,
           "fromPeakPct": -2.19
         },
-        "lastPrice": 564.82,
+        "lastPrice": 565.86,
         "peakPrice": 596.61,
         "rationale": [
           "SWING · conf 0.89 · score 0.42. Triggers: crossAsset +1.00, peerGrade +0.65, researchGrade +0.57, trend +0.43, health +0.41, fundamentals +0.40",
           "MEDIUM horizon (~40 sessions, min hold 5): conf 0.89 on slow signals (lean 0.79); steered long→medium (book 52% long vs 25% target) · earnings 2026-11-07 (-3d, beat rate 0.625)"
         ],
-        "returnPct": 0,
+        "returnPct": -2.25,
         "stopPrice": 509.432,
         "updatedAt": "2026-11-10T15:11:29+00:00",
         "components": {
@@ -28713,7 +28849,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "A-2026-11-11-runner-1794409756-opt",
@@ -29023,7 +29160,7 @@
           "employees": 18100,
           "fromPeakPct": 0
         },
-        "lastPrice": 177.44,
+        "lastPrice": 184.685,
         "peakPrice": 185.895,
         "rationale": [
           "SWING · conf 0.77 · score 0.30. Triggers: crossAsset +0.74, momentum +0.54, peerGrade +0.41, catalyst +0.41, health +0.34",
@@ -29213,11 +29350,12 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "KO-2026-11-11-runner-1794409756-opt",
-        "pnl": -205.24,
+        "pnl": -204.59,
         "won": false,
         "fees": 0.65,
         "mode": "explore",
@@ -29492,7 +29630,7 @@
           "employees": 65900,
           "fromPeakPct": 0
         },
-        "lastPrice": 92.91,
+        "lastPrice": 92.71,
         "peakPrice": 100.43,
         "rationale": [
           "CORE · conf 0.77 · score 0.30. Triggers: crossAsset +0.74, peerGrade +0.58, momentum +0.34",
@@ -29670,7 +29808,9 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 6.9
       },
       {
         "id": "GME-2026-11-11-runner-1794409756-opt",
@@ -29980,7 +30120,7 @@
           "employees": 4000,
           "fromPeakPct": 0
         },
-        "lastPrice": 26.27,
+        "lastPrice": 21.175,
         "peakPrice": 27.62,
         "rationale": [
           "SWING · conf 0.75 · score 0.29. Triggers: momentum +0.81, crossAsset +0.74, trend +0.44, catalyst +0.38",
@@ -30165,11 +30305,12 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EW-2026-11-12-runner-1794496082",
-        "pnl": 48.96,
+        "pnl": 34.38,
         "won": false,
         "fees": 1.97,
         "mode": "explore",
@@ -30454,13 +30595,13 @@
           "employees": 16000,
           "fromPeakPct": -19.19
         },
-        "lastPrice": 106.65,
+        "lastPrice": 106.26,
         "peakPrice": 108.76,
         "rationale": [
           "CORE · conf 0.84 · score 0.41. Triggers: crossAsset +1.00, pattern +1.00, trend +0.71, peerGrade +0.63, momentum +0.41",
           "LONG horizon (~180 sessions, min hold 15): conf 0.84 on slow signals (lean 0.61) · earnings 2027-02-09 (89d, beat rate 0.875)"
         ],
-        "returnPct": 0,
+        "returnPct": 0.87,
         "stopPrice": 79.005,
         "updatedAt": "2026-11-12T15:08:02+00:00",
         "components": {
@@ -30639,7 +30780,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 106.26
+        }
       },
       {
         "id": "XOM-2026-11-12-runner-1794496082-opt",
@@ -30894,7 +31041,7 @@
           "employees": 57900,
           "fromPeakPct": -22.8
         },
-        "lastPrice": 158.14,
+        "lastPrice": 149.93,
         "peakPrice": 171.37,
         "rationale": [
           "SWING · conf 0.84 · score 0.32. Triggers: crossAsset +0.59, peerGrade +0.50, fundamentals +0.47, health +0.44, researchGrade +0.40",
@@ -31082,7 +31229,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "JPM-2026-11-12-runner-1794496082-opt",
@@ -31303,7 +31451,7 @@
           "employees": 318512,
           "fromPeakPct": 0
         },
-        "lastPrice": 326.51,
+        "lastPrice": 300.365,
         "peakPrice": 345.94,
         "rationale": [
           "SWING · conf 0.74 · score 0.26. Triggers: pattern +0.60, crossAsset +0.58, health +0.45, peerGrade +0.43, fundamentals +0.43",
@@ -31493,11 +31641,12 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MPC-2026-11-13-runner-1794582583",
-        "pnl": -501.14,
+        "pnl": -511.79,
         "won": false,
         "fees": 2.02,
         "mode": "explore",
@@ -31762,13 +31911,13 @@
           "employees": 18500,
           "fromPeakPct": -68.05
         },
-        "lastPrice": 353.23,
+        "lastPrice": 352.17,
         "peakPrice": 413.04,
         "rationale": [
           "CORE · conf 0.78 · score 0.33. Triggers: crossAsset +0.61, peerGrade +0.57, researchGrade +0.45, momentum +0.45, health +0.43, fundamentals +0.41",
           "LONG horizon (~180 sessions, min hold 15): conf 0.78 on slow signals (lean 0.81) · earnings 2027-02-02 (81d, beat rate 0.875)"
         ],
-        "returnPct": 0,
+        "returnPct": -12.64,
         "stopPrice": 302.3363,
         "updatedAt": "2026-11-13T15:09:44+00:00",
         "components": {
@@ -31962,7 +32111,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 352.17
+        }
       },
       {
         "id": "SOXL-2026-11-16-runner-1794841851",
@@ -32060,7 +32215,7 @@
         "exitPrice": 50.035,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 50.035,
+        "lastPrice": 44.23,
         "peakPrice": 49.46,
         "rationale": [
           "SWING · conf 0.93 · score 0.74. Triggers: trend -1.00, momentum -0.95, crossAsset -0.43",
@@ -32221,7 +32376,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "WGMI-2026-11-16-runner-1794841851",
@@ -32317,7 +32473,7 @@
         "exitPrice": 24.29,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 24.29,
+        "lastPrice": 22.79,
         "peakPrice": 24.115,
         "rationale": [
           "SWING · conf 0.93 · score 0.73. Triggers: trend -1.00, momentum -0.89, crossAsset -0.43",
@@ -32478,7 +32634,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TAN-2026-11-16-runner-1794841851",
@@ -32574,7 +32731,7 @@
         "exitPrice": 40.265,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 40.265,
+        "lastPrice": 38.36,
         "peakPrice": 40.265,
         "rationale": [
           "SWING · conf 0.77 · score 0.34. Triggers: momentum -0.50, crossAsset -0.43",
@@ -32730,7 +32887,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BEAM-2026-11-16-runner-1794841851",
@@ -33021,7 +33179,7 @@
           "employees": 511,
           "fromPeakPct": 0
         },
-        "lastPrice": 27.925,
+        "lastPrice": 28.86,
         "peakPrice": 20.615,
         "rationale": [
           "CORE · conf 0.77 · score 0.32. Triggers: researchGrade -0.56, trend -0.47, momentum -0.44, crossAsset -0.43, peerGrade -0.36",
@@ -33229,7 +33387,8 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "GLD-2026-11-16-runner-1794841851",
@@ -33325,7 +33484,7 @@
         "exitPrice": 352.97,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 352.97,
+        "lastPrice": 339.4,
         "peakPrice": 352.97,
         "rationale": [
           "SWING · conf 0.76 · score 0.31. Triggers: crossAsset -0.43, momentum -0.35",
@@ -33481,7 +33640,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CC=F-2026-11-17-runner-1794928086",
@@ -33724,7 +33884,7 @@
         "exitPrice": 5236,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 5236,
+        "lastPrice": 5420,
         "peakPrice": 5007,
         "rationale": [
           "SWING · conf 0.82 · score 0.39. Triggers: crossAsset -1.00, momentum -0.34",
@@ -33900,7 +34060,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "HO=F-2026-11-17-runner-1794928086",
@@ -34187,7 +34348,7 @@
         "exitPrice": 3.8219,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 3.8219,
+        "lastPrice": 3.3448,
         "peakPrice": 3.5966,
         "rationale": [
           "SWING · conf 0.88 · score 0.38. Triggers: crossAsset -1.00, trend -0.59",
@@ -34364,7 +34525,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SQQQ-2026-11-18-runner-1795014486",
@@ -34490,7 +34652,7 @@
         "exitPrice": 52.98,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 52.98,
+        "lastPrice": 41.88,
         "peakPrice": 52.98,
         "rationale": [
           "SWING · conf 0.95 · score 0.67. Triggers: crossAsset +0.99, trend +0.91, momentum +0.57, optionsIV +0.50",
@@ -34667,7 +34829,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "STETH-USD-2026-11-18-runner-1795014486",
@@ -34853,7 +35016,7 @@
         "exitPrice": 1770.158081,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 1770.158081,
+        "lastPrice": 1488.4227,
         "peakPrice": 1768.7561,
         "rationale": [
           "SWING · conf 0.82 · score 0.53. Triggers: crossAsset -0.99, trend -0.99, momentum -0.68",
@@ -35015,7 +35178,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-18-runner-1795014486",
@@ -35134,7 +35298,7 @@
           "employees": 957,
           "fromPeakPct": 0
         },
-        "lastPrice": 53.39,
+        "lastPrice": 46.57,
         "peakPrice": 53.39,
         "rationale": [
           "SWING · conf 0.65 · score 0.42. Triggers: trend +1.00, momentum +0.99",
@@ -35300,12 +35464,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "VALE-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": 67.58,
+        "pnl": 48.58,
         "won": false,
         "fees": 0.89,
         "mode": "explore",
@@ -35565,13 +35730,13 @@
           "employees": 65805,
           "fromPeakPct": 0
         },
-        "lastPrice": 9.66,
+        "lastPrice": 9.7,
         "peakPrice": 9.275,
         "rationale": [
           "SWING · conf 0.89 · score 0.41. Triggers: crossAsset -1.00, trend -0.96, momentum -0.71, optionsIV -0.56, peerGrade -0.48",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.42) · exploratory size · earnings 2027-02-11 (84d, beat rate 0.25)"
         ],
-        "returnPct": 0,
+        "returnPct": 3.39,
         "stopPrice": 11.2448,
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "valuation": {
@@ -35765,7 +35930,9 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "dividendCarry": 11.88
       },
       {
         "id": "STETH-USD-2026-11-19-runner-1795100984",
@@ -35951,7 +36118,7 @@
         "exitPrice": 1793.212769,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 1793.212769,
+        "lastPrice": 1488.4227,
         "peakPrice": 1793.2128,
         "rationale": [
           "SWING · conf 0.75 · score 0.39. Triggers: trend -0.96, momentum -0.62",
@@ -36110,12 +36277,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "COIN-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": 409.18,
+        "pnl": 412.75,
         "won": false,
         "fees": 1.16,
         "mode": "explore",
@@ -36375,13 +36543,13 @@
           "employees": 4951,
           "fromPeakPct": 0
         },
-        "lastPrice": 93.155,
+        "lastPrice": 92.98,
         "peakPrice": 84.97,
         "rationale": [
           "SWING · conf 0.76 · score 0.36. Triggers: trend -1.00, momentum -0.79, crossAsset -0.67, optionsIV -0.55, peerGrade -0.50",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.39) · earnings 2027-02-11 (84d, beat rate 0.5)"
         ],
-        "returnPct": 0,
+        "returnPct": 17.87,
         "stopPrice": 126.7896,
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "valuation": {
@@ -36574,12 +36742,13 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "MOS-2026-11-19-runner-1795100984",
         "etp": null,
-        "pnl": -36.63,
+        "pnl": -49.02,
         "won": false,
         "fees": 0.53,
         "mode": "explore",
@@ -36850,13 +37019,13 @@
           "employees": 13249,
           "fromPeakPct": -5.69
         },
-        "lastPrice": 20.435,
+        "lastPrice": 20.6,
         "peakPrice": 19.01,
         "rationale": [
           "CORE · conf 0.71 · score 0.31. Triggers: crossAsset -1.00, peerGrade -0.71, momentum -0.41, trend -0.34",
           "LONG horizon (~180 sessions, min hold 15): conf 0.71 on slow signals (lean 0.73) · earnings 2027-02-23 (96d, beat rate 0.25)"
         ],
-        "returnPct": 0,
+        "returnPct": -4.28,
         "stopPrice": 24.6937,
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "valuation": {
@@ -37052,7 +37221,14 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "dividendCarry": 3.51,
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 20.6
+        }
       },
       {
         "id": "GC=F-2026-11-19-runner-1795100984",
@@ -37333,7 +37509,7 @@
         "exitPrice": 3731.600098,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 3731.600098,
+        "lastPrice": 3729.6001,
         "peakPrice": 3457.5,
         "rationale": [
           "SWING · conf 0.75 · score 0.23. Triggers: momentum -0.54, trend -0.44",
@@ -37512,7 +37688,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-20-runner-1795187375",
@@ -37631,7 +37808,7 @@
           "employees": 957,
           "fromPeakPct": 0
         },
-        "lastPrice": 47.228,
+        "lastPrice": 46.57,
         "peakPrice": 56.395,
         "rationale": [
           "SWING · conf 0.93 · score 0.74. Triggers: trend +1.00, momentum +1.00, optionsIV +0.50",
@@ -37819,12 +37996,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CBOE-2026-11-20-runner-1795187375",
         "etp": null,
-        "pnl": 11.77,
+        "pnl": 2.31,
         "won": false,
         "fees": 0.53,
         "mode": "explore",
@@ -38110,13 +38288,13 @@
           "employees": 1661,
           "fromPeakPct": 0
         },
-        "lastPrice": 366.375,
+        "lastPrice": 363.13,
         "peakPrice": 390.77,
         "rationale": [
           "CORE · conf 0.69 · score 0.21. Triggers: trend +0.63, momentum +0.51, optionsIV +0.50, credit +0.46, fundamentals +0.40, health +0.39, pattern +0.34",
           "LONG horizon (~180 sessions, min hold 15): conf 0.69 on slow signals (lean 0.59) · earnings 2027-02-05 (77d, beat rate 0.875)"
         ],
-        "returnPct": 0,
+        "returnPct": 0.22,
         "stopPrice": 271.755,
         "updatedAt": "2026-11-20T15:09:35+00:00",
         "valuation": {
@@ -38204,7 +38382,7 @@
           }
         ],
         "entryReason": "pattern-nudge",
-        "horizonDays": null,
+        "horizonDays": 34,
         "horizonType": "core",
         "minHoldDays": 15,
         "signalBasis": "z192",
@@ -38349,7 +38527,10 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-12-17"
       },
       {
         "id": "EWZ-2026-11-20-runner-1795187375",
@@ -38533,7 +38714,7 @@
         "exitPrice": 29.24,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 29.24,
+        "lastPrice": 29.555,
         "peakPrice": 29.24,
         "rationale": [
           "SWING · conf 0.85 · score 0.41. Triggers: crossAsset -1.00, trend -0.81, momentum -0.44",
@@ -38738,7 +38919,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BNB-USD-2026-11-20-runner-1795187375",
@@ -38928,7 +39110,7 @@
         "exitPrice": 552.960022,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 552.960022,
+        "lastPrice": 446.39,
         "peakPrice": 552.96,
         "rationale": [
           "SWING · conf 0.77 · score 0.40. Triggers: crossAsset -1.00, trend -0.78, momentum -0.53",
@@ -39130,7 +39312,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "XRP-USD-2026-11-23-runner-1795446414",
@@ -39320,7 +39503,7 @@
         "exitPrice": 0.9932,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 0.9932,
+        "lastPrice": 0.7886,
         "peakPrice": 0.9932,
         "rationale": [
           "SWING · conf 0.83 · score 0.50. Triggers: trend -1.00, crossAsset -1.00, momentum -0.77",
@@ -39555,7 +39738,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DOGE-USD-2026-11-23-runner-1795446414",
@@ -39745,7 +39929,7 @@
         "exitPrice": 0.0592,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 0.0592,
+        "lastPrice": 0.04722,
         "peakPrice": 0.0592,
         "rationale": [
           "SWING · conf 0.83 · score 0.50. Triggers: trend -1.00, crossAsset -1.00, momentum -0.80",
@@ -39980,12 +40164,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BA-2026-11-23-runner-1795446414",
         "etp": null,
-        "pnl": 49.54,
+        "pnl": 53.86,
         "won": false,
         "fees": 0.51,
         "mode": "explore",
@@ -40245,13 +40430,13 @@
           "employees": 182000,
           "fromPeakPct": 0
         },
-        "lastPrice": 152.935,
+        "lastPrice": 152.26,
         "peakPrice": 148.21,
         "rationale": [
           "CORE · conf 0.66 · score 0.37. Triggers: crossAsset -1.00, peerGrade -0.85, credit -0.77, trend -0.69, momentum -0.65",
           "LONG horizon (~180 sessions, min hold 15): conf 0.66 on slow signals (lean 0.66) · earnings 2027-01-26 (64d, beat rate 0.5)"
         ],
-        "returnPct": 0,
+        "returnPct": 5.23,
         "stopPrice": 200.8375,
         "updatedAt": "2026-11-23T15:06:54+00:00",
         "valuation": {
@@ -40499,7 +40684,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 152.26
+        }
       },
       {
         "id": "SH-2026-11-23-runner-1795446414",
@@ -40620,7 +40811,7 @@
         "exitPrice": 33.83,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 33.83,
+        "lastPrice": 34.595,
         "peakPrice": 34.41,
         "rationale": [
           "SWING · conf 0.67 · score 0.32. Triggers: crossAsset +1.00, trend +0.41",
@@ -40839,12 +41030,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "INTC-2026-11-24-runner-1795532766",
         "etp": null,
-        "pnl": -38.17,
+        "pnl": -49.95,
         "won": false,
         "fees": 0.7,
         "mode": "explore",
@@ -41104,13 +41296,13 @@
           "employees": 81100,
           "fromPeakPct": -38.51
         },
-        "lastPrice": 58.28,
+        "lastPrice": 58.76,
         "peakPrice": 49.78,
         "rationale": [
           "SWING · conf 0.54 · score 0.24. Triggers: trend -1.00, peerGrade -0.82, momentum -0.74, credit -0.74",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.49) · earnings 2027-01-20 (57d, beat rate 0.75)"
         ],
-        "returnPct": 0,
+        "returnPct": -3.59,
         "stopPrice": 63.532,
         "updatedAt": "2026-11-24T15:06:07+00:00",
         "valuation": {
@@ -41303,12 +41495,13 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "ENPH-2026-11-24-runner-1795532767",
         "etp": null,
-        "pnl": -86.13,
+        "pnl": -107.32,
         "won": false,
         "fees": 0.92,
         "mode": "explore",
@@ -41570,13 +41763,13 @@
           "employees": 2872,
           "fromPeakPct": -9.03
         },
-        "lastPrice": 21.305,
+        "lastPrice": 21.54,
         "peakPrice": 19.3,
         "rationale": [
           "SWING · conf 0.50 · score 0.20. Triggers: trend -1.00, peerGrade -0.88, momentum -0.87",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.36) · earnings 2027-02-02 (70d, beat rate 0.625)"
         ],
-        "returnPct": 0,
+        "returnPct": -5.85,
         "stopPrice": 22.792,
         "updatedAt": "2026-11-24T15:06:07+00:00",
         "valuation": {
@@ -41767,7 +41960,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "TEM-2026-11-25-runner-1795619282",
@@ -41921,7 +42115,7 @@
           "employees": 3800,
           "fromPeakPct": -56.71
         },
-        "lastPrice": 57.25,
+        "lastPrice": 66.375,
         "liquidity": {
           "a63": 6683825,
           "dv20": 491100000,
@@ -42138,7 +42332,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "FIG-2026-11-25-runner-1795619284",
@@ -42344,7 +42539,7 @@
           "employees": 1886,
           "fromPeakPct": 0
         },
-        "lastPrice": 17.955,
+        "lastPrice": 15.005,
         "liquidity": {
           "a63": 12564846,
           "dv20": 237600000,
@@ -42556,12 +42751,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NOW-2026-11-27-runner-1795792041",
         "etp": null,
-        "pnl": 285.37,
+        "pnl": 282.19,
         "won": false,
         "fees": 0.9,
         "mode": "explore",
@@ -42821,7 +43017,7 @@
           "employees": 29187,
           "fromPeakPct": 0
         },
-        "lastPrice": 78.765,
+        "lastPrice": 78.93,
         "liquidity": {
           "a63": 15733135,
           "dv20": 2110000000,
@@ -42832,7 +43028,7 @@
           "SWING · conf 0.52 · score 0.20. Triggers: trend -1.00, momentum -0.76, peerGrade -0.70",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.37) · earnings 2027-01-26 (60d, beat rate 0.625)"
         ],
-        "returnPct": 0,
+        "returnPct": 15.64,
         "stopPrice": 104.7872,
         "updatedAt": "2026-11-27T15:07:21+00:00",
         "valuation": {
@@ -43052,7 +43248,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "SNOW-2026-11-27-runner-1795792041",
@@ -43304,7 +43501,7 @@
           "employees": 9394,
           "fromPeakPct": 0
         },
-        "lastPrice": 305.39,
+        "lastPrice": 287.99,
         "liquidity": {
           "a63": 4759571,
           "dv20": 1299000000,
@@ -43550,7 +43747,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-30-runner-1796051268",
@@ -43640,7 +43838,7 @@
         "exitPrice": 44.27,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 44.27,
+        "lastPrice": 46.57,
         "liquidity": null,
         "peakPrice": 49.455,
         "rationale": [
@@ -43879,12 +44077,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PDD-2026-11-30-runner-1796051269",
         "etp": null,
-        "pnl": -15.36,
+        "pnl": -11.89,
         "won": false,
         "fees": 0.49,
         "mode": "explore",
@@ -44144,7 +44343,7 @@
           "employees": 25474,
           "fromPeakPct": 0
         },
-        "lastPrice": 86.01,
+        "lastPrice": 86.32,
         "liquidity": {
           "a63": 6736781,
           "dv20": 701300000,
@@ -44155,7 +44354,7 @@
           "CORE · conf 0.84 · score 0.43. Triggers: crossAsset +1.00, peerGrade +0.65, fundamentals +0.57, health +0.56, trend +0.42",
           "LONG horizon (~180 sessions, min hold 15): conf 0.84 on slow signals (lean 0.86)"
         ],
-        "returnPct": 0,
+        "returnPct": -1.21,
         "stopPrice": 65.535,
         "updatedAt": "2026-11-30T15:07:49+00:00",
         "valuation": {
@@ -44433,7 +44632,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 86.32
+        }
       },
       {
         "id": "TSLL-2026-11-30-runner-1796051269",
@@ -44525,7 +44730,7 @@
         "exitPrice": 8.14,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 8.14,
+        "lastPrice": 9.12,
         "liquidity": null,
         "peakPrice": 11.36,
         "rationale": [
@@ -44767,7 +44972,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SSNLF-2026-12-01-runner-1796137606",
@@ -45032,7 +45238,7 @@
           "employees": 128242,
           "fromPeakPct": 0
         },
-        "lastPrice": 65.209999,
+        "lastPrice": 65.21,
         "liquidity": null,
         "peakPrice": 65.21,
         "rationale": [
@@ -45311,12 +45517,18 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 65.21
+        }
       },
       {
         "id": "SPOT-2026-12-01-runner-1796137606",
         "etp": null,
-        "pnl": -66.13,
+        "pnl": -72.99,
         "won": false,
         "fees": 0.51,
         "mode": "explore",
@@ -45576,7 +45788,7 @@
           "employees": 7000,
           "fromPeakPct": 0
         },
-        "lastPrice": 584.13,
+        "lastPrice": 579.96,
         "liquidity": {
           "a63": 1576988,
           "dv20": 895400000,
@@ -45587,7 +45799,7 @@
           "CORE · conf 0.80 · score 0.37. Triggers: crossAsset +1.00, trend +0.50, momentum +0.41, fundamentals +0.39, health +0.39",
           "LONG horizon (~180 sessions, min hold 15): conf 0.80 on slow signals (lean 0.70) · earnings 2027-02-09 (70d, beat rate 0.375)"
         ],
-        "returnPct": 0,
+        "returnPct": -7.1,
         "stopPrice": 468.225,
         "updatedAt": "2026-12-01T15:06:46+00:00",
         "valuation": {
@@ -45864,12 +46076,18 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 579.96
+        }
       },
       {
         "id": "POOL-2026-12-03-runner-1796310464",
         "etp": null,
-        "pnl": -46.93,
+        "pnl": -47.64,
         "won": false,
         "fees": 0.35,
         "mode": "explore",
@@ -46113,7 +46331,7 @@
           "employees": 6000,
           "fromPeakPct": 0
         },
-        "lastPrice": 199.56,
+        "lastPrice": 199.34,
         "liquidity": {
           "a63": 771152,
           "dv20": 125300000,
@@ -46124,7 +46342,7 @@
           "CORE · conf 0.78 · score 0.37. Triggers: crossAsset +1.00, trend +0.65, momentum +0.51",
           "LONG horizon (~180 sessions, min hold 15): conf 0.78 on slow signals (lean 0.61) · earnings 2027-02-18 (77d, beat rate 0.625)"
         ],
-        "returnPct": 0,
+        "returnPct": -6.89,
         "stopPrice": 160.56,
         "updatedAt": "2026-12-03T15:07:44+00:00",
         "valuation": {
@@ -46388,12 +46606,18 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 199.34
+        }
       },
       {
         "id": "STZ-2026-12-03-runner-1796310464",
         "etp": null,
-        "pnl": -31.28,
+        "pnl": -33.35,
         "won": false,
         "fees": 0.37,
         "mode": "explore",
@@ -46637,7 +46861,7 @@
           "employees": 9400,
           "fromPeakPct": 0
         },
-        "lastPrice": 136.25,
+        "lastPrice": 135.85,
         "liquidity": {
           "a63": 2386685,
           "dv20": 303000000,
@@ -46648,7 +46872,7 @@
           "CORE · conf 0.86 · score 0.37. Triggers: crossAsset +1.00, peerGrade +0.52, trend +0.41",
           "LONG horizon (~180 sessions, min hold 15): conf 0.86 on slow signals (lean 0.74) · earnings 2027-01-05 (33d, beat rate 0.75)"
         ],
-        "returnPct": 0,
+        "returnPct": -4.53,
         "stopPrice": 106.7212,
         "updatedAt": "2026-12-03T15:07:44+00:00",
         "valuation": {
@@ -46914,7 +47138,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 135.85
+        }
       },
       {
         "id": "BUG-2026-12-04-runner-1796396796",
@@ -47100,7 +47330,7 @@
         "exitPrice": 52.77,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 52.77,
+        "lastPrice": 56.76,
         "liquidity": {
           "a63": 2609086,
           "dv20": 205200000,
@@ -47370,12 +47600,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "IBB-2026-12-04-runner-1796396796",
         "etp": null,
-        "pnl": -21.84,
+        "pnl": -25.88,
         "won": false,
         "fees": 0.52,
         "mode": "explore",
@@ -47549,7 +47780,7 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 222.71,
+        "lastPrice": 221.82,
         "liquidity": {
           "a63": 1880217,
           "dv20": 483700000,
@@ -47560,7 +47791,7 @@
           "CORE · conf 0.84 · score 0.45. Triggers: crossAsset +1.00",
           "LONG horizon (~180 sessions, min hold 15): conf 0.84 on slow signals (lean 0.67)"
         ],
-        "returnPct": 0,
+        "returnPct": -2.51,
         "stopPrice": 170.6475,
         "updatedAt": "2026-12-04T15:06:36+00:00",
         "valuation": {
@@ -47798,12 +48029,18 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 221.82
+        }
       },
       {
         "id": "QLYS-2026-12-04-runner-1796396796",
         "etp": null,
-        "pnl": -119.43,
+        "pnl": -136.08,
         "won": false,
         "fees": 0.92,
         "mode": "explore",
@@ -48031,7 +48268,7 @@
           "employees": 2625,
           "fromPeakPct": 0
         },
-        "lastPrice": 227.82,
+        "lastPrice": 225.61,
         "liquidity": {
           "a63": 805221,
           "dv20": 177300000,
@@ -48042,7 +48279,7 @@
           "SWING · conf 0.72 · score 0.35. Triggers: trend +1.00, crossAsset +1.00, momentum +0.83",
           "MEDIUM horizon (~40 sessions, min hold 5): mixed signals (lean 0.45)"
         ],
-        "returnPct": 0,
+        "returnPct": -7.41,
         "stopPrice": 214.4296,
         "updatedAt": "2026-12-04T15:06:36+00:00",
         "valuation": {
@@ -48303,7 +48540,8 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub"
       },
       {
         "id": "ACN-2026-12-07-runner-1796656050",
@@ -48491,7 +48729,7 @@
           "employees": 814000,
           "fromPeakPct": 0
         },
-        "lastPrice": 240.03,
+        "lastPrice": 215.22,
         "liquidity": {
           "a63": 6094198,
           "dv20": 1073000000,
@@ -48792,12 +49030,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "YUM-2026-12-07-runner-1796656053",
         "etp": null,
-        "pnl": -35.93,
+        "pnl": -39.03,
         "won": false,
         "fees": 0.52,
         "mode": "explore",
@@ -49009,7 +49248,7 @@
           "employees": 49000,
           "fromPeakPct": -45.56
         },
-        "lastPrice": 164.05,
+        "lastPrice": 163.54,
         "liquidity": {
           "a63": 2299068,
           "dv20": 314400000,
@@ -49020,7 +49259,7 @@
           "CORE · conf 0.84 · score 0.33. Triggers: crossAsset +1.00, trend +0.45, peerGrade +0.43, momentum +0.34",
           "LONG horizon (~180 sessions, min hold 15): conf 0.84 on slow signals (lean 0.70) · earnings 2027-02-02 (57d, beat rate 0.75)"
         ],
-        "returnPct": 0,
+        "returnPct": -3.78,
         "stopPrice": 127.4737,
         "updatedAt": "2026-12-07T15:07:34+00:00",
         "valuation": {
@@ -49282,7 +49521,13 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 163.54
+        }
       },
       {
         "id": "ZSL-2026-12-08-runner-1796742533",
@@ -49383,7 +49628,7 @@
         "exitPrice": 43.985,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 43.985,
+        "lastPrice": 46.57,
         "liquidity": null,
         "peakPrice": 44.75,
         "rationale": [
@@ -49624,12 +49869,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EXPD-2026-12-08-runner-1796742534",
         "etp": null,
-        "pnl": -37.46,
+        "pnl": -37.26,
         "won": false,
         "fees": 0.52,
         "mode": "explore",
@@ -49825,7 +50071,7 @@
           "employees": 20000,
           "fromPeakPct": 0
         },
-        "lastPrice": 199.28,
+        "lastPrice": 199.32,
         "liquidity": {
           "a63": 1287702,
           "dv20": 281300000,
@@ -49836,7 +50082,7 @@
           "CORE · conf 0.85 · score 0.35. Triggers: crossAsset +1.00, health +0.50, fundamentals +0.44, momentum +0.34",
           "LONG horizon (~180 sessions, min hold 15): conf 0.85 on slow signals (lean 0.80) · earnings 2027-02-16 (70d, beat rate 1.0)"
         ],
-        "returnPct": 0,
+        "returnPct": -3.61,
         "stopPrice": 155.085,
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "valuation": {
@@ -50101,12 +50347,18 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-17",
+          "price": 199.32
+        }
       },
       {
         "id": "JETS-2026-12-08-runner-1796742534",
         "etp": null,
-        "pnl": -0.17,
+        "pnl": 3.31,
         "won": false,
         "fees": 0.48,
         "mode": "explore",
@@ -50191,14 +50443,14 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 27.42,
+        "lastPrice": 27.52,
         "liquidity": null,
         "peakPrice": 27.94,
         "rationale": [
           "CORE · conf 0.75 · score 0.34. Triggers: crossAsset +1.00",
           "LONG horizon (~180 sessions, min hold 15): conf 0.75 on slow signals (lean 0.86)"
         ],
-        "returnPct": 0,
+        "returnPct": 0.35,
         "stopPrice": 20.5688,
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "valuation": {
@@ -50240,7 +50492,7 @@
           }
         ],
         "entryReason": "blend",
-        "horizonDays": null,
+        "horizonDays": 16,
         "horizonType": "core",
         "minHoldDays": 15,
         "signalBasis": "z192",
@@ -50416,12 +50668,15 @@
         ],
         "horizonDaysPlanned": 180,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "_rolledForMomentum": 1,
+        "_lastRollDate": "2026-12-17"
       },
       {
         "id": "AI-2026-12-09-runner-1796828811-opt",
         "etp": null,
-        "pnl": 94.05,
+        "pnl": 96,
         "won": false,
         "fees": 1.95,
         "mode": "explore",
@@ -50619,7 +50874,7 @@
           "employees": 764,
           "fromPeakPct": -96.35
         },
-        "lastPrice": 4.875,
+        "lastPrice": 4.87,
         "liquidity": null,
         "peakPrice": 4.36,
         "rationale": [
@@ -50909,7 +51164,9 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 0.84
       },
       {
         "id": "HEI-2026-12-09-runner-1796828811",
@@ -51123,7 +51380,7 @@
           "employees": 11100,
           "fromPeakPct": 0
         },
-        "lastPrice": 332.37,
+        "lastPrice": 342.42,
         "liquidity": {
           "a63": 451422,
           "dv20": 137700000,
@@ -51421,7 +51678,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "LCID-2026-12-09-runner-1796828811-opt",
@@ -51672,7 +51930,7 @@
           "employees": 9000,
           "fromPeakPct": 0
         },
-        "lastPrice": 2.86,
+        "lastPrice": 3.01,
         "liquidity": null,
         "peakPrice": 2.46,
         "rationale": [
@@ -51964,12 +52222,13 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ETHA-2026-12-10-runner-1796915320-opt",
         "etp": null,
-        "pnl": -55.65,
+        "pnl": -55,
         "won": false,
         "fees": 0.65,
         "mode": "explore",
@@ -52059,7 +52318,7 @@
         "exitPrice": null,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 33.69,
+        "lastPrice": 33.71,
         "liquidity": null,
         "peakPrice": 32.77,
         "rationale": [
@@ -52317,12 +52576,14 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 2.33
       },
       {
         "id": "STLA-2026-12-11-runner-1797001655-opt",
         "etp": null,
-        "pnl": 151.65,
+        "pnl": 157.5,
         "won": false,
         "fees": 5.85,
         "mode": "explore",
@@ -52486,7 +52747,7 @@
           "employees": 258668,
           "fromPeakPct": 0
         },
-        "lastPrice": 2.815,
+        "lastPrice": 2.82,
         "liquidity": null,
         "peakPrice": 2.72,
         "rationale": [
@@ -52763,7 +53024,9 @@
         ],
         "horizonDaysPlanned": 40,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 0.53
       },
       {
         "id": "ZW=F-2026-12-14-runner-1797260798",
@@ -52973,7 +53236,7 @@
           "SHORT horizon (~10 sessions, min hold 2): research-driven alt trade (tactical) · exploratory size",
           "RESEARCH future/grains · composite -0.18 (drivers -0.22, supplyChain -0.32, news +0.00, seasonality -0.04) · 4 headline(s) · stop 7.9% / target 15.8% · size x0.60"
         ],
-        "returnPct": 0,
+        "returnPct": 1.56,
         "stopPrice": 6.04128,
         "updatedAt": "2026-12-14T15:06:38+00:00",
         "valuation": {
@@ -53221,12 +53484,13 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DJT-2026-12-15-runner-1797347282-opt",
         "etp": null,
-        "pnl": -13.2,
+        "pnl": -8,
         "won": false,
         "fees": 5.2,
         "mode": "explore",
@@ -53356,7 +53620,7 @@
           "employees": 31,
           "fromPeakPct": 0
         },
-        "lastPrice": 2.945,
+        "lastPrice": 2.91,
         "liquidity": null,
         "peakPrice": 2.71,
         "rationale": [
@@ -53627,7 +53891,9 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "finnhub",
+        "optionValue": 0.38
       },
       {
         "id": "MCHI-2026-12-17-runner-1797519998",
@@ -53793,7 +54059,7 @@
         "exitPrice": 46.235,
         "fxAtEntry": 1,
         "headcount": null,
-        "lastPrice": 46.235,
+        "lastPrice": 46.23,
         "liquidity": {
           "a63": 2495610,
           "dv20": 140700000,
@@ -54035,7 +54301,8 @@
         ],
         "horizonDaysPlanned": 10,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       }
     ],
     "lastRunDate": "2026-10-15",
@@ -54156,7 +54423,7 @@
       },
       {
         "date": "2026-12-17",
-        "value": 89196.26
+        "value": 89065.26
       }
     ],
     "transactions": [
@@ -54200,7 +54467,7 @@
       "peerRelativeStrength": 1.1126
     },
     "runnerJournalAt": "2026-12-17T20:36:13.764149+00:00",
-    "mirroredAt": "2026-12-17T20:55:31.529Z",
+    "mirroredAt": "2026-12-17T20:59:00.153Z",
     "learning": {
       "at": "2026-12-17T20:35:37Z",
       "flat": 2,
@@ -58457,6 +58724,59 @@
       "voidedAt": "2026-10-18T17:25:48.509Z",
       "voidReason": "oversell: sold 2000 more than the ledger held",
       "cashReversed": -24490
+    },
+    {
+      "id": "txn:tx-1782171181419-e8595",
+      "ts": "2026-06-22T23:33:01.419Z",
+      "fee": 0,
+      "qty": 2000,
+      "date": "2026-06-22T23:33:01.419Z",
+      "type": "sell",
+      "price": 21.16,
+      "action": "sell",
+      "reason": "position-removed",
+      "shares": 2000,
+      "ticker": "SNK",
+      "entryId": "SNK-1781937967070-uogkm",
+      "proceeds": 42320
+    },
+    {
+      "id": "txn:tx-1782099038659-c4plw",
+      "ts": "2026-06-22T03:30:38.659Z",
+      "fee": 30,
+      "qty": 2000,
+      "cost": 31970,
+      "date": "2026-06-22T03:30:38.659Z",
+      "type": "buy",
+      "notes": "Good entry",
+      "price": 15.97,
+      "action": "buy",
+      "shares": 2000,
+      "ticker": "SNK",
+      "entryId": "SNK-1782099038647-jzvn1",
+      "proceeds": 0,
+      "entryDate": "2026-06-22T12:00:00.000Z",
+      "entryPrice": 15.97,
+      "realizedPL": 0
+    },
+    {
+      "id": "txn:tx-1782101366224-i4hsh",
+      "ts": "2026-06-22T04:09:26.224Z",
+      "fee": 30,
+      "qty": 100,
+      "cost": 27338,
+      "date": "2026-06-22T04:09:26.224Z",
+      "type": "buy",
+      "notes": "Good entry",
+      "price": 273.08,
+      "action": "buy",
+      "shares": 100,
+      "ticker": "AAPL",
+      "entryId": "AAPL-1782101366221-bvz3g",
+      "proceeds": 0,
+      "entryDate": "2025-12-30T12:00:00.000Z",
+      "entryPrice": 273.08,
+      "realizedPL": 0
     }
   ],
   "cashPosition": 94640,
