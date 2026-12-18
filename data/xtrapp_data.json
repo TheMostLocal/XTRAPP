@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-18T20:58:10.905Z",
+  "updatedAt": "2026-12-18T21:24:57.444Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -55515,33 +55515,44 @@
       "balanceQuarterly|2026-10-31|totalStockholdersEquity": {
         "value": 19697520,
         "note": "suggested: total assets - total liabilities",
-        "setAt": "2026-12-18T20:05:40.545Z"
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.411Z"
       }
     },
     "FUBO": {
       "balance|2026-09-30|totalStockholdersEquity": {
         "value": 2662702000,
         "note": "suggested: total assets - total liabilities",
-        "setAt": "2026-12-18T20:05:44.080Z"
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.436Z"
       }
     },
     "CICB": {
       "incomeQuarterly|2026-09-30|epsdiluted": {
         "value": -0.0722,
         "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
-        "setAt": "2026-12-18T20:05:57.161Z"
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.416Z"
+      },
+      "income|2024-12-31|epsdiluted": {
+        "value": 0.6329,
+        "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.416Z"
       }
     },
     "CICC": {
       "income|2024-12-31|epsdiluted": {
         "value": 0.6329,
         "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
-        "setAt": "2026-12-18T20:05:58.995Z"
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.427Z"
       },
       "incomeQuarterly|2026-09-30|epsdiluted": {
         "value": -0.0722,
         "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
-        "setAt": "2026-12-18T20:05:59.754Z"
+        "bulk": true,
+        "setAt": "2026-12-18T21:24:54.427Z"
       }
     }
   },
