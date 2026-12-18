@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-18T20:47:18.381Z",
+  "updatedAt": "2026-12-18T20:49:30.306Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -662,7 +662,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.16,
+        "lastPriceSource": "github"
       },
       {
         "id": "CCJ-2026-06-22-1782098049708-1",
@@ -834,7 +836,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 67.76,
+        "lastPriceSource": "github"
       },
       {
         "id": "UPS-2026-06-22-1782098049710-2",
@@ -1010,7 +1014,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 110.35,
+        "lastPriceSource": "github"
       },
       {
         "id": "BZFD-2026-06-22-1782098049711-3",
@@ -1192,7 +1198,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.6084,
+        "lastPriceSource": "github"
       },
       {
         "id": "NOC-2026-06-22-1782098049713-4",
@@ -1393,7 +1401,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 561.07,
+        "lastPriceSource": "github"
       },
       {
         "id": "PEG-2026-06-22-1782098049714-5",
@@ -1593,7 +1603,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 73.465,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZF=F-2026-06-21-1782018714968-1",
@@ -1762,7 +1774,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 104.429688,
+        "lastPriceSource": "github"
       },
       {
         "id": "FSLR-2026-06-21-1782018714970-2",
@@ -1956,7 +1970,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 148.81,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-06-21-1782018714971-3",
@@ -2161,7 +2177,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 27.72,
+        "lastPriceSource": "github"
       },
       {
         "id": "EU-2026-06-21-1782018714972-4",
@@ -2348,7 +2366,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.4119,
+        "lastPriceSource": "github"
       },
       {
         "id": "AAL-2026-06-21-1782018714974-5",
@@ -2537,7 +2557,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 12.49,
+        "lastPriceSource": "github"
       },
       {
         "id": "UMC-2026-06-16-1781573221723-2",
@@ -2662,7 +2684,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 13.325,
+        "lastPriceSource": "github"
       },
       {
         "id": "DELL-2026-06-16-1781573221723-3",
@@ -2787,7 +2811,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 352.04,
+        "lastPriceSource": "github"
       },
       {
         "id": "TOELY-2026-06-16-1781573221723-1",
@@ -3014,7 +3040,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 912.2104800000001,
+        "lastPriceSource": "github"
       },
       {
         "id": "000725.SZ-2026-06-16-1781573221723-0",
@@ -3137,7 +3165,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 0.6475195803999999,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-06-16-1781573221723-4",
@@ -3262,7 +3292,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 801.935,
+        "lastPriceSource": "github"
       },
       {
         "id": "ARM-2026-06-18-1781751939570-2",
@@ -3441,7 +3473,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 193.78,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-06-21-1782018714957-0",
@@ -3618,7 +3652,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.735,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZR=F-2026-06-18-1781752006376-0",
@@ -3783,7 +3819,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 19.834999,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-06-20-1781975171800-0",
@@ -3958,7 +3996,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.735,
+        "lastPriceSource": "github"
       },
       {
         "id": "INDO-2026-06-20-1781975171803-1",
@@ -4134,7 +4174,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 1.545,
+        "lastPriceSource": "github"
       },
       {
         "id": "3231.TW-2026-06-20-1781975171804-2",
@@ -4319,7 +4361,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 4.35321504,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-06-20-1781975171805-3",
@@ -4532,7 +4576,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 27.72,
+        "lastPriceSource": "github"
       },
       {
         "id": "000660.KS-2026-06-20-1781975171806-4",
@@ -4737,7 +4783,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 912.2104800000001,
+        "lastPriceSource": "github"
       },
       {
         "id": "TSM-2026-06-20-1781975171807-5",
@@ -4951,7 +4999,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 355.72,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-06-18-1781751939570-0",
@@ -5153,7 +5203,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 801.935,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZR=F-2026-06-18-1781751939570-1",
@@ -5320,7 +5372,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 19.834999,
+        "lastPriceSource": "github"
       },
       {
         "id": "LNVGY-2026-06-16-1781573221723-5",
@@ -5443,7 +5497,9 @@
           ]
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPrice": 49.23,
+        "lastPriceSource": "github"
       },
       {
         "id": "BCAB-2026-10-14-1792013920056-4",
@@ -5469,7 +5525,7 @@
         "direction": "short",
         "entryDate": "2026-10-14",
         "exitPrice": 1.63,
-        "lastPrice": 1.63,
+        "lastPrice": 1.735,
         "peakPrice": 1.25,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 30)",
@@ -5620,7 +5676,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "rolledForMomentum": 0,
@@ -5764,7 +5820,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 61.41,
+        "lastPrice": 49.925,
         "rationale": [
           "Fundamentals: Solid fundamentals; watch the weakest step below. (conviction 68)",
           "Research grade B (70/100 percentile)",
@@ -5921,7 +5977,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "rolledForMomentum": 0,
@@ -6340,7 +6396,7 @@
         "direction": "short",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 0.2029,
+        "lastPrice": 2.825,
         "rationale": [
           "Fundamentals: Speculative with weak fundamentals - high risk of permanent loss. (conviction 13)",
           "Research grade C- (32/100 percentile)",
@@ -6497,7 +6553,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "rolledForMomentum": 0,
@@ -6565,7 +6621,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": null,
-        "lastPrice": 430,
+        "lastPrice": 355.72,
         "rationale": [
           "Fundamentals: High-quality business at a defensible price. (conviction 75)",
           "Research grade A- (80/100 percentile)",
@@ -6726,7 +6782,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "rolledForMomentum": 0,
@@ -6783,7 +6839,7 @@
         "direction": "long",
         "entryDate": "2026-10-14",
         "exitPrice": 16.415,
-        "lastPrice": 16.415,
+        "lastPrice": 13.325,
         "peakPrice": 21.43,
         "rationale": [
           "Fundamentals: High-quality business at a defensible price. (conviction 75)",
@@ -6944,7 +7000,7 @@
           ],
           "couldHaveDoneBetter": null
         },
-        "lastPriceSource": "finnhub",
+        "lastPriceSource": "github",
         "signalsThatHurt": [],
         "soldStillStrong": false,
         "rolledForMomentum": 0,
@@ -7244,7 +7300,7 @@
           }
         },
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastPrice": 393.970001,
+        "lastPrice": 359.9,
         "lastPriceLocal": 393.970001,
         "scoreNow": 0.163,
         "lastReview": {
@@ -7486,7 +7542,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "VLO-2026-10-16-runner-1792194396",
@@ -7606,7 +7663,7 @@
           }
         },
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastPrice": 368.399994,
+        "lastPrice": 356.63,
         "lastPriceLocal": 368.399994,
         "scoreNow": 0.169,
         "lastReview": {
@@ -7848,7 +7905,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PSX-2026-10-16-runner-1792194396",
@@ -7989,7 +8047,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastPrice": 262.48999,
+        "lastPrice": 246.21,
         "lastPriceLocal": 262.48999,
         "scoreNow": 0.18,
         "lastReview": {
@@ -8233,7 +8291,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHEL-2026-10-16-runner-1792194396",
@@ -8379,7 +8438,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-06T15:09:24+00:00",
-        "lastPrice": 98.86,
+        "lastPrice": 93.465,
         "lastPriceLocal": 98.86,
         "scoreNow": 0.194,
         "lastReview": {
@@ -8628,7 +8687,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EOG-2026-10-16-runner-1792194396",
@@ -8773,7 +8833,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-06T15:09:24+00:00",
-        "lastPrice": 147.835007,
+        "lastPrice": 141.32,
         "lastPriceLocal": 147.835007,
         "scoreNow": 0.156,
         "lastReview": {
@@ -9022,7 +9082,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "OXY-2026-10-16-runner-1792194396",
@@ -9176,7 +9237,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-06T15:09:24+00:00",
-        "lastPrice": 56.625,
+        "lastPrice": 49.925,
         "lastPriceLocal": 56.625,
         "scoreNow": 0.131,
         "lastReview": {
@@ -9423,7 +9484,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ACN-2026-10-17-runner-1792195684",
@@ -9549,7 +9611,7 @@
           }
         },
         "updatedAt": "2026-11-18T16:36:01+00:00",
-        "lastPrice": 232.82,
+        "lastPrice": 223.77,
         "lastPriceLocal": 232.82,
         "scoreNow": 0.121,
         "lastReview": {
@@ -9797,7 +9859,8 @@
         "exitAt": "2026-11-18T16:35:00+00:00",
         "exitQuoteAt": "2026-11-18T16:30:02+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "COP-2026-10-17-runner-1792195684",
@@ -9943,7 +10006,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-19T14:36:47+00:00",
-        "lastPrice": 135.755,
+        "lastPrice": 129.53,
         "lastPriceLocal": 135.755,
         "scoreNow": 0.078,
         "lastReview": {
@@ -10213,7 +10276,8 @@
         "exitAt": "2026-11-19T14:35:00+00:00",
         "exitQuoteAt": "2026-11-19T14:32:34+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NEM-2026-10-17-runner-1792195684",
@@ -10338,7 +10402,7 @@
           }
         },
         "updatedAt": "2026-11-13T14:36:28+00:00",
-        "lastPrice": 112.98,
+        "lastPrice": 106.36,
         "lastPriceLocal": 112.98,
         "scoreNow": 0.182,
         "lastReview": {
@@ -10582,7 +10646,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CVX-2026-10-17-runner-1792195684",
@@ -10729,7 +10794,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-19T14:36:47+00:00",
-        "lastPrice": 207.945,
+        "lastPrice": 200.81,
         "lastPriceLocal": 207.945,
         "scoreNow": 0.055,
         "lastReview": {
@@ -11001,7 +11066,8 @@
         "exitAt": "2026-11-19T14:35:00+00:00",
         "exitQuoteAt": "2026-11-19T14:32:34+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "META-2026-10-17-runner-1792195684",
@@ -11127,7 +11193,7 @@
           }
         },
         "updatedAt": "2026-11-09T15:09:35+00:00",
-        "lastPrice": 639.61,
+        "lastPrice": 712.68,
         "lastPriceLocal": 639.61,
         "scoreNow": 0.139,
         "lastReview": {
@@ -11373,7 +11439,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHOP-2026-10-17-runner-1792195684",
@@ -11489,7 +11556,7 @@
           }
         },
         "updatedAt": "2026-10-30T18:07:05+00:00",
-        "lastPrice": 154.49,
+        "lastPrice": 168.24,
         "lastPriceLocal": 154.49,
         "scoreNow": 0.252,
         "lastReview": {
@@ -11652,7 +11719,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PLTR-2026-10-17-runner-1792203754",
@@ -11773,7 +11841,7 @@
           }
         },
         "updatedAt": "2026-11-09T14:36:33+00:00",
-        "lastPrice": 165.67,
+        "lastPrice": 203.95,
         "lastPriceLocal": 165.67,
         "scoreNow": 0.023,
         "lastReview": {
@@ -12019,7 +12087,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MSFT-2026-10-17-runner-1792203754",
@@ -12167,7 +12236,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-11-13T15:09:44+00:00",
-        "lastPrice": 520.78,
+        "lastPrice": 452.74,
         "lastPriceLocal": 520.78,
         "scoreNow": 0.174,
         "lastReview": {
@@ -12418,7 +12487,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SSNLF-2026-10-17-runner-1792203754",
@@ -12778,7 +12848,8 @@
         "exitAt": "2026-11-18T16:35:00+00:00",
         "exitQuoteAt": "2026-11-18T16:20:05+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MU-2026-10-17-runner-1792203754",
@@ -12894,7 +12965,7 @@
           }
         },
         "updatedAt": "2026-11-04T16:06:47+00:00",
-        "lastPrice": 803.12,
+        "lastPrice": 801.935,
         "lastPriceLocal": 803.12,
         "scoreNow": 0.216,
         "lastReview": {
@@ -13121,7 +13192,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "GME-2026-10-17-runner-1792203754",
@@ -13247,7 +13319,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-10-26T15:06:47+00:00",
-        "lastPrice": 24.665,
+        "lastPrice": 21.555,
         "lastPriceLocal": 24.665,
         "scoreNow": 0.196,
         "lastReview": {
@@ -13361,7 +13433,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TEAM-2026-10-17-runner-1792203754",
@@ -13506,7 +13579,7 @@
           "scanAsOf": "2026-10-15"
         },
         "updatedAt": "2026-10-29T18:34:12+00:00",
-        "lastPrice": 205.565,
+        "lastPrice": 125.895,
         "lastPriceLocal": 205.565,
         "scoreNow": 0.218,
         "lastReview": {
@@ -13656,7 +13729,8 @@
           "notes": []
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SBLK-2026-10-09-1791533157298-0",
@@ -13821,7 +13895,7 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 27.79,
+        "lastPrice": 27.72,
         "lastPriceSource": "github",
         "returnPct": -8.8,
         "pnl": 0,
@@ -14040,7 +14114,7 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 2.13,
+        "lastPrice": 2.825,
         "lastPriceSource": "github",
         "returnPct": 5.75,
         "pnl": 0,
@@ -14259,8 +14333,8 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 205.28,
-        "lastPriceSource": "finnhub",
+        "lastPrice": 210.37,
+        "lastPriceSource": "github",
         "returnPct": 1.95,
         "pnl": 0,
         "partialSells": [
@@ -14473,7 +14547,7 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 103.53,
+        "lastPrice": 135.6,
         "lastPriceSource": "github",
         "returnPct": 5.24,
         "pnl": 0,
@@ -14686,8 +14760,8 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 1.25,
-        "lastPriceSource": "finnhub",
+        "lastPrice": 1.11,
+        "lastPriceSource": "github",
         "returnPct": -5.93,
         "pnl": -409.59,
         "_exitSignal": {
@@ -15064,8 +15138,8 @@
           "learned": null,
           "couldHaveDoneBetter": null
         },
-        "lastPrice": 0.2381,
-        "lastPriceSource": "finnhub",
+        "lastPrice": 2.825,
+        "lastPriceSource": "github",
         "returnPct": 22.69,
         "pnl": 1636.38,
         "partialSells": [
@@ -15358,7 +15432,7 @@
         "entryQuoteAt": "2026-10-23T17:00:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-02T14:37:04+00:00",
-        "lastPrice": 183.74,
+        "lastPrice": 153.64,
         "lastPriceLocal": 183.74,
         "scoreNow": 0.419,
         "optionMarkSource": "chain 2026-10-31T00:03",
@@ -15536,7 +15610,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BP-2026-10-23-runner-1792775954",
@@ -15714,7 +15789,7 @@
         "entryQuoteAt": "2026-10-23T17:05:07+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-03T14:35:51+00:00",
-        "lastPrice": 47.6,
+        "lastPrice": 41.855,
         "lastPriceLocal": 47.6,
         "scoreNow": 0.205,
         "lastReview": {
@@ -15899,7 +15974,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DVN-2026-10-23-runner-1792775954",
@@ -16080,7 +16156,7 @@
         "entryQuoteAt": "2026-10-23T17:00:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-04T16:36:50+00:00",
-        "lastPrice": 45.19,
+        "lastPrice": 40.905,
         "lastPriceLocal": 45.19,
         "scoreNow": 0.222,
         "lastReview": {
@@ -16295,7 +16371,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AMGN-2026-10-26-runner-1793023818-opt",
@@ -16516,7 +16593,7 @@
         "entryQuoteAt": "2026-10-26T14:00:10+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-04T14:36:27+00:00",
-        "lastPrice": 471.665,
+        "lastPrice": 475.64,
         "lastPriceLocal": 471.665,
         "scoreNow": 0.322,
         "optionMarkSource": "model (Black-Scholes, entry IV)",
@@ -16707,7 +16784,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ESTC-2026-10-26-runner-1793023818-opt",
@@ -16970,7 +17048,7 @@
         "entryQuoteAt": "2026-10-26T13:50:07+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:13:33+00:00",
-        "lastPrice": 91.85,
+        "lastPrice": 78.94,
         "lastPriceLocal": 91.85,
         "scoreNow": 0.115,
         "optionMarkSource": "chain 2026-11-02T15:05",
@@ -17150,7 +17228,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "OKE-2026-10-26-runner-1793023818-opt",
@@ -17397,7 +17476,7 @@
         "entryQuoteAt": "2026-10-26T14:00:10+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-04T17:08:52+00:00",
-        "lastPrice": 88.24,
+        "lastPrice": 89.98,
         "lastPriceLocal": 88.24,
         "scoreNow": 0.167,
         "optionMarkSource": "chain 2026-11-04T17:05",
@@ -17611,7 +17690,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NVDA-2026-10-26-runner-1793023818-opt",
@@ -17859,7 +17939,7 @@
         "entryQuoteAt": "2026-10-26T14:00:10+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastPrice": 190.414993,
+        "lastPrice": 139.86,
         "lastPriceLocal": 190.414993,
         "scoreNow": 0.166,
         "optionMarkSource": "chain 2026-11-05T14:51",
@@ -18090,7 +18170,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PBRG-2026-10-28-runner-1793212117",
@@ -18521,7 +18602,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-04T15:37:00+00:00",
         "lastMarketCap": null,
-        "lastPrice": 728,
+        "lastPrice": 644.37,
         "lastPriceLocal": 728,
         "scoreNow": 0.306,
         "lastReview": {
@@ -18628,7 +18709,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TSM-2026-10-29-runner-1793298852-opt",
@@ -18871,7 +18953,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-05T14:35:43+00:00",
         "lastMarketCap": 1969589369820,
-        "lastPrice": 379.755,
+        "lastPrice": 355.72,
         "lastPriceLocal": 379.755,
         "scoreNow": 0.315,
         "optionMarkSource": "chain 2026-11-04T20:51",
@@ -19031,7 +19113,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "A-2026-10-29-runner-1793298852-opt",
@@ -19252,7 +19335,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:09:35+00:00",
         "lastMarketCap": 49656130930,
-        "lastPrice": 176.13,
+        "lastPrice": 185.31,
         "lastPriceLocal": 176.13,
         "scoreNow": 0.208,
         "optionMarkSource": "chain 2026-11-09T14:50",
@@ -19459,7 +19542,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PFE-2026-10-29-runner-1793298852-opt",
@@ -19706,7 +19790,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-02T14:37:04+00:00",
         "lastMarketCap": 174011036545,
-        "lastPrice": 30.53,
+        "lastPrice": 25.905,
         "lastPriceLocal": 30.53,
         "scoreNow": 0.165,
         "optionMarkSource": "chain 2026-10-31T00:03",
@@ -19813,7 +19897,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "XOM-2026-11-02-runner-1793632279-opt",
@@ -20086,7 +20171,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:35:46+00:00",
         "lastMarketCap": 671399215018,
-        "lastPrice": 164.59,
+        "lastPrice": 153.64,
         "lastPriceLocal": 164.59,
         "scoreNow": 0.259,
         "optionMarkSource": "chain",
@@ -20261,7 +20346,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "LLY-2026-11-02-runner-1793632279",
@@ -20294,8 +20380,8 @@
         "trims": [],
         "fees": 2.2,
         "realizedPL": 0,
-        "pnl": -297.91,
-        "returnPct": 0,
+        "pnl": -289.38,
+        "returnPct": -6.58,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -20495,7 +20581,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "lastMarketCap": 1170750734039,
-        "lastPrice": 1314.35,
+        "lastPrice": 1317.085,
         "lastPriceLocal": 1314.35,
         "scoreNow": 0.354,
         "lastReview": {
@@ -20743,7 +20829,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 1317.085
+        }
       },
       {
         "id": "REGN-2026-11-02-runner-1793632279",
@@ -20776,8 +20868,8 @@
         "trims": [],
         "fees": 2.09,
         "realizedPL": 0,
-        "pnl": 322.09,
-        "returnPct": 0,
+        "pnl": 325.4,
+        "returnPct": 7.79,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -20991,7 +21083,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "lastMarketCap": 106852323383,
-        "lastPrice": 1032.91,
+        "lastPrice": 1033.67,
         "lastPriceLocal": 1032.91,
         "scoreNow": 0.442,
         "lastReview": {
@@ -21239,7 +21331,13 @@
         ],
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 1033.67
+        }
       },
       {
         "id": "VRTX-2026-11-02-runner-1793632279",
@@ -21272,8 +21370,8 @@
         "trims": [],
         "fees": 1.39,
         "realizedPL": 0,
-        "pnl": -175.13,
-        "returnPct": 0,
+        "pnl": -169.19,
+        "returnPct": -6.07,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -21487,7 +21585,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
         "lastMarketCap": 133637166823,
-        "lastPrice": 527.09,
+        "lastPrice": 528.29,
         "lastPriceLocal": 527.09,
         "scoreNow": 0.212,
         "lastReview": {
@@ -21714,7 +21812,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 528.29
+        }
       },
       {
         "id": "NUE-2026-11-03-runner-1793718445",
@@ -21747,8 +21851,8 @@
         "trims": [],
         "fees": 1.77,
         "realizedPL": 0,
-        "pnl": -155.77,
-        "returnPct": 0,
+        "pnl": -165.09,
+        "returnPct": -4.67,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -21948,7 +22052,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-03T15:07:25+00:00",
         "lastMarketCap": 59553970048,
-        "lastPrice": 264.75,
+        "lastPrice": 264.02,
         "lastPriceLocal": 264.75,
         "scoreNow": 0.347,
         "lastReview": {
@@ -22175,7 +22279,13 @@
         },
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 264.02
+        }
       },
       {
         "id": "SQQQ-2026-11-04-runner-1793805126",
@@ -22365,7 +22475,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-18T14:37:17+00:00",
         "lastMarketCap": null,
-        "lastPrice": 45.895,
+        "lastPrice": 39.725,
         "lastPriceLocal": 45.895,
         "scoreNow": 0.428,
         "lastReview": {
@@ -22543,7 +22653,8 @@
         "exitQuoteAt": "2026-11-18T14:32:44+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AMGN-2026-11-05-runner-1793891255",
@@ -22576,8 +22687,8 @@
         "trims": [],
         "fees": 2.18,
         "realizedPL": 0,
-        "pnl": -58.76,
-        "returnPct": 0,
+        "pnl": -49.77,
+        "returnPct": -1.14,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -22760,7 +22871,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "lastMarketCap": 256743644784,
-        "lastPrice": 474.65,
+        "lastPrice": 475.64,
         "lastPriceLocal": 474.65,
         "scoreNow": 0.303,
         "lastReview": {
@@ -23008,7 +23119,13 @@
         ],
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 475.64
+        }
       },
       {
         "id": "ZSL-2026-11-05-runner-1793891255",
@@ -23200,7 +23317,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-13T15:36:24+00:00",
         "lastMarketCap": null,
-        "lastPrice": 39.9,
+        "lastPrice": 48.22,
         "lastPriceLocal": 39.9,
         "scoreNow": 0.272,
         "lastReview": {
@@ -23325,7 +23442,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "AZN-2026-11-05-runner-1793891255",
@@ -23358,8 +23476,8 @@
         "trims": [],
         "fees": 2.16,
         "realizedPL": 0,
-        "pnl": -398.51,
-        "returnPct": 0,
+        "pnl": -393.55,
+        "returnPct": -9.12,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -23539,7 +23657,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "lastMarketCap": 269628248537,
-        "lastPrice": 173.85,
+        "lastPrice": 174.07,
         "lastPriceLocal": 173.85,
         "scoreNow": 0.284,
         "lastReview": {
@@ -23766,7 +23884,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 174.07
+        }
       },
       {
         "id": "IDXX-2026-11-05-runner-1793891255",
@@ -23799,8 +23923,8 @@
         "trims": [],
         "fees": 2.03,
         "realizedPL": 0,
-        "pnl": 114.6,
-        "returnPct": 0,
+        "pnl": 122.81,
+        "returnPct": 3.02,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -23976,7 +24100,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
         "lastMarketCap": 56154124250,
-        "lastPrice": 712.74,
+        "lastPrice": 714.14,
         "lastPriceLocal": 712.74,
         "scoreNow": 0.367,
         "lastReview": {
@@ -24203,7 +24327,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 714.14
+        }
       },
       {
         "id": "NDAQ-2026-11-05-runner-1793891255",
@@ -24455,7 +24585,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-12T15:08:02+00:00",
         "lastMarketCap": 61627254281,
-        "lastPrice": 110.25,
+        "lastPrice": 112.66,
         "lastPriceLocal": 110.25,
         "scoreNow": 0.249,
         "lastReview": {
@@ -24614,7 +24744,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DIS-2026-11-05-runner-1793891255-opt",
@@ -24868,7 +24999,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-12T15:08:02+00:00",
         "lastMarketCap": 206339071992,
-        "lastPrice": 119.5,
+        "lastPrice": 128.86,
         "lastPriceLocal": 119.5,
         "scoreNow": 0.233,
         "optionMarkSource": "chain 2026-11-12T14:50",
@@ -25049,7 +25180,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SPXS-2026-11-06-runner-1793977764",
@@ -25261,7 +25393,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T16:05:21+00:00",
         "lastMarketCap": null,
-        "lastPrice": 28.13,
+        "lastPrice": 27.34,
         "lastPriceLocal": 28.13,
         "scoreNow": 0.098,
         "lastReview": {
@@ -25444,7 +25576,8 @@
         "exitQuoteAt": "2026-11-19T16:03:08+00:00",
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PG-2026-11-06-runner-1793977764",
@@ -25477,8 +25610,8 @@
         "trims": [],
         "fees": 2,
         "realizedPL": 0,
-        "pnl": 210.18,
-        "returnPct": 0,
+        "pnl": 216.48,
+        "returnPct": 5.4,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -25669,7 +25802,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-06T15:09:24+00:00",
         "lastMarketCap": 403641909947,
-        "lastPrice": 174.15,
+        "lastPrice": 174.41,
         "lastPriceLocal": 174.15,
         "scoreNow": 0.278,
         "lastReview": {
@@ -25896,7 +26029,13 @@
         },
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 174.41
+        }
       },
       {
         "id": "CBOE-2026-11-06-runner-1793977764",
@@ -26127,7 +26266,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T14:35:33+00:00",
         "lastMarketCap": 37840576381,
-        "lastPrice": 362.7,
+        "lastPrice": 367.21,
         "lastPriceLocal": 362.7,
         "scoreNow": 0.183,
         "lastReview": {
@@ -26372,7 +26511,8 @@
         "exitQuoteAt": "2026-11-20T14:32:54+00:00",
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EOG-2026-11-09-runner-1794236974-opt",
@@ -26633,7 +26773,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-02T15:05:29+00:00",
         "lastMarketCap": 80608740204,
-        "lastPrice": 155.47,
+        "lastPrice": 141.32,
         "lastPriceLocal": 155.47,
         "scoreNow": 0.285,
         "optionMarkSource": "chain",
@@ -26891,7 +27031,8 @@
         "exitQuoteAt": "2026-12-02T15:00:05+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SHEL-2026-11-09-runner-1794236975-opt",
@@ -26924,8 +27065,8 @@
         "trims": [],
         "fees": 7.8,
         "realizedPL": 0,
-        "pnl": -487.8,
-        "returnPct": -21.68,
+        "pnl": 484.43,
+        "returnPct": 64.59,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -27153,7 +27294,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:09:35+00:00",
         "lastMarketCap": 261688777223,
-        "lastPrice": 93.35,
+        "lastPrice": 93.465,
         "lastPriceLocal": 93.35,
         "scoreNow": 0.34,
         "optionMarkSource": "chain",
@@ -27382,7 +27523,9 @@
         ],
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 2.06
       },
       {
         "id": "IPAR-2026-11-09-runner-1794236975",
@@ -27415,8 +27558,8 @@
         "trims": [],
         "fees": 1.93,
         "realizedPL": 0,
-        "pnl": -98.94,
-        "returnPct": 0,
+        "pnl": -103.21,
+        "returnPct": -2.67,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -27613,7 +27756,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:09:35+00:00",
         "lastMarketCap": 4240131215,
-        "lastPrice": 132.39,
+        "lastPrice": 132.24,
         "lastPriceLocal": 132.39,
         "scoreNow": 0.255,
         "lastReview": {
@@ -27861,7 +28004,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PPG-2026-11-09-runner-1794236975",
@@ -28078,7 +28222,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-17T15:08:06+00:00",
         "lastMarketCap": 27181744279,
-        "lastPrice": 123.05,
+        "lastPrice": 115.75,
         "lastPriceLocal": 123.05,
         "scoreNow": 0.068,
         "lastReview": {
@@ -28266,7 +28410,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BRK-B-2026-11-10-runner-1794323488",
@@ -28299,8 +28444,8 @@
         "trims": [],
         "fees": 1.13,
         "realizedPL": 0,
-        "pnl": -21.33,
-        "returnPct": 0,
+        "pnl": -15.36,
+        "returnPct": -0.68,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -28486,7 +28631,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-10T15:11:29+00:00",
         "lastMarketCap": 1218241863987,
-        "lastPrice": 573.42,
+        "lastPrice": 574.955,
         "lastPriceLocal": 573.42,
         "scoreNow": 0.274,
         "lastReview": {
@@ -28713,7 +28858,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "A-2026-11-11-runner-1794409756-opt",
@@ -28952,7 +29098,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-14T14:35:38+00:00",
         "lastMarketCap": 50011362365,
-        "lastPrice": 177.44,
+        "lastPrice": 185.31,
         "lastPriceLocal": 177.44,
         "scoreNow": 0.07,
         "optionMarkSource": "chain 2026-12-11T20:50",
@@ -29214,7 +29360,8 @@
         "exitQuoteAt": "2026-12-14T14:32:34+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "KO-2026-11-11-runner-1794409756-opt",
@@ -29247,7 +29394,7 @@
         "trims": [],
         "fees": 0.65,
         "realizedPL": 0,
-        "pnl": -186.72,
+        "pnl": -186.07,
         "returnPct": -20.79,
         "won": false,
         "exitReason": "open",
@@ -29443,7 +29590,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-11T15:09:16+00:00",
         "lastMarketCap": 401216920553,
-        "lastPrice": 93.265,
+        "lastPrice": 93.355,
         "lastPriceLocal": 93.265,
         "scoreNow": 0.266,
         "optionMarkSource": "model (Black-Scholes, entry IV)",
@@ -29672,7 +29819,9 @@
         ],
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 7.09
       },
       {
         "id": "GME-2026-11-11-runner-1794409756-opt",
@@ -29906,7 +30055,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-09T15:06:51+00:00",
         "lastMarketCap": 13253240750,
-        "lastPrice": 26.27,
+        "lastPrice": 21.555,
         "lastPriceLocal": 26.27,
         "scoreNow": 0.223,
         "optionMarkSource": "chain 2026-12-09T14:51",
@@ -30168,7 +30317,8 @@
         "exitQuoteAt": "2026-12-09T15:00:07+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EW-2026-11-12-runner-1794496082",
@@ -30201,8 +30351,8 @@
         "trims": [],
         "fees": 1.97,
         "realizedPL": 0,
-        "pnl": 28.22,
-        "returnPct": 0,
+        "pnl": 28.59,
+        "returnPct": 0.73,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -30416,7 +30566,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-12T15:08:02+00:00",
         "lastMarketCap": 61004627681,
-        "lastPrice": 106.095,
+        "lastPrice": 106.105,
         "lastPriceLocal": 106.095,
         "scoreNow": 0.318,
         "lastReview": {
@@ -30643,7 +30793,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 106.105
+        }
       },
       {
         "id": "XOM-2026-11-12-runner-1794496082-opt",
@@ -30880,7 +31036,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-23T17:05:26+00:00",
         "lastMarketCap": 645088256777,
-        "lastPrice": 158.14,
+        "lastPrice": 153.64,
         "lastPriceLocal": 158.14,
         "scoreNow": 0.169,
         "optionMarkSource": "chain 2026-11-23T16:51",
@@ -31087,7 +31243,8 @@
         "exitQuoteAt": "2026-11-23T17:00:04+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "JPM-2026-11-12-runner-1794496082-opt",
@@ -31341,7 +31498,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T14:36:47+00:00",
         "lastMarketCap": 867083042039,
-        "lastPrice": 326.51,
+        "lastPrice": 304.92,
         "lastPriceLocal": 326.51,
         "scoreNow": -0.047,
         "optionMarkSource": "chain 2026-11-18T20:50",
@@ -31499,7 +31656,8 @@
         "exitQuoteAt": "2026-11-19T14:32:34+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MPC-2026-11-13-runner-1794582583",
@@ -31532,8 +31690,8 @@
         "trims": [],
         "fees": 2.02,
         "realizedPL": 0,
-        "pnl": -431.37,
-        "returnPct": 0,
+        "pnl": -434.13,
+        "returnPct": -10.72,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -31721,7 +31879,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-13T15:09:44+00:00",
         "lastMarketCap": 98069263497,
-        "lastPrice": 360.175,
+        "lastPrice": 359.9,
         "lastPriceLocal": 360.175,
         "scoreNow": 0.273,
         "lastReview": {
@@ -31969,7 +32127,13 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 359.9
+        }
       },
       {
         "id": "SOXL-2026-11-16-runner-1794841851",
@@ -32168,7 +32332,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-16T18:06:41+00:00",
         "lastMarketCap": null,
-        "lastPrice": 50.035,
+        "lastPrice": 44.755,
         "lastPriceLocal": 50.035,
         "scoreNow": -0.734,
         "lastReview": {
@@ -32229,7 +32393,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "WGMI-2026-11-16-runner-1794841851",
@@ -32428,7 +32593,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-16T18:06:41+00:00",
         "lastMarketCap": null,
-        "lastPrice": 24.29,
+        "lastPrice": 24.1,
         "lastPriceLocal": 24.29,
         "scoreNow": -0.719,
         "lastReview": {
@@ -32487,7 +32652,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TAN-2026-11-16-runner-1794841851",
@@ -32681,7 +32847,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-16T18:06:41+00:00",
         "lastMarketCap": null,
-        "lastPrice": 40.265,
+        "lastPrice": 38.64,
         "lastPriceLocal": 40.265,
         "scoreNow": -0.312,
         "lastReview": {
@@ -32740,7 +32906,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BEAM-2026-11-16-runner-1794841851",
@@ -32973,7 +33140,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-03T15:35:19+00:00",
         "lastMarketCap": 2890115957,
-        "lastPrice": 27.925,
+        "lastPrice": 27,
         "lastPriceLocal": 27.925,
         "scoreNow": -0.029,
         "lastReview": {
@@ -33240,7 +33407,8 @@
         "exitQuoteAt": "2026-12-03T15:20:07+00:00",
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "GLD-2026-11-16-runner-1794841851",
@@ -33434,7 +33602,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-16T18:06:41+00:00",
         "lastMarketCap": null,
-        "lastPrice": 352.97,
+        "lastPrice": 334.62,
         "lastPriceLocal": 352.97,
         "scoreNow": -0.314,
         "lastReview": {
@@ -33493,7 +33661,8 @@
         },
         "regimeCallCorrect": false,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CC=F-2026-11-17-runner-1794928086",
@@ -33757,7 +33926,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-30T14:35:42+00:00",
         "lastMarketCap": null,
-        "lastPrice": 5236,
+        "lastPrice": 5595,
         "lastPriceLocal": 5236,
         "scoreNow": 0.166,
         "lastReview": {
@@ -33913,7 +34082,8 @@
         "exitQuoteAt": "2026-11-30T14:32:34+00:00",
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "HO=F-2026-11-17-runner-1794928086",
@@ -34197,7 +34367,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-02T14:35:27+00:00",
         "lastMarketCap": null,
-        "lastPrice": 3.8219,
+        "lastPrice": 3.3513,
         "lastPriceLocal": 3.8219,
         "scoreNow": -0.048,
         "lastReview": {
@@ -34378,7 +34548,8 @@
         "exitQuoteAt": "2026-12-02T14:32:35+00:00",
         "regimeCallCorrect": true,
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SQQQ-2026-11-18-runner-1795014486",
@@ -34588,7 +34759,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T15:35:32+00:00",
         "lastMarketCap": null,
-        "lastPrice": 52.98,
+        "lastPrice": 39.725,
         "lastPriceLocal": 52.98,
         "scoreNow": 0.397,
         "lastReview": {
@@ -34681,7 +34852,8 @@
         "exitAt": "2026-11-20T15:35:00+00:00",
         "exitQuoteAt": "2026-11-20T15:33:08+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "STETH-USD-2026-11-18-runner-1795014486",
@@ -34980,7 +35152,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-18T15:36:01+00:00",
         "lastMarketCap": 17264175310,
-        "lastPrice": 1770.158081,
+        "lastPrice": 1494.735596,
         "lastPriceLocal": 1770.158081,
         "scoreNow": -0.775,
         "sharesAtExit": 0.359,
@@ -35029,7 +35201,8 @@
         "exitAt": "2026-11-18T15:35:01+00:00",
         "exitQuoteAt": "2026-11-18T15:34:01+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-18-runner-1795014486",
@@ -35234,7 +35407,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T14:35:33+00:00",
         "lastMarketCap": null,
-        "lastPrice": 53.39,
+        "lastPrice": 48.22,
         "lastPriceLocal": 53.39,
         "scoreNow": 0.436,
         "lastReview": {
@@ -35314,7 +35487,8 @@
         "exitAt": "2026-11-20T14:35:00+00:00",
         "exitQuoteAt": "2026-11-20T14:32:48+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "VALE-2026-11-19-runner-1795100984",
@@ -35347,8 +35521,8 @@
         "trims": [],
         "fees": 0.89,
         "realizedPL": 0,
-        "pnl": 59.58,
-        "returnPct": 0,
+        "pnl": 48.68,
+        "returnPct": 3.44,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -35553,7 +35727,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "lastMarketCap": 41302183222,
-        "lastPrice": 9.705,
+        "lastPrice": 9.695,
         "lastPriceLocal": 9.705,
         "scoreNow": -0.12,
         "lastReview": {
@@ -35779,7 +35953,9 @@
           "date": "2026-11-20"
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "dividendCarry": 12.67
       },
       {
         "id": "STETH-USD-2026-11-19-runner-1795100984",
@@ -36074,7 +36250,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:35:58+00:00",
         "lastMarketCap": 17962664137,
-        "lastPrice": 1793.212769,
+        "lastPrice": 1494.735596,
         "lastPriceLocal": 1793.212769,
         "scoreNow": -0.471,
         "sharesAtExit": 0.3726,
@@ -36124,7 +36300,8 @@
         "exitAt": "2026-11-19T15:35:00+00:00",
         "exitQuoteAt": "2026-11-19T15:33:07+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "COIN-2026-11-19-runner-1795100984",
@@ -36157,8 +36334,8 @@
         "trims": [],
         "fees": 1.16,
         "realizedPL": 0,
-        "pnl": 404.18,
-        "returnPct": 0,
+        "pnl": 413.98,
+        "returnPct": 17.92,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -36362,7 +36539,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "lastMarketCap": 24728905420,
-        "lastPrice": 93.4,
+        "lastPrice": 92.92,
         "lastPriceLocal": 93.4,
         "scoreNow": -0.136,
         "lastReview": {
@@ -36588,7 +36765,8 @@
           "date": "2026-11-20"
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "MOS-2026-11-19-runner-1795100984",
@@ -36621,8 +36799,8 @@
         "trims": [],
         "fees": 0.53,
         "realizedPL": 0,
-        "pnl": -103.41,
-        "returnPct": 0,
+        "pnl": -94.45,
+        "returnPct": -8.55,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -36819,7 +36997,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
         "lastMarketCap": 6890561677,
-        "lastPrice": 21.675,
+        "lastPrice": 21.445,
         "lastPriceLocal": 21.675,
         "scoreNow": 0.002,
         "lastReview": {
@@ -37066,7 +37244,14 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "dividendCarry": 3.42,
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 21.445
+        }
       },
       {
         "id": "GC=F-2026-11-19-runner-1795100984",
@@ -37348,7 +37533,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-04T14:35:42+00:00",
         "lastMarketCap": null,
-        "lastPrice": 3731.600098,
+        "lastPrice": 3671,
         "lastPriceLocal": 3731.600098,
         "scoreNow": 0.122,
         "lastReview": {
@@ -37526,7 +37711,8 @@
         "exitAt": "2026-12-04T14:35:00+00:00",
         "exitQuoteAt": "2026-12-04T14:32:34+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-20-runner-1795187375",
@@ -37763,7 +37949,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-27T14:35:30+00:00",
         "lastMarketCap": null,
-        "lastPrice": 47.228,
+        "lastPrice": 48.22,
         "lastPriceLocal": 47.228,
         "scoreNow": 0.453,
         "lastReview": {
@@ -37833,7 +38019,8 @@
         "exitAt": "2026-11-27T14:35:01+00:00",
         "exitQuoteAt": "2026-11-27T14:34:58+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "CBOE-2026-11-20-runner-1795187375",
@@ -37866,8 +38053,8 @@
         "trims": [],
         "fees": 0.53,
         "realizedPL": 0,
-        "pnl": 12.93,
-        "returnPct": 0,
+        "pnl": 14.21,
+        "returnPct": 1.34,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -38128,7 +38315,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T15:09:35+00:00",
         "lastMarketCap": 38265199364,
-        "lastPrice": 366.77,
+        "lastPrice": 367.21,
         "lastPriceLocal": 366.77,
         "scoreNow": 0.339,
         "lastReview": {
@@ -38363,7 +38550,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 367.21
+        }
       },
       {
         "id": "EWZ-2026-11-20-runner-1795187375",
@@ -38686,7 +38879,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T15:35:32+00:00",
         "lastMarketCap": null,
-        "lastPrice": 29.24,
+        "lastPrice": 29.655,
         "lastPriceLocal": 29.24,
         "scoreNow": -0.511,
         "sharesAtExit": 30.953,
@@ -38752,7 +38945,8 @@
         "exitAt": "2026-11-20T15:35:00+00:00",
         "exitQuoteAt": "2026-11-20T15:33:08+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BNB-USD-2026-11-20-runner-1795187375",
@@ -39080,7 +39274,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-20T15:35:32+00:00",
         "lastMarketCap": 72829306744,
-        "lastPrice": 552.960022,
+        "lastPrice": 441.890015,
         "lastPriceLocal": 552.960022,
         "scoreNow": -0.489,
         "sharesAtExit": 1.4137,
@@ -39144,7 +39338,8 @@
         "exitAt": "2026-11-20T15:35:00+00:00",
         "exitQuoteAt": "2026-11-20T15:33:08+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "XRP-USD-2026-11-23-runner-1795446414",
@@ -39505,7 +39700,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-23T15:07:40+00:00",
         "lastMarketCap": 63132993030,
-        "lastPrice": 0.9932,
+        "lastPrice": 0.7669,
         "lastPriceLocal": 0.9932,
         "scoreNow": -0.622,
         "sharesAtExit": 610.9901,
@@ -39569,7 +39764,8 @@
         "exitAt": "2026-11-23T15:07:13+00:00",
         "exitQuoteAt": "2026-11-23T15:03:11+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DOGE-USD-2026-11-23-runner-1795446414",
@@ -39930,7 +40126,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-23T15:07:40+00:00",
         "lastMarketCap": 9282379118,
-        "lastPrice": 0.0592,
+        "lastPrice": 0.04737,
         "lastPriceLocal": 0.0592,
         "scoreNow": -0.618,
         "sharesAtExit": 9799.9437,
@@ -39994,7 +40190,8 @@
         "exitAt": "2026-11-23T15:07:13+00:00",
         "exitQuoteAt": "2026-11-23T15:03:11+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BA-2026-11-23-runner-1795446414",
@@ -40027,8 +40224,8 @@
         "trims": [],
         "fees": 0.51,
         "realizedPL": 0,
-        "pnl": 27.67,
-        "returnPct": 0,
+        "pnl": 28.31,
+        "returnPct": 2.75,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -40299,7 +40496,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-23T15:06:54+00:00",
         "lastMarketCap": 123899540343,
-        "lastPrice": 156.35,
+        "lastPrice": 156.25,
         "lastPriceLocal": 156.35,
         "scoreNow": 0.013,
         "lastReview": {
@@ -40513,7 +40710,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 156.25
+        }
       },
       {
         "id": "SH-2026-11-23-runner-1795446414",
@@ -40775,7 +40978,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-30T14:35:42+00:00",
         "lastMarketCap": null,
-        "lastPrice": 33.83,
+        "lastPrice": 34.03,
         "lastPriceLocal": 33.83,
         "scoreNow": -0.192,
         "lastReview": {
@@ -40853,7 +41056,8 @@
         "exitAt": "2026-11-30T14:35:00+00:00",
         "exitQuoteAt": "2026-11-30T14:33:18+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "INTC-2026-11-24-runner-1795532766",
@@ -40886,8 +41090,8 @@
         "trims": [],
         "fees": 0.7,
         "realizedPL": 0,
-        "pnl": -35.84,
-        "returnPct": 0,
+        "pnl": -34.24,
+        "returnPct": -2.46,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -41103,7 +41307,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-24T15:06:07+00:00",
         "lastMarketCap": 309253264222,
-        "lastPrice": 58.185,
+        "lastPrice": 58.12,
         "lastPriceLocal": 58.185,
         "scoreNow": -0.011,
         "lastReview": {
@@ -41317,7 +41521,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ENPH-2026-11-24-runner-1795532767",
@@ -41350,8 +41555,8 @@
         "trims": [],
         "fees": 0.92,
         "realizedPL": 0,
-        "pnl": -138.43,
-        "returnPct": 0,
+        "pnl": -149.71,
+        "returnPct": -8.16,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -41567,7 +41772,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-24T15:06:07+00:00",
         "lastMarketCap": 2895697857,
-        "lastPrice": 21.885,
+        "lastPrice": 22.01,
         "lastPriceLocal": 21.885,
         "scoreNow": -0.054,
         "lastReview": {
@@ -41781,7 +41986,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TEM-2026-11-25-runner-1795619282",
@@ -42036,7 +42242,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-30T14:35:42+00:00",
         "lastMarketCap": 10442493554,
-        "lastPrice": 57.25,
+        "lastPrice": 67.87,
         "lastPriceLocal": 57.25,
         "scoreNow": -0.099,
         "lastReview": {
@@ -42152,7 +42358,8 @@
         "exitAt": "2026-11-30T14:35:00+00:00",
         "exitQuoteAt": "2026-11-30T14:32:34+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "FIG-2026-11-25-runner-1795619284",
@@ -42402,7 +42609,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-02T19:05:28+00:00",
         "lastMarketCap": 9617313608,
-        "lastPrice": 17.955,
+        "lastPrice": 14.64,
         "lastPriceLocal": 17.955,
         "scoreNow": -0.076,
         "lastReview": {
@@ -42570,7 +42777,8 @@
         "exitAt": "2026-12-02T19:05:01+00:00",
         "exitQuoteAt": "2026-12-02T19:00:06+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "NOW-2026-11-27-runner-1795792041",
@@ -42603,8 +42811,8 @@
         "trims": [],
         "fees": 0.9,
         "realizedPL": 0,
-        "pnl": 274.09,
-        "returnPct": 0,
+        "pnl": 276.98,
+        "returnPct": 15.35,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -42852,7 +43060,7 @@
         "entrySession": "early close (1:00 pm ET)",
         "updatedAt": "2026-11-27T15:07:21+00:00",
         "lastMarketCap": 82358712795,
-        "lastPrice": 79.35,
+        "lastPrice": 79.2,
         "lastPriceLocal": 79.35,
         "scoreNow": -0.087,
         "lastReview": {
@@ -43066,7 +43274,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SNOW-2026-11-27-runner-1795792041",
@@ -43350,7 +43559,7 @@
         "entrySession": "early close (1:00 pm ET)",
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "lastMarketCap": 108779918332,
-        "lastPrice": 305.39,
+        "lastPrice": 295.775,
         "lastPriceLocal": 305.39,
         "scoreNow": -0.057,
         "lastReview": {
@@ -43564,7 +43773,8 @@
         "exitAt": "2026-12-08T15:05:00+00:00",
         "exitQuoteAt": "2026-12-08T15:00:09+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ZSL-2026-11-30-runner-1796051268",
@@ -43834,7 +44044,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-08T14:35:36+00:00",
         "lastMarketCap": null,
-        "lastPrice": 44.27,
+        "lastPrice": 48.22,
         "lastPriceLocal": 44.27,
         "scoreNow": 0.435,
         "lastReview": {
@@ -43893,7 +44103,8 @@
         "exitAt": "2026-12-08T14:35:00+00:00",
         "exitQuoteAt": "2026-12-08T14:33:23+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "PDD-2026-11-30-runner-1796051269",
@@ -43926,8 +44137,8 @@
         "trims": [],
         "fees": 0.49,
         "realizedPL": 0,
-        "pnl": 4.54,
-        "returnPct": 0,
+        "pnl": 4.6,
+        "returnPct": 0.47,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -44221,7 +44432,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-11-30T15:07:49+00:00",
         "lastMarketCap": 124952861874,
-        "lastPrice": 87.785,
+        "lastPrice": 87.79,
         "lastPriceLocal": 87.785,
         "scoreNow": 0.412,
         "lastReview": {
@@ -44447,7 +44658,13 @@
           "date": "2026-12-18"
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 87.79
+        }
       },
       {
         "id": "TSLL-2026-11-30-runner-1796051269",
@@ -44720,7 +44937,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-08T14:35:36+00:00",
         "lastMarketCap": null,
-        "lastPrice": 8.14,
+        "lastPrice": 9.72,
         "lastPriceLocal": 8.14,
         "scoreNow": 0.27,
         "lastReview": {
@@ -44781,7 +44998,8 @@
         "exitAt": "2026-12-08T14:35:00+00:00",
         "exitQuoteAt": "2026-12-08T14:33:23+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "SSNLF-2026-12-01-runner-1796137606",
@@ -45325,7 +45543,13 @@
           "date": "2026-12-18"
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 65.209999
+        }
       },
       {
         "id": "SPOT-2026-12-01-runner-1796137606",
@@ -45358,8 +45582,8 @@
         "trims": [],
         "fees": 0.51,
         "realizedPL": 0,
-        "pnl": -43.04,
-        "returnPct": 0,
+        "pnl": -42.13,
+        "returnPct": -4.1,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -45652,7 +45876,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-01T15:06:46+00:00",
         "lastMarketCap": 122936085546,
-        "lastPrice": 598.155,
+        "lastPrice": 598.71,
         "lastPriceLocal": 598.155,
         "scoreNow": 0.359,
         "lastReview": {
@@ -45878,7 +46102,13 @@
           "date": "2026-12-18"
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 598.71
+        }
       },
       {
         "id": "POOL-2026-12-03-runner-1796310464",
@@ -45911,8 +46141,8 @@
         "trims": [],
         "fees": 0.35,
         "realizedPL": 0,
-        "pnl": -40.82,
-        "returnPct": 0,
+        "pnl": -40.14,
+        "returnPct": -5.8,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -46204,7 +46434,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-03T15:07:44+00:00",
         "lastMarketCap": 7196217038,
-        "lastPrice": 201.45,
+        "lastPrice": 201.66,
         "lastPriceLocal": 201.45,
         "scoreNow": 0.361,
         "lastReview": {
@@ -46418,7 +46648,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 201.66
+        }
       },
       {
         "id": "STZ-2026-12-03-runner-1796310464",
@@ -46451,8 +46687,8 @@
         "trims": [],
         "fees": 0.37,
         "realizedPL": 0,
-        "pnl": -28.33,
-        "returnPct": 0,
+        "pnl": -26.36,
+        "returnPct": -3.58,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -46746,7 +46982,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-03T15:07:44+00:00",
         "lastMarketCap": 23153259278,
-        "lastPrice": 136.82,
+        "lastPrice": 137.2,
         "lastPriceLocal": 136.82,
         "scoreNow": 0.263,
         "lastReview": {
@@ -46960,7 +47196,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 137.2
+        }
       },
       {
         "id": "BUG-2026-12-04-runner-1796396796",
@@ -47273,7 +47515,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-15T14:35:35+00:00",
         "lastMarketCap": null,
-        "lastPrice": 52.77,
+        "lastPrice": 59.715,
         "lastPriceLocal": 52.77,
         "scoreNow": 0.036,
         "lastReview": {
@@ -47416,7 +47658,8 @@
         "exitAt": "2026-12-15T14:35:01+00:00",
         "exitQuoteAt": "2026-12-15T14:32:54+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "IBB-2026-12-04-runner-1796396796",
@@ -47449,8 +47692,8 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -29.95,
-        "returnPct": 0,
+        "pnl": -28.48,
+        "returnPct": -2.76,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -47696,7 +47939,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-04T15:06:36+00:00",
         "lastMarketCap": 15398124000,
-        "lastPrice": 220.92,
+        "lastPrice": 221.245,
         "lastPriceLocal": 220.92,
         "scoreNow": 0.273,
         "lastReview": {
@@ -47855,7 +48098,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 221.245
+        }
       },
       {
         "id": "QLYS-2026-12-04-runner-1796396796",
@@ -47888,8 +48137,8 @@
         "trims": [],
         "fees": 0.92,
         "realizedPL": 0,
-        "pnl": -16.95,
-        "returnPct": 0,
+        "pnl": -12.58,
+        "returnPct": -0.69,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -48178,7 +48427,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-04T15:06:36+00:00",
         "lastMarketCap": 8427831259,
-        "lastPrice": 241.42,
+        "lastPrice": 242,
         "lastPriceLocal": 241.42,
         "scoreNow": 0.249,
         "lastReview": {
@@ -48376,7 +48625,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ACN-2026-12-07-runner-1796656050",
@@ -48717,7 +48967,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-10T16:35:22+00:00",
         "lastMarketCap": 141794712304,
-        "lastPrice": 240.03,
+        "lastPrice": 223.77,
         "lastPriceLocal": 240.03,
         "scoreNow": 0.264,
         "lastReview": {
@@ -48865,7 +49115,8 @@
         "exitAt": "2026-12-10T16:35:01+00:00",
         "exitQuoteAt": "2026-12-10T16:30:03+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "YUM-2026-12-07-runner-1796656053",
@@ -48898,8 +49149,8 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -19.17,
-        "returnPct": 0,
+        "pnl": -17.16,
+        "returnPct": -1.66,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -49189,7 +49440,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-07T15:07:34+00:00",
         "lastMarketCap": 44748223838,
-        "lastPrice": 166.81,
+        "lastPrice": 167.14,
         "lastPriceLocal": 166.81,
         "scoreNow": 0.272,
         "lastReview": {
@@ -49371,7 +49622,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 167.14
+        }
       },
       {
         "id": "ZSL-2026-12-08-runner-1796742533",
@@ -49633,7 +49890,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-10T14:35:42+00:00",
         "lastMarketCap": 7207468970.375,
-        "lastPrice": 43.985,
+        "lastPrice": 48.22,
         "lastPriceLocal": 43.985,
         "scoreNow": 0.087,
         "lastReview": {
@@ -49713,7 +49970,8 @@
         "exitAt": "2026-12-10T14:35:01+00:00",
         "exitQuoteAt": "2026-12-10T14:33:31+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "EXPD-2026-12-08-runner-1796742534",
@@ -49746,8 +50004,8 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -37.61,
-        "returnPct": 0,
+        "pnl": -36.73,
+        "returnPct": -3.56,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -50040,7 +50298,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "lastMarketCap": 25725300592,
-        "lastPrice": 199.25,
+        "lastPrice": 199.425,
         "lastPriceLocal": 199.25,
         "scoreNow": 0.302,
         "lastReview": {
@@ -50206,7 +50464,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 199.425
+        }
       },
       {
         "id": "JETS-2026-12-08-runner-1796742534",
@@ -50239,8 +50503,8 @@
         "trims": [],
         "fees": 0.48,
         "realizedPL": 0,
-        "pnl": 26.11,
-        "returnPct": 0,
+        "pnl": 23.68,
+        "returnPct": 2.48,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -50460,7 +50724,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "lastMarketCap": null,
-        "lastPrice": 28.175,
+        "lastPrice": 28.105,
         "lastPriceLocal": 28.175,
         "scoreNow": 0.204,
         "lastReview": {
@@ -50532,7 +50796,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 28.105
+        }
       },
       {
         "id": "AI-2026-12-09-runner-1796828811-opt",
@@ -50565,7 +50835,7 @@
         "trims": [],
         "fees": 1.95,
         "realizedPL": 0,
-        "pnl": 92.55,
+        "pnl": 94.5,
         "returnPct": 60.58,
         "won": false,
         "exitReason": "open",
@@ -51042,7 +51312,9 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 0.83
       },
       {
         "id": "HEI-2026-12-09-runner-1796828811",
@@ -51378,7 +51650,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-16T15:35:21+00:00",
         "lastMarketCap": 46451170515,
-        "lastPrice": 332.37,
+        "lastPrice": 348.79,
         "lastPriceLocal": 332.37,
         "scoreNow": 0.108,
         "lastReview": {
@@ -51554,7 +51826,8 @@
         "exitAt": "2026-12-16T15:35:00+00:00",
         "exitQuoteAt": "2026-12-16T15:20:07+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "LCID-2026-12-09-runner-1796828811-opt",
@@ -51904,7 +52177,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-17T16:35:20+00:00",
         "lastMarketCap": 1133283102,
-        "lastPrice": 2.86,
+        "lastPrice": 3.045,
         "lastPriceLocal": 2.86,
         "scoreNow": -0.42,
         "optionMarkSource": "model (Black-Scholes, entry IV)",
@@ -52097,7 +52370,8 @@
         "exitAt": "2026-12-17T16:35:01+00:00",
         "exitQuoteAt": "2026-12-17T16:30:04+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "ETHA-2026-12-10-runner-1796915320-opt",
@@ -52130,7 +52404,7 @@
         "trims": [],
         "fees": 0.65,
         "realizedPL": 0,
-        "pnl": -72.06,
+        "pnl": -71.41,
         "returnPct": -24.8,
         "won": false,
         "exitReason": "open",
@@ -52407,7 +52681,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-10T15:08:40+00:00",
         "lastMarketCap": 4643442858.96,
-        "lastPrice": 33.94,
+        "lastPrice": 33.77,
         "lastPriceLocal": 33.94,
         "scoreNow": -0.215,
         "optionMarkSource": "model (Black-Scholes, entry IV)",
@@ -52462,7 +52736,9 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 2.17
       },
       {
         "id": "STLA-2026-12-11-runner-1797001655-opt",
@@ -52495,7 +52771,7 @@
         "trims": [],
         "fees": 5.85,
         "realizedPL": 0,
-        "pnl": 106.65,
+        "pnl": 112.5,
         "returnPct": 35.71,
         "won": false,
         "exitReason": "open",
@@ -52925,7 +53201,9 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 0.47
       },
       {
         "id": "ZW=F-2026-12-14-runner-1797260798",
@@ -52959,7 +53237,7 @@
         "fees": 0.72,
         "realizedPL": 0,
         "pnl": 21.21,
-        "returnPct": 0,
+        "returnPct": 1.47,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -53394,7 +53672,8 @@
           }
         },
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "DJT-2026-12-15-runner-1797347282-opt",
@@ -53427,7 +53706,7 @@
         "trims": [],
         "fees": 5.2,
         "realizedPL": 0,
-        "pnl": 2.8,
+        "pnl": 8,
         "returnPct": 2.56,
         "won": false,
         "exitReason": "open",
@@ -53725,7 +54004,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-15T15:08:02+00:00",
         "lastMarketCap": 817186891,
-        "lastPrice": 2.935,
+        "lastPrice": 2.99,
         "lastPriceLocal": 2.935,
         "scoreNow": -0.189,
         "optionMarkSource": "chain 2026-12-18T20:20",
@@ -53817,7 +54096,9 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "optionValue": 0.4
       },
       {
         "id": "MCHI-2026-12-17-runner-1797519998",
@@ -54167,7 +54448,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-17T15:35:13+00:00",
         "lastMarketCap": null,
-        "lastPrice": 46.235,
+        "lastPrice": 46.53,
         "lastPriceLocal": 46.235,
         "scoreNow": -0.459,
         "sharesAtExit": 36.6857,
@@ -54225,7 +54506,8 @@
         "exitAt": "2026-12-17T15:35:01+00:00",
         "exitQuoteAt": "2026-12-17T15:20:05+00:00",
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "BUG-2026-12-18-runner-1797606510",
@@ -54258,8 +54540,8 @@
         "trims": [],
         "fees": 0.7,
         "realizedPL": 0,
-        "pnl": -2.23,
-        "returnPct": 0,
+        "pnl": -1.06,
+        "returnPct": -0.08,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -54538,7 +54820,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-18T15:08:30+00:00",
         "lastMarketCap": null,
-        "lastPrice": 59.665,
+        "lastPrice": 59.715,
         "lastPriceLocal": 59.665,
         "scoreNow": 0.452,
         "lastReview": {
@@ -54566,7 +54848,8 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github"
       },
       {
         "id": "TSM-2026-12-18-runner-1797606510",
@@ -54599,8 +54882,8 @@
         "trims": [],
         "fees": 0.33,
         "realizedPL": 0,
-        "pnl": 11.8,
-        "returnPct": 0,
+        "pnl": 11.14,
+        "returnPct": 1.69,
         "won": false,
         "exitReason": "open",
         "status": "open",
@@ -54888,7 +55171,7 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-18T15:08:30+00:00",
         "lastMarketCap": 1846747511205,
-        "lastPrice": 356.07,
+        "lastPrice": 355.72,
         "lastPriceLocal": 356.07,
         "scoreNow": 0.382,
         "lastReview": {
@@ -54926,7 +55209,13 @@
           }
         ],
         "_fromRepo": true,
-        "_runnerSynced": true
+        "_runnerSynced": true,
+        "lastPriceSource": "github",
+        "_exitSignal": {
+          "reason": "horizon",
+          "date": "2026-12-18",
+          "price": 355.72
+        }
       }
     ],
     "lastRunDate": "2026-10-15",
@@ -55051,7 +55340,7 @@
       },
       {
         "date": "2026-12-18",
-        "value": 88853.04
+        "value": 88850.61
       }
     ],
     "transactions": [
