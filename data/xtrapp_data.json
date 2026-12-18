@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-18T20:05:47.103Z",
+  "updatedAt": "2026-12-18T20:06:02.778Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -55504,6 +55504,25 @@
         "value": 2662702000,
         "note": "suggested: total assets - total liabilities",
         "setAt": "2026-12-18T20:05:44.080Z"
+      }
+    },
+    "CICB": {
+      "incomeQuarterly|2026-09-30|epsdiluted": {
+        "value": -0.0722,
+        "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
+        "setAt": "2026-12-18T20:05:57.161Z"
+      }
+    },
+    "CICC": {
+      "income|2024-12-31|epsdiluted": {
+        "value": 0.6329,
+        "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
+        "setAt": "2026-12-18T20:05:58.995Z"
+      },
+      "incomeQuarterly|2026-09-30|epsdiluted": {
+        "value": -0.0722,
+        "note": "suggested: net income / diluted average shares (per ordinary share, in the statements' currency - an ADR's EPS is this x its ADR ratio)",
+        "setAt": "2026-12-18T20:05:59.754Z"
       }
     }
   },
