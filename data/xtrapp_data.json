@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-18T20:05:13.391Z",
+  "updatedAt": "2026-12-18T20:05:25.393Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -55452,7 +55452,8 @@
     "rev-newsFix-1792703120634": "2026-10-22T21:07:00.377Z",
     "fin:AVGO:missing:ae338df8e978": "2026-12-18T20:04:26.493Z",
     "fin:SNOW:missing:fff9f2174118": "2026-12-18T20:04:32.375Z",
-    "fin:SMG:missing:a35bb0dad9cb": "2026-12-18T20:05:10.377Z"
+    "fin:SMG:missing:a35bb0dad9cb": "2026-12-18T20:05:10.377Z",
+    "fin:SPH:missing:8bbbc918faf4": "2026-12-18T20:05:22.370Z"
   },
   "finFixes": {
     "AVGO": {
@@ -55474,6 +55475,13 @@
         "value": -372400000,
         "note": "suggested: total assets - total liabilities",
         "setAt": "2026-12-18T20:05:10.377Z"
+      }
+    },
+    "SPH": {
+      "balance|2026-09-26|totalStockholdersEquity": {
+        "value": 651183000,
+        "note": "suggested: total assets - total liabilities",
+        "setAt": "2026-12-18T20:05:22.369Z"
       }
     }
   },
