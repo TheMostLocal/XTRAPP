@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-18T20:05:43.554Z",
+  "updatedAt": "2026-12-18T20:05:47.103Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -55497,6 +55497,13 @@
         "value": 19697520,
         "note": "suggested: total assets - total liabilities",
         "setAt": "2026-12-18T20:05:40.545Z"
+      }
+    },
+    "FUBO": {
+      "balance|2026-09-30|totalStockholdersEquity": {
+        "value": 2662702000,
+        "note": "suggested: total assets - total liabilities",
+        "setAt": "2026-12-18T20:05:44.080Z"
       }
     }
   },
