@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-24T02:58:21.965Z",
+  "updatedAt": "2026-12-24T03:06:28.833Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -469,6 +469,11 @@
           "t": "2026-12-24T02:57:47.213Z",
           "p": 0.005418879470941659,
           "price": 140.81
+        },
+        {
+          "t": "2026-12-24T03:03:09.718Z",
+          "p": 0.005418879470941659,
+          "price": 140.81
         }
       ],
       "source": "import",
@@ -543,7 +548,7 @@
         },
         {
           "date": "2026-12-24",
-          "prob": 0.005418879470941659,
+          "prob": 0.00558989672269832,
           "price": 140.81
         }
       ],
@@ -551,9 +556,50 @@
         "decision": "confirmed",
         "at": "2026-10-22T21:03:35.113Z"
       }
+    },
+    {
+      "id": "t1798081379649",
+      "ticker": "SPY",
+      "strike": 850,
+      "direction": "above",
+      "initialDays": 372,
+      "createdAt": "2026-12-24T03:02:59.649Z",
+      "targetDate": "2027-12-31T00:00:00.000Z",
+      "manualPrior": 0.73,
+      "weights": {
+        "ai": 0.26885622032104767,
+        "hist": 0.16268937734768082,
+        "val": 0.13826891330796734,
+        "macro": 0.06913445665398367,
+        "cross": 0.07681606294887076,
+        "manual": 0.2842349694204496
+      },
+      "createdProb": 0.5202295404499082,
+      "createdPrice": 734.44,
+      "status": "active",
+      "snapshots": [
+        {
+          "t": "2026-12-24T03:03:09.718Z",
+          "p": 0.5202295404499082,
+          "price": 734.44
+        }
+      ],
+      "source": "import",
+      "sourceText": "SPY $850 by year end 2027",
+      "sourceAuthor": "imported",
+      "sourcePostedAt": "2026-12-23T00:00:00.000Z",
+      "probTimeline": [
+        {
+          "date": "2026-12-24",
+          "prob": 0.6011813369688874,
+          "price": 734.44
+        }
+      ]
     }
   ],
-  "thesesDeleted": {},
+  "thesesDeleted": {
+    "t1798081563986": "2026-12-24T03:06:25.805Z"
+  },
   "calls": [
     {
       "id": "SPY-2026-12-18-1797693406265",
@@ -55978,7 +56024,92 @@
     "trendEngine": 1.067,
     "warning": 1.0166
   },
-  "reviewQueue": [],
+  "reviewQueue": [
+    {
+      "id": "rev-thesis-1798081570102",
+      "type": "thesis",
+      "thesisId": "t1798081563986",
+      "ticker": "CRWV",
+      "strike": 200,
+      "direction": "above",
+      "targetDate": "2027-12-31T00:00:00.000Z",
+      "sourceText": "$CRWV below $200 by year end 2027",
+      "thesis": {
+        "id": "t1798081563986",
+        "ticker": "CRWV",
+        "strike": 200,
+        "direction": "above",
+        "initialDays": 372,
+        "createdAt": "2026-12-24T03:06:03.986Z",
+        "targetDate": "2027-12-31T00:00:00.000Z",
+        "manualPrior": 0.5,
+        "weights": {
+          "ai": 0.35,
+          "hist": 0.18,
+          "val": 0.18,
+          "macro": 0.09,
+          "cross": 0.1,
+          "manual": 0.1
+        },
+        "createdProb": null,
+        "createdPrice": null,
+        "status": "active",
+        "snapshots": [],
+        "source": "import",
+        "sourceText": "$CRWV below $200 by year end 2027",
+        "sourceAuthor": "imported",
+        "sourcePostedAt": "2026-12-23T00:00:00.000Z"
+      },
+      "allTickers": [
+        "CRWV"
+      ],
+      "brainSentiment": "neutral",
+      "confidence": 0,
+      "queuedAt": "2026-12-24T03:06:10.102Z"
+    },
+    {
+      "id": "rev-thesis-1798081389400",
+      "type": "thesis",
+      "thesisId": "t1798081379649",
+      "ticker": "SPY",
+      "strike": 850,
+      "direction": "above",
+      "targetDate": "2027-12-31T00:00:00.000Z",
+      "sourceText": "SPY $850 by year end 2027",
+      "thesis": {
+        "id": "t1798081379649",
+        "ticker": "SPY",
+        "strike": 850,
+        "direction": "above",
+        "initialDays": 372,
+        "createdAt": "2026-12-24T03:02:59.649Z",
+        "targetDate": "2027-12-31T00:00:00.000Z",
+        "manualPrior": 0.5,
+        "weights": {
+          "ai": 0.35,
+          "hist": 0.18,
+          "val": 0.18,
+          "macro": 0.09,
+          "cross": 0.1,
+          "manual": 0.1
+        },
+        "createdProb": null,
+        "createdPrice": 734.44,
+        "status": "active",
+        "snapshots": [],
+        "source": "import",
+        "sourceText": "SPY $850 by year end 2027",
+        "sourceAuthor": "imported",
+        "sourcePostedAt": "2026-12-23T00:00:00.000Z"
+      },
+      "allTickers": [
+        "SPY"
+      ],
+      "brainSentiment": "bullish",
+      "confidence": 0,
+      "queuedAt": "2026-12-24T03:03:09.400Z"
+    }
+  ],
   "reviewResolved": {
     "rev-thesis-1792449986747": "2026-10-22T21:03:35.113Z",
     "rev-newsFix-1792703120634": "2026-10-22T21:07:00.377Z",
