@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-xtrapp-v1",
-  "updatedAt": "2026-12-24T03:08:33.887Z",
+  "updatedAt": "2026-12-24T17:45:58.960Z",
   "lexicon": {
     "bull": {
       "buy": 2,
@@ -19919,14 +19919,14 @@
         "trims": [],
         "fees": 2.2,
         "realizedPL": 0,
-        "pnl": -254.44,
+        "pnl": -199.56,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.343,
-        "confidence": 0.762,
-        "longTermLean": 0.772,
+        "confidence": 0.773,
+        "longTermLean": 0.833,
         "components": {
           "trend": 0.723,
           "momentum": 0.66,
@@ -20119,43 +20119,27 @@
         "entryQuoteAt": "2026-11-02T15:00:13+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
-        "lastMarketCap": 1183158729433,
-        "lastPrice": 1328.28,
-        "lastPriceLocal": 1328.28,
-        "scoreNow": 0.263,
+        "lastMarketCap": 1198822480429,
+        "lastPrice": 1345.865,
+        "lastPriceLocal": 1345.865,
+        "scoreNow": 0.289,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.26 in its direction) · credit AA-",
-          "price": 1328.28,
-          "returnPct": -5.78,
-          "daysHeld": 36,
+          "reason": "thesis intact (aligned +0.29 in its direction) · credit AA-",
+          "price": 1345.865,
+          "returnPct": -4.54,
+          "daysHeld": 37,
           "horizonClass": "medium",
-          "scoreNow": 0.2628666448169205,
+          "scoreNow": 0.28900043545779946,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-02",
-            "days": 41,
+            "days": 40,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.43 in its direction) · credit AA-, positive",
-            "price": 1428.835,
-            "returnPct": 1.35,
-            "daysHeld": 25,
-            "horizonClass": "medium",
-            "scoreNow": 0.4251581364883847,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-02",
-              "days": 56,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -20331,6 +20315,22 @@
               "days": 41,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.29 in its direction) · credit AA-",
+            "price": 1345.865,
+            "returnPct": -4.54,
+            "daysHeld": 37,
+            "horizonClass": "medium",
+            "scoreNow": 0.28900043545779946,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-02",
+              "days": 40,
+              "time": "BMO"
+            }
           }
         ],
         "dividends": [
@@ -20401,14 +20401,14 @@
         "trims": [],
         "fees": 2.09,
         "realizedPL": 0,
-        "pnl": 361.7,
+        "pnl": 398.23,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.276,
-        "confidence": 0.788,
-        "longTermLean": 0.659,
+        "confidence": 0.833,
+        "longTermLean": 0.676,
         "components": {
           "trend": 0.249,
           "momentum": 0.583,
@@ -20615,43 +20615,27 @@
         "entryQuoteAt": "2026-11-02T14:50:12+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
-        "lastMarketCap": 107792661032,
-        "lastPrice": 1042,
-        "lastPriceLocal": 1042,
-        "scoreNow": 0.332,
+        "lastMarketCap": 108659553961,
+        "lastPrice": 1050.38,
+        "lastPriceLocal": 1050.38,
+        "scoreNow": 0.4,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.33 in its direction) · credit BBB+",
-          "price": 1042,
-          "returnPct": 8.65,
-          "daysHeld": 36,
+          "reason": "thesis intact (aligned +0.40 in its direction) · credit BBB+",
+          "price": 1050.38,
+          "returnPct": 9.53,
+          "daysHeld": 37,
           "horizonClass": "medium",
-          "scoreNow": 0.3321418865106675,
+          "scoreNow": 0.40025808325176354,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-28",
-            "days": 36,
+            "days": 35,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.44 in its direction) · credit BBB+",
-            "price": 1056.81,
-            "returnPct": 10.2,
-            "daysHeld": 25,
-            "horizonClass": "medium",
-            "scoreNow": 0.4359344598002101,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-28",
-              "days": 51,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -20827,6 +20811,22 @@
               "days": 36,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.40 in its direction) · credit BBB+",
+            "price": 1050.38,
+            "returnPct": 9.53,
+            "daysHeld": 37,
+            "horizonClass": "medium",
+            "scoreNow": 0.40025808325176354,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-28",
+              "days": 35,
+              "time": "AMC"
+            }
           }
         ],
         "creditBaseline": {
@@ -20897,14 +20897,14 @@
         "trims": [],
         "fees": 1.39,
         "realizedPL": 0,
-        "pnl": -206.07,
+        "pnl": -191.78,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.275,
-        "confidence": 0.591,
-        "longTermLean": 0.954,
+        "confidence": 0.734,
+        "longTermLean": 0.917,
         "components": {
           "trend": 0.102,
           "momentum": 0.509,
@@ -21111,43 +21111,27 @@
         "entryQuoteAt": "2026-11-02T14:50:12+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-02T15:11:20+00:00",
-        "lastMarketCap": 132053834161,
-        "lastPrice": 520.845,
-        "lastPriceLocal": 520.845,
-        "scoreNow": 0.113,
+        "lastMarketCap": 132785290149,
+        "lastPrice": 523.73,
+        "lastPriceLocal": 523.73,
+        "scoreNow": 0.186,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.11 - exits at the stop / target or the 180-session horizon · credit BBB+",
-          "price": 520.845,
-          "returnPct": -7.4,
-          "daysHeld": 36,
+          "reason": "signal faded to +0.19 - exits at the stop / target or the 180-session horizon · credit BBB+",
+          "price": 523.73,
+          "returnPct": -6.88,
+          "daysHeld": 37,
           "horizonClass": "long",
-          "scoreNow": 0.11299142505300984,
+          "scoreNow": 0.18634195764665648,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-10",
-            "days": 49,
+            "days": 48,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.26 in its direction) · credit BBB+",
-            "price": 539.83,
-            "returnPct": -4.02,
-            "daysHeld": 25,
-            "horizonClass": "long",
-            "scoreNow": 0.2577567440839926,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-11",
-              "days": 65,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -21323,6 +21307,22 @@
               "days": 49,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.19 - exits at the stop / target or the 180-session horizon · credit BBB+",
+            "price": 523.73,
+            "returnPct": -6.88,
+            "daysHeld": 37,
+            "horizonClass": "long",
+            "scoreNow": 0.18634195764665648,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-10",
+              "days": 48,
+              "time": "AMC"
+            }
           }
         ],
         "creditBaseline": {
@@ -21372,14 +21372,14 @@
         "trims": [],
         "fees": 1.77,
         "realizedPL": 0,
-        "pnl": -48.81,
+        "pnl": -27.41,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.348,
-        "confidence": 0.691,
-        "longTermLean": 0.772,
+        "confidence": 0.768,
+        "longTermLean": 0.754,
         "components": {
           "trend": 0.34,
           "momentum": 0.039,
@@ -21572,43 +21572,27 @@
         "entryQuoteAt": "2026-11-03T15:00:32+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-03T15:07:25+00:00",
-        "lastMarketCap": 61436749549,
-        "lastPrice": 273.12,
-        "lastPriceLocal": 273.12,
-        "scoreNow": 0.226,
+        "lastMarketCap": 61813530999,
+        "lastPrice": 274.795,
+        "lastPriceLocal": 274.795,
+        "scoreNow": 0.28,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.23 - exits at the stop / target or the 180-session horizon · credit A- (was BBB+), positive",
-          "price": 273.12,
-          "returnPct": -1.38,
-          "daysHeld": 35,
+          "reason": "thesis intact (aligned +0.28 in its direction) · credit A- (was BBB+), positive",
+          "price": 274.795,
+          "returnPct": -0.77,
+          "daysHeld": 36,
           "horizonClass": "long",
-          "scoreNow": 0.2259405786209978,
+          "scoreNow": 0.279910890655064,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-25",
-            "days": 33,
+            "days": 32,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.33 in its direction) · credit BBB+",
-            "price": 263.42,
-            "returnPct": -4.88,
-            "daysHeld": 24,
-            "horizonClass": "long",
-            "scoreNow": 0.32706134881899984,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-25",
-              "days": 48,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -21782,6 +21766,22 @@
             "catalyst": {
               "date": "2027-01-25",
               "days": 33,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.28 in its direction) · credit A- (was BBB+), positive",
+            "price": 274.795,
+            "returnPct": -0.77,
+            "daysHeld": 36,
+            "horizonClass": "long",
+            "scoreNow": 0.279910890655064,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-25",
+              "days": 32,
               "time": "AMC"
             }
           }
@@ -22201,14 +22201,14 @@
         "trims": [],
         "fees": 2.18,
         "realizedPL": 0,
-        "pnl": -86.01,
+        "pnl": -46.77,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.419,
-        "confidence": 0.694,
-        "longTermLean": 0.741,
+        "confidence": 0.74,
+        "longTermLean": 0.737,
         "components": {
           "trend": 0.526,
           "momentum": 0.497,
@@ -22384,43 +22384,27 @@
         "entryQuoteAt": "2026-11-05T15:00:58+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastMarketCap": 255120892941,
-        "lastPrice": 471.65,
-        "lastPriceLocal": 471.65,
-        "scoreNow": 0.17,
+        "lastMarketCap": 257457630161,
+        "lastPrice": 475.97,
+        "lastPriceLocal": 475.97,
+        "scoreNow": 0.249,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.17 - exits at the stop / target or the 180-session horizon · credit A-",
-          "price": 471.65,
-          "returnPct": -1.97,
-          "daysHeld": 33,
+          "reason": "signal faded to +0.25 - exits at the stop / target or the 180-session horizon · credit A-",
+          "price": 475.97,
+          "returnPct": -1.07,
+          "daysHeld": 34,
           "horizonClass": "long",
-          "scoreNow": 0.17017068277160372,
+          "scoreNow": 0.2486888916943878,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-01",
-            "days": 40,
+            "days": 39,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.35 in its direction) · credit A-",
-            "price": 482.39,
-            "returnPct": 0.26,
-            "daysHeld": 22,
-            "horizonClass": "long",
-            "scoreNow": 0.34619744232518856,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-01",
-              "days": 55,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -22594,6 +22578,22 @@
             "catalyst": {
               "date": "2027-02-01",
               "days": 40,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.25 - exits at the stop / target or the 180-session horizon · credit A-",
+            "price": 475.97,
+            "returnPct": -1.07,
+            "daysHeld": 34,
+            "horizonClass": "long",
+            "scoreNow": 0.2486888916943878,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-01",
+              "days": 39,
               "time": "AMC"
             }
           }
@@ -22983,14 +22983,14 @@
         "trims": [],
         "fees": 2.16,
         "realizedPL": 0,
-        "pnl": -312.88,
+        "pnl": -304.32,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.401,
-        "confidence": 0.773,
-        "longTermLean": 0.878,
+        "confidence": 0.812,
+        "longTermLean": 0.86,
         "components": {
           "trend": 0.581,
           "momentum": 0.478,
@@ -23163,43 +23163,27 @@
         "entryQuoteAt": "2026-11-05T14:50:29+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastMarketCap": 275521769650,
-        "lastPrice": 177.65,
-        "lastPriceLocal": 177.65,
-        "scoreNow": 0.211,
+        "lastMarketCap": 276111121905,
+        "lastPrice": 178.03,
+        "lastPriceLocal": 178.03,
+        "scoreNow": 0.278,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.21 - exits at the stop / target or the 180-session horizon · credit A+",
-          "price": 177.65,
-          "returnPct": -7.25,
-          "daysHeld": 33,
+          "reason": "thesis intact (aligned +0.28 in its direction) · credit A+",
+          "price": 178.03,
+          "returnPct": -7.05,
+          "daysHeld": 34,
           "horizonClass": "long",
-          "scoreNow": 0.21079763371646265,
+          "scoreNow": 0.2775327692290032,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-09",
-            "days": 48,
+            "days": 47,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.36 in its direction) · credit A+",
-            "price": 188.27,
-            "returnPct": -1.7,
-            "daysHeld": 22,
-            "horizonClass": "long",
-            "scoreNow": 0.3642694442563023,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-09",
-              "days": 63,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -23375,6 +23359,22 @@
               "days": 48,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.28 in its direction) · credit A+",
+            "price": 178.03,
+            "returnPct": -7.05,
+            "daysHeld": 34,
+            "horizonClass": "long",
+            "scoreNow": 0.2775327692290032,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-09",
+              "days": 47,
+              "time": "BMO"
+            }
           }
         ],
         "creditBaseline": {
@@ -23407,7 +23407,7 @@
         "exitDate": null,
         "entryPrice": 693.200012,
         "exitPrice": null,
-        "peakPrice": 727.58,
+        "peakPrice": 732.13,
         "priceBasis": "USD",
         "currency": "USD",
         "entryPriceLocal": 693.200012,
@@ -23424,14 +23424,14 @@
         "trims": [],
         "fees": 2.03,
         "realizedPL": 0,
-        "pnl": 171.99,
+        "pnl": 228.32,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.335,
-        "confidence": 0.762,
-        "longTermLean": 0.517,
+        "confidence": 0.794,
+        "longTermLean": 0.587,
         "components": {
           "trend": 1,
           "momentum": 0.502,
@@ -23600,43 +23600,27 @@
         "entryQuoteAt": "2026-11-05T15:00:58+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-05T15:07:35+00:00",
-        "lastMarketCap": 56925045981,
-        "lastPrice": 722.525,
-        "lastPriceLocal": 722.525,
-        "scoreNow": 0.271,
+        "lastMarketCap": 57681788012,
+        "lastPrice": 732.13,
+        "lastPriceLocal": 732.13,
+        "scoreNow": 0.325,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.27 in its direction) · credit A+",
-          "price": 722.525,
-          "returnPct": 4.23,
-          "daysHeld": 33,
+          "reason": "thesis intact (aligned +0.32 in its direction) · credit A+",
+          "price": 732.13,
+          "returnPct": 5.62,
+          "daysHeld": 34,
           "horizonClass": "medium",
-          "scoreNow": 0.2706378206815064,
+          "scoreNow": 0.32482930791880116,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-01",
-            "days": 40,
+            "days": 39,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.40 in its direction) · credit A+",
-            "price": 721.85,
-            "returnPct": 4.13,
-            "daysHeld": 22,
-            "horizonClass": "medium",
-            "scoreNow": 0.3980551159633444,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-01",
-              "days": 55,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -23810,6 +23794,22 @@
             "catalyst": {
               "date": "2027-02-01",
               "days": 40,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.32 in its direction) · credit A+",
+            "price": 732.13,
+            "returnPct": 5.62,
+            "daysHeld": 34,
+            "horizonClass": "medium",
+            "scoreNow": 0.32482930791880116,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-01",
+              "days": 39,
               "time": "AMC"
             }
           }
@@ -25102,14 +25102,14 @@
         "trims": [],
         "fees": 2,
         "realizedPL": 0,
-        "pnl": 240.59,
+        "pnl": 251.86,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.235,
-        "confidence": 0.617,
-        "longTermLean": 0.519,
+        "confidence": 0.654,
+        "longTermLean": 0.598,
         "components": {
           "trend": 0.445,
           "momentum": 0.412,
@@ -25293,43 +25293,27 @@
         "entryQuoteAt": "2026-11-06T15:00:54+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-06T15:09:24+00:00",
-        "lastMarketCap": 406550743012,
-        "lastPrice": 175.405,
-        "lastPriceLocal": 175.405,
-        "scoreNow": 0.157,
+        "lastMarketCap": 407628510840,
+        "lastPrice": 175.87,
+        "lastPriceLocal": 175.87,
+        "scoreNow": 0.221,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.16 - exits at the stop / target or the 180-session horizon · credit AA-",
-          "price": 175.405,
-          "returnPct": 6,
-          "daysHeld": 32,
+          "reason": "signal faded to +0.22 - exits at the stop / target or the 180-session horizon · credit AA-",
+          "price": 175.87,
+          "returnPct": 6.28,
+          "daysHeld": 33,
           "horizonClass": "long",
-          "scoreNow": 0.15709548748356036,
+          "scoreNow": 0.22051789689961218,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-20",
-            "days": 28,
+            "days": 27,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.27 in its direction) · credit AA-",
-            "price": 177.01,
-            "returnPct": 6.97,
-            "daysHeld": 21,
-            "horizonClass": "long",
-            "scoreNow": 0.27301071552743633,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-20",
-              "days": 43,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -25503,6 +25487,22 @@
             "catalyst": {
               "date": "2027-01-20",
               "days": 28,
+              "time": "BMO"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.22 - exits at the stop / target or the 180-session horizon · credit AA-",
+            "price": 175.87,
+            "returnPct": 6.28,
+            "daysHeld": 33,
+            "horizonClass": "long",
+            "scoreNow": 0.22051789689961218,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-20",
+              "days": 27,
               "time": "BMO"
             }
           }
@@ -26591,14 +26591,14 @@
         "trims": [],
         "fees": 7.8,
         "realizedPL": 0,
-        "pnl": 202.2,
-        "returnPct": 8.99,
+        "pnl": 307.2,
+        "returnPct": 13.65,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.283,
-        "confidence": 0.845,
-        "longTermLean": 0.96,
+        "confidence": 0.701,
+        "longTermLean": 0.914,
         "components": {
           "trend": 0.018,
           "momentum": 0.296,
@@ -26794,8 +26794,8 @@
         "optionNet": -1.25,
         "optionPremium": 1.25,
         "optionCredit": true,
-        "optionMark": -0.9,
-        "optionMarkAt": "2026-12-23",
+        "optionMark": -0.725,
+        "optionMarkAt": "2026-12-24",
         "optionDelta": 0.137,
         "optionIV": 0.2658,
         "optionWidth": 5,
@@ -26819,46 +26819,29 @@
         "entryQuoteAt": "2026-11-09T14:50:15+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:09:35+00:00",
-        "lastMarketCap": 272770409368,
-        "lastPrice": 97.38,
-        "lastPriceLocal": 97.38,
-        "scoreNow": 0.335,
+        "lastMarketCap": 274591119876,
+        "lastPrice": 98.03,
+        "lastPriceLocal": 98.03,
+        "scoreNow": 0.182,
         "optionMarkSource": "chain",
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
           "reason": "credit spread: keep 50 % of the credit, stop at 2x it, close a week out",
-          "price": 97.38,
-          "returnPct": 8.99,
-          "daysHeld": 31,
+          "price": 98.03,
+          "returnPct": 13.65,
+          "daysHeld": 32,
           "horizonClass": "medium",
-          "scoreNow": 0.3348140385622839,
+          "scoreNow": 0.1818759551235284,
           "markSource": "chain",
-          "optionMark": -0.9,
+          "optionMark": -0.725,
           "catalyst": {
             "date": "2027-02-04",
-            "days": 43,
+            "days": 42,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "credit spread: keep 50 % of the credit, stop at 2x it, close a week out",
-            "price": 99.715,
-            "returnPct": 12.99,
-            "daysHeld": 20,
-            "horizonClass": "medium",
-            "scoreNow": 0.26686267579608014,
-            "markSource": "chain",
-            "optionMark": -0.75,
-            "catalyst": {
-              "date": "2027-02-04",
-              "days": 58,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -27045,6 +27028,23 @@
               "days": 43,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "credit spread: keep 50 % of the credit, stop at 2x it, close a week out",
+            "price": 98.03,
+            "returnPct": 13.65,
+            "daysHeld": 32,
+            "horizonClass": "medium",
+            "scoreNow": 0.1818759551235284,
+            "markSource": "chain",
+            "optionMark": -0.725,
+            "catalyst": {
+              "date": "2027-02-04",
+              "days": 42,
+              "time": "BMO"
+            }
           }
         ],
         "regimeCallCorrect": false,
@@ -27082,14 +27082,14 @@
         "trims": [],
         "fees": 1.93,
         "realizedPL": 0,
-        "pnl": -357.53,
+        "pnl": -318.15,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.244,
-        "confidence": 0.729,
-        "longTermLean": 0.691,
+        "confidence": 0.761,
+        "longTermLean": 0.664,
         "components": {
           "trend": 0.696,
           "momentum": 0.383,
@@ -27279,43 +27279,27 @@
         "entryQuoteAt": "2026-11-09T14:50:15+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-09T15:09:35+00:00",
-        "lastMarketCap": 3948840383,
-        "lastPrice": 123.295,
-        "lastPriceLocal": 123.295,
-        "scoreNow": 0.221,
+        "lastMarketCap": 3993198566,
+        "lastPrice": 124.68,
+        "lastPriceLocal": 124.68,
+        "scoreNow": 0.268,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.22 - exits at the stop / target or the 40-session horizon · credit BBB+",
-          "price": 123.295,
-          "returnPct": -9.26,
-          "daysHeld": 31,
+          "reason": "thesis intact (aligned +0.27 in its direction) · credit BBB+",
+          "price": 124.68,
+          "returnPct": -8.24,
+          "daysHeld": 32,
           "horizonClass": "medium",
-          "scoreNow": 0.22125454774720993,
+          "scoreNow": 0.2677089792183865,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-19",
-            "days": 27,
+            "days": 26,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.32 in its direction) · credit BBB+",
-            "price": 139.755,
-            "returnPct": 2.86,
-            "daysHeld": 20,
-            "horizonClass": "medium",
-            "scoreNow": 0.31810262389043015,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-19",
-              "days": 42,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -27489,6 +27473,22 @@
             "catalyst": {
               "date": "2027-01-19",
               "days": 27,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.27 in its direction) · credit BBB+",
+            "price": 124.68,
+            "returnPct": -8.24,
+            "daysHeld": 32,
+            "horizonClass": "medium",
+            "scoreNow": 0.2677089792183865,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-19",
+              "days": 26,
               "time": "AMC"
             }
           }
@@ -27966,14 +27966,14 @@
         "trims": [],
         "fees": 1.13,
         "realizedPL": 0,
-        "pnl": 31.49,
+        "pnl": 32.93,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.418,
-        "confidence": 0.795,
-        "longTermLean": 0.661,
+        "confidence": 0.804,
+        "longTermLean": 0.614,
         "components": {
           "trend": 0.43,
           "momentum": 0.329,
@@ -28152,43 +28152,27 @@
         "entryQuoteAt": "2026-11-10T14:50:18+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-10T15:11:29+00:00",
-        "lastMarketCap": 1247071541858,
-        "lastPrice": 586.99,
-        "lastPriceLocal": 586.99,
-        "scoreNow": 0.249,
+        "lastMarketCap": 1247857613972,
+        "lastPrice": 587.36,
+        "lastPriceLocal": 587.36,
+        "scoreNow": 0.264,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.25 - exits at the stop / target or the 40-session horizon · credit AA-",
-          "price": 586.99,
-          "returnPct": 1.4,
-          "daysHeld": 30,
+          "reason": "thesis intact (aligned +0.26 in its direction) · credit AA-",
+          "price": 587.36,
+          "returnPct": 1.46,
+          "daysHeld": 31,
           "horizonClass": "medium",
-          "scoreNow": 0.2487426452933484,
+          "scoreNow": 0.26409645525649134,
           "markSource": null,
           "catalyst": {
             "date": "2027-03-01",
-            "days": 68,
+            "days": 67,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.29 in its direction) · credit AA-",
-            "price": 576.595,
-            "returnPct": -0.4,
-            "daysHeld": 19,
-            "horizonClass": "medium",
-            "scoreNow": 0.2941232372705782,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-03-01",
-              "days": 83,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -28362,6 +28346,22 @@
             "catalyst": {
               "date": "2027-03-01",
               "days": 68,
+              "time": "BMO"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.26 in its direction) · credit AA-",
+            "price": 587.36,
+            "returnPct": 1.46,
+            "daysHeld": 31,
+            "horizonClass": "medium",
+            "scoreNow": 0.26409645525649134,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-03-01",
+              "days": 67,
               "time": "BMO"
             }
           }
@@ -28914,14 +28914,14 @@
         "trims": [],
         "fees": 0.65,
         "realizedPL": 0,
-        "pnl": -170.66,
-        "returnPct": -19,
+        "pnl": -152.08,
+        "returnPct": -16.92,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.295,
-        "confidence": 0.677,
-        "longTermLean": 0.74,
+        "confidence": 0.715,
+        "longTermLean": 0.762,
         "components": {
           "trend": 0.296,
           "momentum": 0.339,
@@ -29088,8 +29088,8 @@
         "optionExpiry": "2027-05-21",
         "optionContracts": 1,
         "optionPremium": 8.95,
-        "optionMark": 7.2499,
-        "optionMarkAt": "2026-12-23",
+        "optionMark": 7.4357,
+        "optionMarkAt": "2026-12-24",
         "optionDelta": 0.6733,
         "optionIV": 0.2458,
         "optionChainAsOf": "2026-11-11T14:52:31.448981Z",
@@ -29109,46 +29109,29 @@
         "entryQuoteAt": "2026-11-11T15:00:25+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-11T15:09:16+00:00",
-        "lastMarketCap": 403238814593,
-        "lastPrice": 93.735,
-        "lastPriceLocal": 93.735,
-        "scoreNow": 0.133,
+        "lastMarketCap": 404722973315,
+        "lastPrice": 94.08,
+        "lastPriceLocal": 94.08,
+        "scoreNow": 0.197,
         "optionMarkSource": "model (Black-Scholes, entry IV)",
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
           "reason": "inside the plan: stop at −50%, take profit at +200%, roll off at 30 DTE",
-          "price": 93.735,
-          "returnPct": -19,
-          "daysHeld": 29,
+          "price": 94.08,
+          "returnPct": -16.92,
+          "daysHeld": 30,
           "horizonClass": "long",
-          "scoreNow": 0.1326921412812301,
+          "scoreNow": 0.19685225197237957,
           "markSource": "model (Black-Scholes, entry IV)",
-          "optionMark": 7.2499,
+          "optionMark": 7.4357,
           "catalyst": {
             "date": "2027-02-08",
-            "days": 47,
+            "days": 46,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "inside the plan: stop at −50%, take profit at +200%, roll off at 30 DTE",
-            "price": 96.935,
-            "returnPct": 8.11,
-            "daysHeld": 18,
-            "horizonClass": "long",
-            "scoreNow": 0.2546010864026719,
-            "markSource": "model (Black-Scholes, entry IV)",
-            "optionMark": 9.6755,
-            "catalyst": {
-              "date": "2027-02-09",
-              "days": 63,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -29333,6 +29316,23 @@
             "catalyst": {
               "date": "2027-02-08",
               "days": 47,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "inside the plan: stop at −50%, take profit at +200%, roll off at 30 DTE",
+            "price": 94.08,
+            "returnPct": -16.92,
+            "daysHeld": 30,
+            "horizonClass": "long",
+            "scoreNow": 0.19685225197237957,
+            "markSource": "model (Black-Scholes, entry IV)",
+            "optionMark": 7.4357,
+            "catalyst": {
+              "date": "2027-02-08",
+              "days": 46,
               "time": "AMC"
             }
           }
@@ -29868,14 +29868,14 @@
         "trims": [],
         "fees": 1.97,
         "realizedPL": 0,
-        "pnl": 11.96,
+        "pnl": 31.39,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.412,
-        "confidence": 0.714,
-        "longTermLean": 0.678,
+        "confidence": 0.774,
+        "longTermLean": 0.721,
         "components": {
           "trend": 0.707,
           "momentum": 0.405,
@@ -30082,43 +30082,27 @@
         "entryQuoteAt": "2026-11-12T15:00:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-12T15:08:02+00:00",
-        "lastMarketCap": 60754499488,
-        "lastPrice": 105.66,
-        "lastPriceLocal": 105.66,
-        "scoreNow": 0.196,
+        "lastMarketCap": 61053499328,
+        "lastPrice": 106.18,
+        "lastPriceLocal": 106.18,
+        "scoreNow": 0.291,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.20 - exits at the stop / target or the 180-session horizon · credit A",
-          "price": 105.66,
-          "returnPct": 0.3,
-          "daysHeld": 28,
+          "reason": "thesis intact (aligned +0.29 in its direction) · credit A",
+          "price": 106.18,
+          "returnPct": 0.8,
+          "daysHeld": 29,
           "horizonClass": "long",
-          "scoreNow": 0.1956138940704634,
+          "scoreNow": 0.29052011022402285,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-08",
-            "days": 47,
+            "days": 46,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "thesis intact (aligned +0.40 in its direction) · credit A, positive",
-            "price": 107.57,
-            "returnPct": 2.12,
-            "daysHeld": 17,
-            "horizonClass": "long",
-            "scoreNow": 0.4005068382812251,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-09",
-              "days": 63,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -30292,6 +30276,22 @@
             "catalyst": {
               "date": "2027-02-08",
               "days": 47,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.29 in its direction) · credit A",
+            "price": 106.18,
+            "returnPct": 0.8,
+            "daysHeld": 29,
+            "horizonClass": "long",
+            "scoreNow": 0.29052011022402285,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-08",
+              "days": 46,
               "time": "AMC"
             }
           }
@@ -31199,14 +31199,14 @@
         "trims": [],
         "fees": 2.02,
         "realizedPL": 0,
-        "pnl": -357.33,
+        "pnl": -368.23,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.331,
-        "confidence": 0.734,
-        "longTermLean": 0.866,
+        "confidence": 0.562,
+        "longTermLean": 0.823,
         "components": {
           "trend": -0.004,
           "momentum": 0.45,
@@ -31387,43 +31387,27 @@
         "entryQuoteAt": "2026-11-13T15:00:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-13T15:09:44+00:00",
-        "lastMarketCap": 100075982601,
-        "lastPrice": 367.545,
-        "lastPriceLocal": 367.545,
-        "scoreNow": 0.335,
+        "lastMarketCap": 99780556282,
+        "lastPrice": 366.46,
+        "lastPriceLocal": 366.46,
+        "scoreNow": 0.135,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.33 in its direction) · credit BBB",
-          "price": 367.545,
-          "returnPct": -8.82,
-          "daysHeld": 27,
+          "reason": "signal faded to +0.14 - exits at the stop / target or the 180-session horizon · credit BBB",
+          "price": 366.46,
+          "returnPct": -9.09,
+          "daysHeld": 28,
           "horizonClass": "long",
-          "scoreNow": 0.33481937771286807,
+          "scoreNow": 0.13506724610433846,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-01",
-            "days": 40,
+            "days": 39,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.17 - exits at the stop / target or the 180-session horizon · credit BBB, positive",
-            "price": 363.675,
-            "returnPct": -9.78,
-            "daysHeld": 16,
-            "horizonClass": "long",
-            "scoreNow": 0.172749548289183,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-01",
-              "days": 55,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -31597,6 +31581,22 @@
             "catalyst": {
               "date": "2027-02-01",
               "days": 40,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.14 - exits at the stop / target or the 180-session horizon · credit BBB",
+            "price": 366.46,
+            "returnPct": -9.09,
+            "daysHeld": 28,
+            "horizonClass": "long",
+            "scoreNow": 0.13506724610433846,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-01",
+              "days": 39,
               "time": "AMC"
             }
           }
@@ -35017,14 +35017,14 @@
         "trims": [],
         "fees": 0.89,
         "realizedPL": 0,
-        "pnl": 67.58,
+        "pnl": 57.8,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.412,
-        "confidence": 0.709,
-        "longTermLean": 0.495,
+        "confidence": 0.562,
+        "longTermLean": 0.501,
         "components": {
           "trend": -0.965,
           "momentum": -0.708,
@@ -35222,43 +35222,27 @@
         "entryQuoteAt": "2026-11-19T14:50:03+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
-        "lastMarketCap": 41110673093,
-        "lastPrice": 9.66,
-        "lastPriceLocal": 9.66,
-        "scoreNow": -0.209,
+        "lastMarketCap": 41344739917,
+        "lastPrice": 9.715,
+        "lastPriceLocal": 9.715,
+        "scoreNow": -0.135,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.21 - exits at the stop / target or the 40-session horizon · credit BB+",
-          "price": 9.66,
-          "returnPct": 3.78,
-          "daysHeld": 23,
+          "reason": "signal faded to +0.13 - exits at the stop / target or the 40-session horizon · credit BB+",
+          "price": 9.715,
+          "returnPct": 3.24,
+          "daysHeld": 24,
           "horizonClass": "medium",
-          "scoreNow": -0.2087121735985072,
+          "scoreNow": -0.13450558047994315,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-11",
-            "days": 50,
+            "days": 49,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.10 - exits at the stop / target or the 40-session horizon",
-            "price": 10.2,
-            "returnPct": -1.59,
-            "daysHeld": 12,
-            "horizonClass": "medium",
-            "scoreNow": -0.09890984598305161,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-11",
-              "days": 65,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -35432,6 +35416,22 @@
             "catalyst": {
               "date": "2027-02-11",
               "days": 50,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.13 - exits at the stop / target or the 40-session horizon · credit BB+",
+            "price": 9.715,
+            "returnPct": 3.24,
+            "daysHeld": 24,
+            "horizonClass": "medium",
+            "scoreNow": -0.13450558047994315,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-11",
+              "days": 49,
               "time": "AMC"
             }
           }
@@ -35829,14 +35829,14 @@
         "trims": [],
         "fees": 1.16,
         "realizedPL": 0,
-        "pnl": 323.06,
+        "pnl": 238.16,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.359,
-        "confidence": 0.652,
-        "longTermLean": 0.386,
+        "confidence": 0.692,
+        "longTermLean": 0.389,
         "components": {
           "trend": -1,
           "momentum": -0.792,
@@ -36033,43 +36033,27 @@
         "entryQuoteAt": "2026-11-19T15:00:04+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
-        "lastMarketCap": 25781338702,
-        "lastPrice": 97.375,
-        "lastPriceLocal": 97.375,
-        "scoreNow": -0.2,
+        "lastMarketCap": 26882754702,
+        "lastPrice": 101.535,
+        "lastPriceLocal": 101.535,
+        "scoreNow": -0.215,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.20 - exits at the stop / target or the 40-session horizon · credit BBB-",
-          "price": 97.375,
-          "returnPct": 13.98,
-          "daysHeld": 23,
+          "reason": "signal faded to +0.22 - exits at the stop / target or the 40-session horizon · credit BBB-",
+          "price": 101.535,
+          "returnPct": 10.31,
+          "daysHeld": 24,
           "horizonClass": "medium",
-          "scoreNow": -0.20048554343495145,
+          "scoreNow": -0.2154974324698403,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-02",
-            "days": 41,
+            "days": 40,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.21 - exits at the stop / target or the 40-session horizon · credit BBB-, negative",
-            "price": 99.08,
-            "returnPct": 12.48,
-            "daysHeld": 12,
-            "horizonClass": "medium",
-            "scoreNow": -0.21274929740411566,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-03",
-              "days": 57,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -36245,6 +36229,22 @@
               "days": 41,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.22 - exits at the stop / target or the 40-session horizon · credit BBB-",
+            "price": 101.535,
+            "returnPct": 10.31,
+            "daysHeld": 24,
+            "horizonClass": "medium",
+            "scoreNow": -0.2154974324698403,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-02",
+              "days": 40,
+              "time": "AMC"
+            }
           }
         ],
         "creditBaseline": {
@@ -36294,14 +36294,14 @@
         "trims": [],
         "fees": 0.53,
         "realizedPL": 0,
-        "pnl": -159.7,
+        "pnl": -147.04,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.314,
-        "confidence": 0.522,
-        "longTermLean": 0.662,
+        "confidence": 0.406,
+        "longTermLean": 0.67,
         "components": {
           "trend": -0.344,
           "momentum": -0.413,
@@ -36491,43 +36491,27 @@
         "entryQuoteAt": "2026-11-19T14:50:03+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-19T15:09:44+00:00",
-        "lastMarketCap": 7222770938,
-        "lastPrice": 22.72,
-        "lastPriceLocal": 22.72,
-        "scoreNow": -0.066,
+        "lastMarketCap": 7148063649,
+        "lastPrice": 22.485,
+        "lastPriceLocal": 22.485,
+        "scoreNow": 0.01,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.07 - exits at the stop / target or the 180-session horizon · credit BB",
-          "price": 22.72,
-          "returnPct": -15.01,
-          "daysHeld": 23,
+          "reason": "signal faded to -0.01 - exits at the stop / target or the 180-session horizon · credit BB",
+          "price": 22.485,
+          "returnPct": -13.82,
+          "daysHeld": 24,
           "horizonClass": "long",
-          "scoreNow": -0.06574059428825497,
+          "scoreNow": 0.009824896474455622,
           "markSource": null,
           "catalyst": {
-            "date": "2027-02-23",
-            "days": 62,
+            "date": "2027-02-22",
+            "days": 60,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit BB",
-            "price": 20.5,
-            "returnPct": -3.77,
-            "daysHeld": 12,
-            "horizonClass": "long",
-            "scoreNow": 0.009411563598890182,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-23",
-              "days": 77,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -36701,6 +36685,22 @@
             "catalyst": {
               "date": "2027-02-23",
               "days": 62,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to -0.01 - exits at the stop / target or the 180-session horizon · credit BB",
+            "price": 22.485,
+            "returnPct": -13.82,
+            "daysHeld": 24,
+            "horizonClass": "long",
+            "scoreNow": 0.009824896474455622,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-22",
+              "days": 60,
               "time": "AMC"
             }
           }
@@ -37541,14 +37541,14 @@
         "trims": [],
         "fees": 0.53,
         "realizedPL": 0,
-        "pnl": 33.24,
+        "pnl": 28.92,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.208,
-        "confidence": 0.84,
-        "longTermLean": 0.61,
+        "confidence": 0.845,
+        "longTermLean": 0.592,
         "components": {
           "trend": 0.63,
           "momentum": 0.514,
@@ -37802,43 +37802,27 @@
         "entryQuoteAt": "2026-11-20T14:50:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-20T15:09:35+00:00",
-        "lastMarketCap": 38991338227,
-        "lastPrice": 373.73,
-        "lastPriceLocal": 373.73,
-        "scoreNow": 0.325,
+        "lastMarketCap": 38836929493,
+        "lastPrice": 372.25,
+        "lastPriceLocal": 372.25,
+        "scoreNow": 0.335,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.33 in its direction) · credit A",
-          "price": 373.73,
-          "returnPct": 3.14,
-          "daysHeld": 22,
+          "reason": "thesis intact (aligned +0.34 in its direction) · credit A",
+          "price": 372.25,
+          "returnPct": 2.74,
+          "daysHeld": 23,
           "horizonClass": "long",
-          "scoreNow": 0.3251952049185958,
+          "scoreNow": 0.3350421288905164,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-04",
-            "days": 43,
+            "days": 42,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (11/15 sessions) - only a −25% move closes it · credit A, positive",
-            "price": 385.84,
-            "returnPct": 6.49,
-            "daysHeld": 11,
-            "horizonClass": "long",
-            "scoreNow": 0.4368697937160506,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-04",
-              "days": 58,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -38012,6 +37996,22 @@
             "catalyst": {
               "date": "2027-02-04",
               "days": 43,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.34 in its direction) · credit A",
+            "price": 372.25,
+            "returnPct": 2.74,
+            "daysHeld": 23,
+            "horizonClass": "long",
+            "scoreNow": 0.3350421288905164,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-04",
+              "days": 42,
               "time": "AMC"
             }
           }
@@ -39702,14 +39702,14 @@
         "trims": [],
         "fees": 0.51,
         "realizedPL": 0,
-        "pnl": -5.51,
+        "pnl": -7.85,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.37,
-        "confidence": 0.398,
-        "longTermLean": 0.674,
+        "confidence": 0.449,
+        "longTermLean": 0.729,
         "components": {
           "trend": -0.687,
           "momentum": -0.651,
@@ -39973,43 +39973,27 @@
         "entryQuoteAt": "2026-11-23T15:00:08+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-23T15:06:54+00:00",
-        "lastMarketCap": 128004437425,
-        "lastPrice": 161.53,
-        "lastPriceLocal": 161.53,
-        "scoreNow": -0.068,
+        "lastMarketCap": 128293681785,
+        "lastPrice": 161.895,
+        "lastPriceLocal": 161.895,
+        "scoreNow": 0.013,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.07 - exits at the stop / target or the 180-session horizon · credit BB+, positive",
-          "price": 161.53,
-          "returnPct": -0.54,
-          "daysHeld": 21,
+          "reason": "signal faded to -0.01 - exits at the stop / target or the 180-session horizon · credit BB+, positive",
+          "price": 161.895,
+          "returnPct": -0.76,
+          "daysHeld": 22,
           "horizonClass": "long",
-          "scoreNow": -0.06755967677576181,
+          "scoreNow": 0.01318633500485139,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-25",
-            "days": 33,
+            "days": 32,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (10/15 sessions) - only a −25% move closes it · credit BB+",
-            "price": 163.82,
-            "returnPct": -1.96,
-            "daysHeld": 10,
-            "horizonClass": "long",
-            "scoreNow": 0.0013585408685983776,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-25",
-              "days": 48,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -40183,6 +40167,22 @@
             "catalyst": {
               "date": "2027-01-25",
               "days": 33,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to -0.01 - exits at the stop / target or the 180-session horizon · credit BB+, positive",
+            "price": 161.895,
+            "returnPct": -0.76,
+            "daysHeld": 22,
+            "horizonClass": "long",
+            "scoreNow": 0.01318633500485139,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-25",
+              "days": 32,
               "time": "AMC"
             }
           }
@@ -40561,14 +40561,14 @@
         "trims": [],
         "fees": 0.7,
         "realizedPL": 0,
-        "pnl": 6.63,
+        "pnl": -22.71,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.237,
-        "confidence": 0.409,
-        "longTermLean": 0.564,
+        "confidence": 0.401,
+        "longTermLean": 0.568,
         "components": {
           "trend": -1,
           "momentum": -0.742,
@@ -40777,43 +40777,27 @@
         "entryQuoteAt": "2026-11-24T15:00:05+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-24T15:06:07+00:00",
-        "lastMarketCap": 300058299910,
-        "lastPrice": 56.455,
-        "lastPriceLocal": 56.455,
-        "scoreNow": -0.055,
+        "lastMarketCap": 306409724747,
+        "lastPrice": 57.65,
+        "lastPriceLocal": 57.65,
+        "scoreNow": -0.041,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.06 - exits at the stop / target or the 40-session horizon · credit BBB-",
-          "price": 56.455,
-          "returnPct": 0.48,
-          "daysHeld": 20,
+          "reason": "signal faded to +0.04 - exits at the stop / target or the 40-session horizon · credit BBB-",
+          "price": 57.65,
+          "returnPct": -1.63,
+          "daysHeld": 21,
           "horizonClass": "medium",
-          "scoreNow": -0.05510334244608824,
+          "scoreNow": -0.04092783668124627,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-20",
-            "days": 28,
+            "days": 27,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.10 - exits at the stop / target or the 40-session horizon · credit BBB-",
-            "price": 55.16,
-            "returnPct": 2.76,
-            "daysHeld": 9,
-            "horizonClass": "medium",
-            "scoreNow": -0.10209658341577188,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-20",
-              "days": 43,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -40989,6 +40973,22 @@
               "days": 28,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.04 - exits at the stop / target or the 40-session horizon · credit BBB-",
+            "price": 57.65,
+            "returnPct": -1.63,
+            "daysHeld": 21,
+            "horizonClass": "medium",
+            "scoreNow": -0.04092783668124627,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-20",
+              "days": 27,
+              "time": "AMC"
+            }
           }
         ],
         "_fromRepo": true,
@@ -41025,14 +41025,14 @@
         "trims": [],
         "fees": 0.92,
         "realizedPL": 0,
-        "pnl": -79.81,
+        "pnl": -124.91,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.198,
-        "confidence": 0.467,
-        "longTermLean": 0.611,
+        "confidence": 0.433,
+        "longTermLean": 0.621,
         "components": {
           "trend": -1,
           "momentum": -0.868,
@@ -41241,43 +41241,27 @@
         "entryQuoteAt": "2026-11-24T14:50:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-24T15:06:07+00:00",
-        "lastMarketCap": 2809693559,
-        "lastPrice": 21.235,
-        "lastPriceLocal": 21.235,
-        "scoreNow": -0.076,
+        "lastMarketCap": 2875850735,
+        "lastPrice": 21.735,
+        "lastPriceLocal": 21.735,
+        "scoreNow": -0.056,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.08 - exits at the stop / target or the 40-session horizon · 20% of the shares outstanding sold short (FINRA, settled 2026-11-30; >= 15%) - a crowded short held · credit BB+",
-          "price": 21.235,
-          "returnPct": -4.35,
-          "daysHeld": 20,
+          "reason": "signal faded to +0.06 - exits at the stop / target or the 40-session horizon · 20% of the shares outstanding sold short (FINRA, settled 2026-11-30; >= 15%) - a crowded short held · credit BB+",
+          "price": 21.735,
+          "returnPct": -6.81,
+          "daysHeld": 21,
           "horizonClass": "medium",
-          "scoreNow": -0.07617891520312177,
+          "scoreNow": -0.05641998702994473,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-01",
-            "days": 40,
+            "days": 39,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.12 - exits at the stop / target or the 40-session horizon · 21% of the shares outstanding sold short (FINRA, settled 2026-11-13; >= 15%) - a crowded short held · credit BB+",
-            "price": 20.625,
-            "returnPct": -1.35,
-            "daysHeld": 9,
-            "horizonClass": "medium",
-            "scoreNow": -0.11525422848330763,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-01",
-              "days": 55,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -41451,6 +41435,22 @@
             "catalyst": {
               "date": "2027-02-01",
               "days": 40,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.06 - exits at the stop / target or the 40-session horizon · 20% of the shares outstanding sold short (FINRA, settled 2026-11-30; >= 15%) - a crowded short held · credit BB+",
+            "price": 21.735,
+            "returnPct": -6.81,
+            "daysHeld": 21,
+            "horizonClass": "medium",
+            "scoreNow": -0.05641998702994473,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-01",
+              "days": 39,
               "time": "AMC"
             }
           }
@@ -42278,14 +42278,14 @@
         "trims": [],
         "fees": 0.9,
         "realizedPL": 0,
-        "pnl": 296.56,
+        "pnl": 258.75,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.202,
-        "confidence": 0.532,
-        "longTermLean": 0.474,
+        "confidence": 0.498,
+        "longTermLean": 0.478,
         "components": {
           "trend": -1,
           "momentum": -0.763,
@@ -42526,43 +42526,27 @@
         "entryQuoteAt": "2026-11-27T14:50:08+00:00",
         "entrySession": "early close (1:00 pm ET)",
         "updatedAt": "2026-11-27T15:07:21+00:00",
-        "lastMarketCap": 81149544498,
-        "lastPrice": 78.185,
-        "lastPriceLocal": 78.185,
-        "scoreNow": -0.141,
+        "lastMarketCap": 83183862234,
+        "lastPrice": 80.145,
+        "lastPriceLocal": 80.145,
+        "scoreNow": -0.13,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.14 - exits at the stop / target or the 40-session horizon · credit BBB+",
-          "price": 78.185,
-          "returnPct": 16.43,
-          "daysHeld": 18,
+          "reason": "signal faded to +0.13 - exits at the stop / target or the 40-session horizon · credit BBB+",
+          "price": 80.145,
+          "returnPct": 14.34,
+          "daysHeld": 19,
           "horizonClass": "medium",
-          "scoreNow": -0.14100315699349225,
+          "scoreNow": -0.1298554089850813,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-26",
-            "days": 34,
+            "days": 33,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "signal faded to +0.07 - exits at the stop / target or the 40-session horizon · credit BBB+",
-            "price": 85.56,
-            "returnPct": 8.55,
-            "daysHeld": 7,
-            "horizonClass": "medium",
-            "scoreNow": -0.06715036105797392,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-26",
-              "days": 49,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -42736,6 +42720,22 @@
             "catalyst": {
               "date": "2027-01-26",
               "days": 34,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.13 - exits at the stop / target or the 40-session horizon · credit BBB+",
+            "price": 80.145,
+            "returnPct": 14.34,
+            "daysHeld": 19,
+            "horizonClass": "medium",
+            "scoreNow": -0.1298554089850813,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-26",
+              "days": 33,
               "time": "AMC"
             }
           }
@@ -43601,14 +43601,14 @@
         "trims": [],
         "fees": 0.49,
         "realizedPL": 0,
-        "pnl": 31.06,
+        "pnl": 29.71,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.431,
-        "confidence": 0.865,
-        "longTermLean": 0.786,
+        "confidence": 0.907,
+        "longTermLean": 0.774,
         "components": {
           "trend": 0.418,
           "momentum": 0.096,
@@ -43895,19 +43895,19 @@
         "entryQuoteAt": "2026-11-30T14:50:05+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-11-30T15:07:49+00:00",
-        "lastMarketCap": 128319198234,
-        "lastPrice": 90.15,
-        "lastPriceLocal": 90.15,
-        "scoreNow": 0.369,
+        "lastMarketCap": 128148391254,
+        "lastPrice": 90.03,
+        "lastPriceLocal": 90.03,
+        "scoreNow": 0.44,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.37 in its direction) · credit AA (was NR)",
-          "price": 90.15,
-          "returnPct": 3.17,
-          "daysHeld": 17,
+          "reason": "thesis intact (aligned +0.44 in its direction) · credit AA (was NR)",
+          "price": 90.03,
+          "returnPct": 3.03,
+          "daysHeld": 18,
           "horizonClass": "long",
-          "scoreNow": 0.36851192869413646,
+          "scoreNow": 0.439794769497247,
           "markSource": null,
           "catalyst": {
             "date": null,
@@ -43916,22 +43916,6 @@
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (6/15 sessions) - only a −25% move closes it",
-            "price": 89.565,
-            "returnPct": 2.5,
-            "daysHeld": 6,
-            "horizonClass": "long",
-            "scoreNow": 0.47606636469055635,
-            "markSource": null,
-            "catalyst": {
-              "date": null,
-              "days": null,
-              "time": ""
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -44107,19 +44091,35 @@
               "days": null,
               "time": ""
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.44 in its direction) · credit AA (was NR)",
+            "price": 90.03,
+            "returnPct": 3.03,
+            "daysHeld": 18,
+            "horizonClass": "long",
+            "scoreNow": 0.439794769497247,
+            "markSource": null,
+            "catalyst": {
+              "date": null,
+              "days": null,
+              "time": ""
+            }
           }
         ],
         "creditBaseline": {
           "r": "AA",
           "n": 3,
           "o": "stable",
-          "sig": 0.179,
-          "tr": -0.066,
+          "sig": 0.074,
+          "tr": -0.216,
           "src": "model",
           "k": "co",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-23",
           "stale": false,
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         "_fromRepo": true,
         "_runnerSynced": true
@@ -44489,13 +44489,13 @@
         "trims": [],
         "fees": 0.51,
         "realizedPL": 0,
-        "pnl": -11.1,
+        "pnl": -7.34,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.368,
-        "confidence": 0.706,
+        "confidence": 0.697,
         "longTermLean": 0.752,
         "components": {
           "trend": 0.504,
@@ -44782,43 +44782,27 @@
         "entryQuoteAt": "2026-12-01T15:00:04+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-01T15:06:46+00:00",
-        "lastMarketCap": 126924294295,
-        "lastPrice": 617.56,
-        "lastPriceLocal": 617.56,
-        "scoreNow": 0.227,
+        "lastMarketCap": 127392892420,
+        "lastPrice": 619.84,
+        "lastPriceLocal": 619.84,
+        "scoreNow": 0.237,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.23 - exits at the stop / target or the 180-session horizon · credit A (was NR)",
-          "price": 617.56,
-          "returnPct": -1.08,
-          "daysHeld": 16,
+          "reason": "signal faded to +0.24 - exits at the stop / target or the 180-session horizon · credit A (was NR)",
+          "price": 619.84,
+          "returnPct": -0.71,
+          "daysHeld": 17,
           "horizonClass": "long",
-          "scoreNow": 0.2271185472591171,
+          "scoreNow": 0.23682823193431127,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-08",
-            "days": 47,
+            "days": 46,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (5/15 sessions) - only a −25% move closes it",
-            "price": 644.33,
-            "returnPct": 3.21,
-            "daysHeld": 5,
-            "horizonClass": "long",
-            "scoreNow": 0.4112588776521453,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-09",
-              "days": 63,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -44994,19 +44978,35 @@
               "days": 47,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.24 - exits at the stop / target or the 180-session horizon · credit A (was NR)",
+            "price": 619.84,
+            "returnPct": -0.71,
+            "daysHeld": 17,
+            "horizonClass": "long",
+            "scoreNow": 0.23682823193431127,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-08",
+              "days": 46,
+              "time": "AMC"
+            }
           }
         ],
         "creditBaseline": {
           "r": "A",
           "n": 6,
           "o": "stable",
-          "sig": 0.103,
-          "tr": -0.013,
+          "sig": 0.045,
+          "tr": -0.097,
           "src": "model",
           "k": "co",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-23",
           "stale": false,
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         },
         "_fromRepo": true,
         "_runnerSynced": true
@@ -45042,14 +45042,14 @@
         "trims": [],
         "fees": 0.35,
         "realizedPL": 0,
-        "pnl": -53.72,
+        "pnl": -45.09,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.368,
-        "confidence": 0.625,
-        "longTermLean": 0.566,
+        "confidence": 0.662,
+        "longTermLean": 0.541,
         "components": {
           "trend": 0.646,
           "momentum": 0.512,
@@ -45334,43 +45334,27 @@
         "entryQuoteAt": "2026-12-03T14:50:06+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-03T15:07:44+00:00",
-        "lastMarketCap": 7053685603,
-        "lastPrice": 197.46,
-        "lastPriceLocal": 197.46,
-        "scoreNow": 0.147,
+        "lastMarketCap": 7149063596,
+        "lastPrice": 200.13,
+        "lastPriceLocal": 200.13,
+        "scoreNow": 0.234,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (14/15 sessions) - only a −25% move closes it · credit BBB",
-          "price": 197.46,
-          "returnPct": -7.76,
-          "daysHeld": 14,
+          "reason": "signal faded to +0.23 - exits at the stop / target or the 180-session horizon · credit BBB",
+          "price": 200.13,
+          "returnPct": -6.52,
+          "daysHeld": 15,
           "horizonClass": "long",
-          "scoreNow": 0.14684970913080497,
+          "scoreNow": 0.23444493833186614,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-17",
-            "days": 56,
+            "days": 55,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (3/15 sessions) - only a −25% move closes it · credit BBB",
-            "price": 213.41,
-            "returnPct": -0.31,
-            "daysHeld": 3,
-            "horizonClass": "long",
-            "scoreNow": 0.3566732022623492,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-18",
-              "days": 72,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -45546,6 +45530,22 @@
               "days": 56,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.23 - exits at the stop / target or the 180-session horizon · credit BBB",
+            "price": 200.13,
+            "returnPct": -6.52,
+            "daysHeld": 15,
+            "horizonClass": "long",
+            "scoreNow": 0.23444493833186614,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-17",
+              "days": 55,
+              "time": "BMO"
+            }
           }
         ],
         "_fromRepo": true,
@@ -45582,14 +45582,14 @@
         "trims": [],
         "fees": 0.37,
         "realizedPL": 0,
-        "pnl": -39.06,
+        "pnl": -41.37,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.365,
-        "confidence": 0.709,
-        "longTermLean": 0.731,
+        "confidence": 0.697,
+        "longTermLean": 0.769,
         "components": {
           "trend": 0.409,
           "momentum": 0.325,
@@ -45876,43 +45876,27 @@
         "entryQuoteAt": "2026-12-03T15:00:07+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-03T15:07:44+00:00",
-        "lastMarketCap": 22802118597,
-        "lastPrice": 134.745,
-        "lastPriceLocal": 134.745,
-        "scoreNow": 0.188,
+        "lastMarketCap": 22726813767,
+        "lastPrice": 134.3,
+        "lastPriceLocal": 134.3,
+        "scoreNow": 0.252,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (14/15 sessions) - only a −25% move closes it · credit BBB",
-          "price": 134.745,
-          "returnPct": -5.31,
-          "daysHeld": 14,
+          "reason": "thesis intact (aligned +0.25 in its direction) · credit BBB",
+          "price": 134.3,
+          "returnPct": -5.62,
+          "daysHeld": 15,
           "horizonClass": "long",
-          "scoreNow": 0.1876218541158001,
+          "scoreNow": 0.2516593039449393,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-05",
-            "days": 13,
+            "days": 12,
             "time": "BMO"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (3/15 sessions) - only a −25% move closes it · credit BBB",
-            "price": 146.41,
-            "returnPct": 2.89,
-            "daysHeld": 3,
-            "horizonClass": "long",
-            "scoreNow": 0.3485869254501339,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-01-05",
-              "days": 28,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -46086,6 +46070,22 @@
             "catalyst": {
               "date": "2027-01-05",
               "days": 13,
+              "time": "BMO"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.25 in its direction) · credit BBB",
+            "price": 134.3,
+            "returnPct": -5.62,
+            "daysHeld": 15,
+            "horizonClass": "long",
+            "scoreNow": 0.2516593039449393,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-05",
+              "days": 12,
               "time": "BMO"
             }
           }
@@ -46580,14 +46580,14 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -35.26,
+        "pnl": -24.61,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.455,
-        "confidence": 0.463,
-        "longTermLean": 0.626,
+        "confidence": 0.676,
+        "longTermLean": 0.684,
         "components": {
           "trend": 0.319,
           "momentum": 0.181,
@@ -46827,32 +46827,21 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-04T15:06:36+00:00",
         "lastMarketCap": null,
-        "lastPrice": 219.75,
-        "lastPriceLocal": 219.75,
-        "scoreNow": 0.094,
+        "lastPrice": 222.1,
+        "lastPriceLocal": 222.1,
+        "scoreNow": 0.259,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (13/15 sessions) - only a −25% move closes it · credit BBB- (was BBB)",
-          "price": 219.75,
-          "returnPct": -3.42,
-          "daysHeld": 13,
+          "reason": "minimum hold (14/15 sessions) - only a −25% move closes it · credit BBB- (was BBB)",
+          "price": 222.1,
+          "returnPct": -2.39,
+          "daysHeld": 14,
           "horizonClass": "long",
-          "scoreNow": 0.09434045075798542,
+          "scoreNow": 0.2585639893772265,
           "markSource": null
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (2/15 sessions) - only a −25% move closes it · credit BBB",
-            "price": 224.13,
-            "returnPct": -1.49,
-            "daysHeld": 2,
-            "horizonClass": "long",
-            "scoreNow": 0.3723846660801329,
-            "markSource": null
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -46973,6 +46962,17 @@
             "horizonClass": "long",
             "scoreNow": 0.09434045075798542,
             "markSource": null
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (14/15 sessions) - only a −25% move closes it · credit BBB- (was BBB)",
+            "price": 222.1,
+            "returnPct": -2.39,
+            "daysHeld": 14,
+            "horizonClass": "long",
+            "scoreNow": 0.2585639893772265,
+            "markSource": null
           }
         ],
         "dividends": [
@@ -47030,14 +47030,14 @@
         "trims": [],
         "fees": 0.92,
         "realizedPL": 0,
-        "pnl": -99.23,
+        "pnl": -43.66,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.347,
-        "confidence": 0.575,
-        "longTermLean": 0.501,
+        "confidence": 0.633,
+        "longTermLean": 0.491,
         "components": {
           "trend": 1,
           "momentum": 0.832,
@@ -47319,43 +47319,27 @@
         "entryQuoteAt": "2026-12-04T14:50:07+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-04T15:06:36+00:00",
-        "lastMarketCap": 8046620334,
-        "lastPrice": 230.5,
-        "lastPriceLocal": 230.5,
-        "scoreNow": 0.183,
+        "lastMarketCap": 8304077287,
+        "lastPrice": 237.875,
+        "lastPriceLocal": 237.875,
+        "scoreNow": 0.205,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "signal faded to +0.18 - exits at the stop / target or the 40-session horizon · credit BBB+",
-          "price": 230.5,
-          "returnPct": -5.4,
-          "daysHeld": 13,
+          "reason": "signal faded to +0.21 - exits at the stop / target or the 40-session horizon · credit BBB+",
+          "price": 237.875,
+          "returnPct": -2.38,
+          "daysHeld": 14,
           "horizonClass": "medium",
-          "scoreNow": 0.1830905865056134,
+          "scoreNow": 0.20508046617398523,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-03",
-            "days": 42,
+            "days": 41,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (2/5 sessions) - only a −18% move closes it · credit BBB+",
-            "price": 251.27,
-            "returnPct": 3.12,
-            "daysHeld": 2,
-            "horizonClass": "medium",
-            "scoreNow": 0.2990426511080806,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-03",
-              "days": 57,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -47529,6 +47513,22 @@
             "catalyst": {
               "date": "2027-02-03",
               "days": 42,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "signal faded to +0.21 - exits at the stop / target or the 40-session horizon · credit BBB+",
+            "price": 237.875,
+            "returnPct": -2.38,
+            "daysHeld": 14,
+            "horizonClass": "medium",
+            "scoreNow": 0.20508046617398523,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-03",
+              "days": 41,
               "time": "AMC"
             }
           }
@@ -48056,14 +48056,14 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -25.67,
+        "pnl": -14.55,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.33,
-        "confidence": 0.704,
-        "longTermLean": 0.689,
+        "confidence": 0.75,
+        "longTermLean": 0.719,
         "components": {
           "trend": 0.451,
           "momentum": 0.342,
@@ -48346,43 +48346,27 @@
         "entryQuoteAt": "2026-12-07T15:00:08+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-07T15:07:34+00:00",
-        "lastMarketCap": 44461189657,
-        "lastPrice": 165.74,
-        "lastPriceLocal": 165.74,
-        "scoreNow": 0.178,
+        "lastMarketCap": 44952102846,
+        "lastPrice": 167.57,
+        "lastPriceLocal": 167.57,
+        "scoreNow": 0.256,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit BBB",
-          "price": 165.74,
-          "returnPct": -2.49,
-          "daysHeld": 12,
+          "reason": "minimum hold (13/15 sessions) - only a −25% move closes it · credit BBB",
+          "price": 167.57,
+          "returnPct": -1.41,
+          "daysHeld": 13,
           "horizonClass": "long",
-          "scoreNow": 0.17829410541133137,
+          "scoreNow": 0.25646979155524624,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-02",
-            "days": 41,
+            "days": 40,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (1/15 sessions) - only a −25% move closes it · credit BBB",
-            "price": 168.015,
-            "returnPct": -1.15,
-            "daysHeld": 1,
-            "horizonClass": "long",
-            "scoreNow": 0.3154123393569254,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-02",
-              "days": 56,
-              "time": "AMC"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -48556,6 +48540,22 @@
             "catalyst": {
               "date": "2027-02-02",
               "days": 41,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (13/15 sessions) - only a −25% move closes it · credit BBB",
+            "price": 167.57,
+            "returnPct": -1.41,
+            "daysHeld": 13,
+            "horizonClass": "long",
+            "scoreNow": 0.25646979155524624,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-02",
+              "days": 40,
               "time": "AMC"
             }
           }
@@ -48936,14 +48936,14 @@
         "trims": [],
         "fees": 0.52,
         "realizedPL": 0,
-        "pnl": -29.97,
+        "pnl": -19.98,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.349,
-        "confidence": 0.792,
-        "longTermLean": 0.852,
+        "confidence": 0.837,
+        "longTermLean": 0.841,
         "components": {
           "trend": 0.265,
           "momentum": 0.335,
@@ -49229,43 +49229,27 @@
         "entryQuoteAt": "2026-12-08T15:00:09+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-08T15:08:55+00:00",
-        "lastMarketCap": 25922840926,
-        "lastPrice": 200.78,
-        "lastPriceLocal": 200.78,
-        "scoreNow": 0.244,
+        "lastMarketCap": 26181062335,
+        "lastPrice": 202.78,
+        "lastPriceLocal": 202.78,
+        "scoreNow": 0.32,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (11/15 sessions) - only a −25% move closes it · credit A-",
-          "price": 200.78,
-          "returnPct": -2.9,
-          "daysHeld": 11,
+          "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit A-",
+          "price": 202.78,
+          "returnPct": -1.93,
+          "daysHeld": 12,
           "horizonClass": "long",
-          "scoreNow": 0.24357879795148168,
+          "scoreNow": 0.3197215087979349,
           "markSource": null,
           "catalyst": {
             "date": "2027-02-16",
-            "days": 55,
+            "days": 54,
             "time": "AMC"
           }
         },
         "reviews": [
-          {
-            "at": "2026-12-08",
-            "decision": "hold",
-            "reason": "minimum hold (0/15 sessions) - only a −25% move closes it · credit A-",
-            "price": 205.75,
-            "returnPct": -0.5,
-            "daysHeld": 0,
-            "horizonClass": "long",
-            "scoreNow": 0.3492184722742679,
-            "markSource": null,
-            "catalyst": {
-              "date": "2027-02-16",
-              "days": 70,
-              "time": "BMO"
-            }
-          },
           {
             "at": "2026-12-09",
             "decision": "hold",
@@ -49441,6 +49425,22 @@
               "days": 55,
               "time": "AMC"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit A-",
+            "price": 202.78,
+            "returnPct": -1.93,
+            "daysHeld": 12,
+            "horizonClass": "long",
+            "scoreNow": 0.3197215087979349,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-16",
+              "days": 54,
+              "time": "AMC"
+            }
           }
         ],
         "_fromRepo": true,
@@ -49460,7 +49460,7 @@
         "exitDate": null,
         "entryPrice": 27.425,
         "exitPrice": null,
-        "peakPrice": 28.175,
+        "peakPrice": 28.41,
         "priceBasis": "USD",
         "currency": "USD",
         "entryPriceLocal": 27.425,
@@ -49477,14 +49477,14 @@
         "trims": [],
         "fees": 0.48,
         "realizedPL": 0,
-        "pnl": 22.11,
+        "pnl": 30.99,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.345,
-        "confidence": 0.544,
-        "longTermLean": 0.748,
+        "confidence": 0.73,
+        "longTermLean": 0.834,
         "components": {
           "trend": 0.108,
           "momentum": -0.048,
@@ -49698,18 +49698,18 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-08T15:08:55+00:00",
         "lastMarketCap": null,
-        "lastPrice": 28.06,
-        "lastPriceLocal": 28.06,
-        "scoreNow": 0.118,
+        "lastPrice": 28.315,
+        "lastPriceLocal": 28.315,
+        "scoreNow": 0.265,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (11/15 sessions) - only a −25% move closes it · credit BB+",
-          "price": 28.06,
-          "returnPct": 2.32,
-          "daysHeld": 11,
+          "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit BB+",
+          "price": 28.315,
+          "returnPct": 3.25,
+          "daysHeld": 12,
           "horizonClass": "long",
-          "scoreNow": 0.11763374893155712,
+          "scoreNow": 0.26510398784754635,
           "markSource": null
         },
         "reviews": [
@@ -49800,6 +49800,17 @@
             "horizonClass": "long",
             "scoreNow": 0.11763374893155712,
             "markSource": null
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (12/15 sessions) - only a −25% move closes it · credit BB+",
+            "price": 28.315,
+            "returnPct": 3.25,
+            "daysHeld": 12,
+            "horizonClass": "long",
+            "scoreNow": 0.26510398784754635,
+            "markSource": null
           }
         ],
         "_fromRepo": true,
@@ -49836,14 +49847,14 @@
         "trims": [],
         "fees": 1.95,
         "realizedPL": 0,
-        "pnl": 88.05,
-        "returnPct": 57.69,
+        "pnl": 73.05,
+        "returnPct": 48.08,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.415,
-        "confidence": 0.694,
-        "longTermLean": 0.573,
+        "confidence": 0.641,
+        "longTermLean": 0.579,
         "components": {
           "trend": -1,
           "momentum": -0.864,
@@ -50131,8 +50142,8 @@
         "optionExpiry": "2027-03-19",
         "optionContracts": 3,
         "optionPremium": 0.52,
-        "optionMark": 0.82,
-        "optionMarkAt": "2026-12-23",
+        "optionMark": 0.77,
+        "optionMarkAt": "2026-12-24",
         "optionDelta": -0.2667,
         "optionIV": 0.752,
         "optionChainAsOf": "2026-12-08T21:17:19.080976Z",
@@ -50152,25 +50163,25 @@
         "entryQuoteAt": "2026-12-09T14:50:06+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-09T15:06:51+00:00",
-        "lastMarketCap": 775147096,
-        "lastPrice": 4.745,
-        "lastPriceLocal": 4.745,
-        "scoreNow": -0.361,
-        "optionMarkSource": "chain 2026-12-23T15:50",
+        "lastMarketCap": 784948708,
+        "lastPrice": 4.805,
+        "lastPriceLocal": 4.805,
+        "scoreNow": -0.342,
+        "optionMarkSource": "chain 2026-12-24T17:20",
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
           "reason": "inside the plan: stop at −50%, take profit at +150%, roll off at 14 DTE",
-          "price": 4.745,
-          "returnPct": 57.69,
-          "daysHeld": 10,
+          "price": 4.805,
+          "returnPct": 48.08,
+          "daysHeld": 11,
           "horizonClass": "medium",
-          "scoreNow": -0.36084997788177803,
-          "markSource": "chain 2026-12-23T15:50",
-          "optionMark": 0.82,
+          "scoreNow": -0.3420102678870532,
+          "markSource": "chain 2026-12-24T17:20",
+          "optionMark": 0.77,
           "catalyst": {
             "date": "2027-03-03",
-            "days": 70,
+            "days": 69,
             "time": "AMC"
           }
         },
@@ -50359,6 +50370,23 @@
             "catalyst": {
               "date": "2027-03-03",
               "days": 70,
+              "time": "AMC"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "inside the plan: stop at −50%, take profit at +150%, roll off at 14 DTE",
+            "price": 4.805,
+            "returnPct": 48.08,
+            "daysHeld": 11,
+            "horizonClass": "medium",
+            "scoreNow": -0.3420102678870532,
+            "markSource": "chain 2026-12-24T17:20",
+            "optionMark": 0.77,
+            "catalyst": {
+              "date": "2027-03-03",
+              "days": 69,
               "time": "AMC"
             }
           }
@@ -51886,14 +51914,14 @@
         "trims": [],
         "fees": 5.85,
         "realizedPL": 0,
-        "pnl": -5.85,
-        "returnPct": 0,
+        "pnl": -28.35,
+        "returnPct": -7.14,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.393,
-        "confidence": 0.673,
-        "longTermLean": 0.48,
+        "confidence": 0.581,
+        "longTermLean": 0.554,
         "components": {
           "trend": -0.911,
           "momentum": -0.837,
@@ -52168,8 +52196,8 @@
         "optionExpiry": "2027-03-19",
         "optionContracts": 9,
         "optionPremium": 0.35,
-        "optionMark": 0.35,
-        "optionMarkAt": "2026-12-23",
+        "optionMark": 0.325,
+        "optionMarkAt": "2026-12-24",
         "optionDelta": -0.3412,
         "optionIV": 0.6602,
         "optionChainAsOf": "2026-12-10T21:07:56.407617Z",
@@ -52189,25 +52217,25 @@
         "entryQuoteAt": "2026-12-11T14:50:07+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-11T15:07:35+00:00",
-        "lastMarketCap": 9105909823,
-        "lastPrice": 3.135,
-        "lastPriceLocal": 3.135,
-        "scoreNow": -0.254,
-        "optionMarkSource": "chain 2026-12-23T15:50",
+        "lastMarketCap": 9309231941,
+        "lastPrice": 3.205,
+        "lastPriceLocal": 3.205,
+        "scoreNow": -0.167,
+        "optionMarkSource": "chain 2026-12-24T17:20",
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
           "reason": "inside the plan: stop at −50%, take profit at +150%, roll off at 14 DTE",
-          "price": 3.135,
-          "returnPct": 0,
-          "daysHeld": 8,
+          "price": 3.205,
+          "returnPct": -7.14,
+          "daysHeld": 9,
           "horizonClass": "medium",
-          "scoreNow": -0.25382465762165246,
-          "markSource": "chain 2026-12-23T15:50",
-          "optionMark": 0.35,
+          "scoreNow": -0.16723274708210922,
+          "markSource": "chain 2026-12-24T17:20",
+          "optionMark": 0.325,
           "catalyst": {
             "date": "2027-01-28",
-            "days": 36,
+            "days": 35,
             "time": "BMO"
           }
         },
@@ -52362,6 +52390,23 @@
             "catalyst": {
               "date": "2027-01-28",
               "days": 36,
+              "time": "BMO"
+            }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "inside the plan: stop at −50%, take profit at +150%, roll off at 14 DTE",
+            "price": 3.205,
+            "returnPct": -7.14,
+            "daysHeld": 9,
+            "horizonClass": "medium",
+            "scoreNow": -0.16723274708210922,
+            "markSource": "chain 2026-12-24T17:20",
+            "optionMark": 0.325,
+            "catalyst": {
+              "date": "2027-01-28",
+              "days": 35,
               "time": "BMO"
             }
           }
@@ -53847,7 +53892,7 @@
         "exitDate": null,
         "entryPrice": 59.76,
         "exitPrice": null,
-        "peakPrice": 60.595,
+        "peakPrice": 61.61,
         "priceBasis": "USD",
         "currency": "USD",
         "entryPriceLocal": 59.76,
@@ -53864,14 +53909,14 @@
         "trims": [],
         "fees": 0.7,
         "realizedPL": 0,
-        "pnl": 19.04,
+        "pnl": 36.91,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.462,
-        "confidence": 0.674,
-        "longTermLean": 0.219,
+        "confidence": 0.808,
+        "longTermLean": 0.38,
         "components": {
           "trend": 0.647,
           "momentum": 0.682,
@@ -54144,18 +54189,18 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-18T15:08:30+00:00",
         "lastMarketCap": null,
-        "lastPrice": 60.57,
-        "lastPriceLocal": 60.57,
-        "scoreNow": 0.341,
+        "lastPrice": 61.33,
+        "lastPriceLocal": 61.33,
+        "scoreNow": 0.485,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (3/5 sessions) - only a −18% move closes it · credit BBB-",
-          "price": 60.57,
-          "returnPct": 1.36,
-          "daysHeld": 3,
+          "reason": "minimum hold (4/5 sessions) - only a −18% move closes it · credit BBB-",
+          "price": 61.33,
+          "returnPct": 2.63,
+          "daysHeld": 4,
           "horizonClass": "medium",
-          "scoreNow": 0.3411272704408935,
+          "scoreNow": 0.48455630298681107,
           "markSource": null
         },
         "reviews": [
@@ -54202,6 +54247,17 @@
             "horizonClass": "medium",
             "scoreNow": 0.3411272704408935,
             "markSource": null
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (4/5 sessions) - only a −18% move closes it · credit BBB-",
+            "price": 61.33,
+            "returnPct": 2.63,
+            "daysHeld": 4,
+            "horizonClass": "medium",
+            "scoreNow": 0.48455630298681107,
+            "markSource": null
           }
         ],
         "_fromRepo": true,
@@ -54238,14 +54294,14 @@
         "trims": [],
         "fees": 0.33,
         "realizedPL": 0,
-        "pnl": -7.91,
+        "pnl": 0.66,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.383,
-        "confidence": 0.717,
-        "longTermLean": 0.73,
+        "confidence": 0.747,
+        "longTermLean": 0.781,
         "components": {
           "trend": -0.156,
           "momentum": -0.49,
@@ -54526,23 +54582,23 @@
         "entryQuoteAt": "2026-12-18T15:00:06+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-18T15:08:30+00:00",
-        "lastMarketCap": 1792419088314,
-        "lastPrice": 345.595,
-        "lastPriceLocal": 345.595,
-        "scoreNow": 0.27,
+        "lastMarketCap": 1816043470965,
+        "lastPrice": 350.15,
+        "lastPriceLocal": 350.15,
+        "scoreNow": 0.323,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (3/15 sessions) - only a −25% move closes it · credit AA-",
-          "price": 345.595,
-          "returnPct": -1.2,
-          "daysHeld": 3,
+          "reason": "minimum hold (4/15 sessions) - only a −25% move closes it · credit AA-",
+          "price": 350.15,
+          "returnPct": 0.1,
+          "daysHeld": 4,
           "horizonClass": "long",
-          "scoreNow": 0.2701951836456586,
+          "scoreNow": 0.3226883757869487,
           "markSource": null,
           "catalyst": {
             "date": "2027-01-14",
-            "days": 22,
+            "days": 21,
             "time": "BMO"
           }
         },
@@ -54610,6 +54666,22 @@
               "days": 22,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (4/15 sessions) - only a −25% move closes it · credit AA-",
+            "price": 350.15,
+            "returnPct": 0.1,
+            "daysHeld": 4,
+            "horizonClass": "long",
+            "scoreNow": 0.3226883757869487,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-01-14",
+              "days": 21,
+              "time": "BMO"
+            }
           }
         ],
         "_fromRepo": true,
@@ -54646,14 +54718,14 @@
         "trims": [],
         "fees": 0.48,
         "realizedPL": 0,
-        "pnl": -17.05,
+        "pnl": -24.57,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.334,
-        "confidence": 0.827,
-        "longTermLean": 0.278,
+        "confidence": 0.908,
+        "longTermLean": 0.518,
         "components": {
           "trend": 0.539,
           "momentum": 0.422,
@@ -55003,18 +55075,18 @@
         "entrySession": "regular",
         "updatedAt": "2026-12-21T15:07:28+00:00",
         "lastMarketCap": null,
-        "lastPrice": 0.8939,
-        "lastPriceLocal": 89.389999,
-        "scoreNow": 0.346,
+        "lastPrice": 0.8868,
+        "lastPriceLocal": 88.68,
+        "scoreNow": 0.486,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "thesis intact (aligned +0.35 in its direction)",
-          "price": 0.8939,
-          "returnPct": -1.77,
-          "daysHeld": 2,
+          "reason": "thesis intact (aligned +0.49 in its direction)",
+          "price": 0.8868,
+          "returnPct": -2.55,
+          "daysHeld": 3,
           "horizonClass": "short",
-          "scoreNow": 0.34582623991247957,
+          "scoreNow": 0.48565861105835023,
           "markSource": null
         },
         "reviews": [
@@ -55050,16 +55122,27 @@
             "horizonClass": "short",
             "scoreNow": 0.34582623991247957,
             "markSource": null
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "thesis intact (aligned +0.49 in its direction)",
+            "price": 0.8868,
+            "returnPct": -2.55,
+            "daysHeld": 3,
+            "horizonClass": "short",
+            "scoreNow": 0.48565861105835023,
+            "markSource": null
           }
         ],
         "researchNow": {
-          "date": "2026-12-23",
-          "aligned": 0.244,
+          "date": "2026-12-24",
+          "aligned": 0.201,
           "components": {
-            "drivers": 0.044,
-            "supplyChain": 0.42,
+            "drivers": -0.045,
+            "supplyChain": 0.371,
             "news": 0,
-            "seasonality": 0.896
+            "seasonality": 0.914
           }
         },
         "_fromRepo": true,
@@ -55096,14 +55179,14 @@
         "trims": [],
         "fees": 0.74,
         "realizedPL": 0,
-        "pnl": 5.25,
+        "pnl": 1.5,
         "returnPct": 0,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": 0.401,
-        "confidence": 0.711,
-        "longTermLean": 0.332,
+        "confidence": 0.805,
+        "longTermLean": 0.553,
         "components": {
           "trend": 0.152,
           "momentum": 0.209,
@@ -55353,19 +55436,19 @@
         "entryQuoteAt": "2026-12-21T15:00:03+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-21T15:07:28+00:00",
-        "lastMarketCap": 452200000,
-        "lastPrice": 29.75,
-        "lastPriceLocal": 29.75,
-        "scoreNow": 0.19,
+        "lastMarketCap": 451060000,
+        "lastPrice": 29.675,
+        "lastPriceLocal": 29.675,
+        "scoreNow": 0.351,
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (2/5 sessions) - only a −18% move closes it · credit AA+",
-          "price": 29.75,
-          "returnPct": 0.35,
-          "daysHeld": 2,
+          "reason": "minimum hold (3/5 sessions) - only a −18% move closes it · credit AA+",
+          "price": 29.675,
+          "returnPct": 0.1,
+          "daysHeld": 3,
           "horizonClass": "medium",
-          "scoreNow": 0.18991582824856731,
+          "scoreNow": 0.351304351082825,
           "markSource": null
         },
         "reviews": [
@@ -55400,6 +55483,17 @@
             "daysHeld": 2,
             "horizonClass": "medium",
             "scoreNow": 0.18991582824856731,
+            "markSource": null
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (3/5 sessions) - only a −18% move closes it · credit AA+",
+            "price": 29.675,
+            "returnPct": 0.1,
+            "daysHeld": 3,
+            "horizonClass": "medium",
+            "scoreNow": 0.351304351082825,
             "markSource": null
           }
         ],
@@ -55437,14 +55531,14 @@
         "trims": [],
         "fees": 3.25,
         "realizedPL": 0,
-        "pnl": -65.75,
-        "returnPct": -17.86,
+        "pnl": -90.75,
+        "returnPct": -25,
         "won": false,
         "exitReason": "open",
         "status": "open",
         "conviction": -0.396,
-        "confidence": 0.816,
-        "longTermLean": 0.457,
+        "confidence": 0.743,
+        "longTermLean": 0.486,
         "components": {
           "trend": -1,
           "momentum": -0.955,
@@ -55741,8 +55835,8 @@
         "optionExpiry": "2027-02-19",
         "optionContracts": 5,
         "optionPremium": 0.7,
-        "optionMark": 0.575,
-        "optionMarkAt": "2026-12-23",
+        "optionMark": 0.525,
+        "optionMarkAt": "2026-12-24",
         "optionDelta": -0.3302,
         "optionIV": 1.2188,
         "optionChainAsOf": "2026-12-21T21:09:30.760390Z",
@@ -55762,25 +55856,25 @@
         "entryQuoteAt": "2026-12-22T14:50:06+00:00",
         "entrySession": "regular",
         "updatedAt": "2026-12-22T15:07:39+00:00",
-        "lastMarketCap": 309609218,
-        "lastPrice": 4.56,
-        "lastPriceLocal": 4.56,
-        "scoreNow": -0.371,
-        "optionMarkSource": "chain 2026-12-23T15:50",
+        "lastMarketCap": 316738352,
+        "lastPrice": 4.665,
+        "lastPriceLocal": 4.665,
+        "scoreNow": -0.315,
+        "optionMarkSource": "chain 2026-12-24T17:20",
         "lastReview": {
-          "at": "2026-12-23",
+          "at": "2026-12-24",
           "decision": "hold",
-          "reason": "minimum hold (1/5 sessions) - only expiry can close it",
-          "price": 4.56,
-          "returnPct": -17.86,
-          "daysHeld": 1,
+          "reason": "minimum hold (2/5 sessions) - only expiry can close it",
+          "price": 4.665,
+          "returnPct": -25,
+          "daysHeld": 2,
           "horizonClass": "medium",
-          "scoreNow": -0.3705124299091415,
-          "markSource": "chain 2026-12-23T15:50",
-          "optionMark": 0.575,
+          "scoreNow": -0.3153550750725148,
+          "markSource": "chain 2026-12-24T17:20",
+          "optionMark": 0.525,
           "catalyst": {
             "date": "2027-03-18",
-            "days": 85,
+            "days": 84,
             "time": "BMO"
           }
         },
@@ -55818,6 +55912,776 @@
               "days": 85,
               "time": "BMO"
             }
+          },
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (2/5 sessions) - only expiry can close it",
+            "price": 4.665,
+            "returnPct": -25,
+            "daysHeld": 2,
+            "horizonClass": "medium",
+            "scoreNow": -0.3153550750725148,
+            "markSource": "chain 2026-12-24T17:20",
+            "optionMark": 0.525,
+            "catalyst": {
+              "date": "2027-03-18",
+              "days": 84,
+              "time": "BMO"
+            }
+          }
+        ],
+        "_fromRepo": true,
+        "_runnerSynced": true
+      },
+      {
+        "id": "PLTR-2026-12-24-runner-1798124848",
+        "ticker": "PLTR",
+        "name": "Palantir Technologies Inc.",
+        "sector": "Technology",
+        "direction": "long",
+        "instrument": "shares",
+        "style": "core",
+        "horizonType": "core",
+        "horizonDays": null,
+        "entryDate": "2026-12-24",
+        "exitDate": null,
+        "entryPrice": 208.55,
+        "exitPrice": null,
+        "peakPrice": 208.55,
+        "priceBasis": "USD",
+        "currency": "USD",
+        "entryPriceLocal": 208.55,
+        "fxAtEntry": 1,
+        "shares": 4.2841,
+        "notional": 893.45,
+        "dollars": 893.45,
+        "allocationPct": 0.84,
+        "leverage": 1,
+        "hedge": false,
+        "stopPrice": 156.4125,
+        "targetPrice": null,
+        "trimTier": 0,
+        "trims": [],
+        "fees": 0.45,
+        "realizedPL": 0,
+        "pnl": -2.7,
+        "returnPct": 0,
+        "won": false,
+        "exitReason": "open",
+        "status": "open",
+        "conviction": 0.309,
+        "confidence": 0.789,
+        "longTermLean": 0.706,
+        "components": {
+          "trend": 0.539,
+          "momentum": 0.233,
+          "meanReversion": -0.02,
+          "fundamentals": 0.471,
+          "health": 0.517,
+          "researchGrade": 0.354,
+          "peerGrade": 0.261,
+          "crossAsset": 0.516,
+          "optionsMarket": 0.154,
+          "pattern": 0.336,
+          "catalyst": 0.375,
+          "credit": 0.07,
+          "management": -0.15
+        },
+        "signalBasis": "z192",
+        "etp": null,
+        "topDrivers": [
+          {
+            "signal": "trend",
+            "value": 0.539
+          },
+          {
+            "signal": "health",
+            "value": 0.517
+          },
+          {
+            "signal": "crossAsset",
+            "value": 0.516
+          },
+          {
+            "signal": "fundamentals",
+            "value": 0.471
+          },
+          {
+            "signal": "catalyst",
+            "value": 0.375
+          },
+          {
+            "signal": "researchGrade",
+            "value": 0.354
+          },
+          {
+            "signal": "pattern",
+            "value": 0.336
+          }
+        ],
+        "signalsThatHelped": [
+          "trend",
+          "health",
+          "crossAsset",
+          "fundamentals",
+          "catalyst",
+          "researchGrade",
+          "pattern"
+        ],
+        "rationale": [
+          "CORE · conf 0.79 · score 0.31. Triggers: trend +0.54, health +0.52, crossAsset +0.52, fundamentals +0.47, catalyst +0.38, researchGrade +0.35, pattern +0.34",
+          "LONG horizon (~180 sessions, min hold 15): conf 0.79 on slow signals (lean 0.71) · earnings 2027-02-01 (39d, beat rate 0.875)"
+        ],
+        "cashAfter": 30228.91,
+        "placedBy": "runner",
+        "mode": "explore",
+        "entryReason": "blend",
+        "primaryTrigger": "trend",
+        "regimeContext": {
+          "regime": "neutral",
+          "quad": 4,
+          "quadOfficial": 2,
+          "certainty": 0.5,
+          "dialedIn": false,
+          "botMode": "risk-on",
+          "bondTrend": {
+            "trend": "mixed",
+            "tlt": 79.89,
+            "ma20": 80.87,
+            "ma50": 80.85,
+            "slope10Pct": -1.46,
+            "stockBondCorr60": -0.33
+          },
+          "fed": {
+            "stance": "Stable / reinvesting",
+            "monthlyPaceBn": 1,
+            "netLiquidityBn": 5890.1,
+            "netLiquidity13wBn": 26,
+            "statementTone": 1,
+            "toneChange": 0,
+            "statementDate": "2026-12-09T19:00+00:00",
+            "asOf": "2026-12-24T14:00:02+00:00"
+          },
+          "curve": {
+            "date": "2026-12-22",
+            "y2": 4.85,
+            "y10": 5.02,
+            "s2s10": 17,
+            "s3m10y": 57,
+            "real10": 2.86,
+            "be10": 2.16,
+            "be5": 2.16,
+            "fwd5y5y": 2.16,
+            "move1m": {
+              "label": "bear flattener",
+              "d2": 22,
+              "d10": 10,
+              "vs": "2026-11-20"
+            }
+          },
+          "credit": {
+            "date": "2026-12-22",
+            "hyOas": 358,
+            "hy1m": -18,
+            "cccOas": 1341,
+            "cccMinusBb": 1130,
+            "igOas": 97,
+            "band": "normal"
+          },
+          "labor": {
+            "pctCutting": 34.3,
+            "pctGrowing": 37.1,
+            "aggregateYoY": -0.79,
+            "medianYoY": 0,
+            "companies": 760,
+            "read": "spreading",
+            "asOf": "2026-12-24T11:56:22Z"
+          },
+          "dataHealth": {
+            "asOf": "2026-12-24T14:49:00Z",
+            "botInputsDown": [],
+            "summary": {
+              "ok": 44,
+              "stale": 0,
+              "missing": 0,
+              "notDue": 0,
+              "unknown": 0
+            }
+          },
+          "volatility": {
+            "vix": 15.68,
+            "vix3m": 19.16,
+            "vixTo3m": 0.818,
+            "structure": "contango",
+            "vixPctile1y": 19,
+            "skew": 154.8,
+            "skewPctile1y": 95,
+            "date": "2026-12-23"
+          }
+        },
+        "horizonClass": "long",
+        "horizonReason": "conf 0.79 on slow signals (lean 0.71)",
+        "steered": false,
+        "explore": false,
+        "horizonDaysPlanned": 180,
+        "minHoldDays": 15,
+        "plannedExitBy": "2027-09-02",
+        "catalyst": {
+          "type": "earnings",
+          "date": "2027-02-01",
+          "days": 39,
+          "time": "AMC",
+          "est": 0.5336,
+          "beatRate": 0.875,
+          "avgSurprise": 14.53,
+          "n": 8
+        },
+        "risk": {
+          "riskPct": 0.209,
+          "sizedBy": "risk budget · warning x0.90 (risk 51 (moderate) · lab: X3de4f621, X33777d05, X52c49700 on) · trends x0.90 (S&P 500 sell-off, 3 of 7 · a prior - the record: not yet)",
+          "effStopPct": 25,
+          "dailyVolPct": 3.6,
+          "beta": 1.64,
+          "throttle": 0.5
+        },
+        "headcount": {
+          "employees": 4429,
+          "yoyPct": 12.53,
+          "fromPeakPct": 0,
+          "date": "2025-12-31",
+          "scale": "mid (1k-10k)"
+        },
+        "filings": {
+          "red30": [],
+          "caution30": [],
+          "events30": 0,
+          "insiderNet90": -90999801,
+          "insiderBuyers90": 0,
+          "insiderSellers90": 7,
+          "clusterBuy": false,
+          "shortVol5d": 59,
+          "shortVolZ": -0.21,
+          "shortInterestChgPct": -2.3,
+          "daysToCover": 2.35
+        },
+        "valuation": {
+          "sector": "Technology",
+          "note": null,
+          "asFiled": {
+            "pe": "verified",
+            "ps": "verified",
+            "pb": "verified"
+          },
+          "pe": 139.97,
+          "peMedian": 25.82,
+          "ps": 68.95,
+          "psMedian": 2.96,
+          "pb": 44.75,
+          "pbMedian": 3.35,
+          "evEbitda": 146.72,
+          "evEbitdaMedian": 15.23,
+          "points": 19.2
+        },
+        "liquidity": {
+          "dv20": 3668000000,
+          "pctOfDay": 0,
+          "a63": 22359302
+        },
+        "creditAtEntry": {
+          "r": "A",
+          "n": 6,
+          "o": "stable",
+          "sig": 0.07,
+          "tr": -0.061,
+          "src": "model",
+          "k": "co",
+          "asOf": "2026-12-23",
+          "stale": false
+        },
+        "warningAtEntry": {
+          "risk": 51.1,
+          "level": "moderate",
+          "regime": "late cycle (debt-fuelled)",
+          "fund": 57.8,
+          "mkt": 36,
+          "frag": 84.1,
+          "growth": 56.7,
+          "blind": false,
+          "exposure": 0,
+          "why": null,
+          "asOf": "2026-12-24",
+          "stale": false,
+          "labOn": [
+            "X3de4f621",
+            "X33777d05",
+            "X52c49700"
+          ]
+        },
+        "ipoAtEntry": null,
+        "trendsAtEntry": {
+          "state": "sell-off",
+          "overlay": null,
+          "label": "sell-off",
+          "on": 3,
+          "of": 7,
+          "spxChg": 0.328,
+          "spxFinal": false,
+          "gap": 0.243,
+          "fromOpen": 0.085,
+          "run": 1,
+          "runThrough": "2026-12-23",
+          "runNow": 2,
+          "dd52": -5.32,
+          "vix": 15.41,
+          "pctUp": 82.6,
+          "ew": 0.382,
+          "cw": 0.512,
+          "date": "2026-12-24",
+          "etTime": "09:33",
+          "session": "intraday",
+          "stale": false,
+          "flows": {
+            "label": null,
+            "z": {
+              "si": 0,
+              "mom": -0.03,
+              "rev": -0.11,
+              "beta": -0.07
+            },
+            "flags": [],
+            "after": null,
+            "provisional": true,
+            "source": "tapes",
+            "reported": {
+              "settle": "2026-11-30",
+              "basketChg": 1.7,
+              "universeChg": 3.33,
+              "partial": false
+            },
+            "dealer": {
+              "gex": 2305039903,
+              "flip": 732.24,
+              "flipPct": -0.88,
+              "putOIChg": 0
+            }
+          },
+          "proxy": null,
+          "atOpen": {
+            "state": "selloff",
+            "on": 3,
+            "of": 6,
+            "asOf": "2026-12-23",
+            "run": 1,
+            "dd": -5.63
+          }
+        },
+        "quantSignalsAtEntry": null,
+        "mgmtAtEntry": {
+          "score": 54,
+          "label": "watch",
+          "evidence": 125,
+          "asOf": "2026-12-24T12:35:24Z",
+          "stale": false,
+          "mode": "on"
+        },
+        "webAtEntry": {
+          "links": 1,
+          "n5": 1,
+          "sum5": 7.3,
+          "etfPct": 0.03,
+          "chains": 3,
+          "asOf": "2026-12-24T14:22:30Z"
+        },
+        "pattern": {
+          "value": 0.336,
+          "calls": [
+            {
+              "template": "minervini",
+              "status": "open",
+              "identDate": "2026-12-23",
+              "trust": 0.56,
+              "value": 0.336,
+              "trustFrom": "all",
+              "volConfirmed": null
+            }
+          ],
+          "scanAsOf": "2026-12-23"
+        },
+        "entryAt": "2026-12-24T15:05:00+00:00",
+        "entryQuoteAt": "2026-12-24T15:00:06+00:00",
+        "entrySession": "early close (1:00 pm ET)",
+        "updatedAt": "2026-12-24T15:07:29+00:00",
+        "lastMarketCap": 500982726356,
+        "lastPrice": 207.92,
+        "lastPriceLocal": 207.92,
+        "scoreNow": 0.31,
+        "lastReview": {
+          "at": "2026-12-24",
+          "decision": "hold",
+          "reason": "minimum hold (0/15 sessions) - only a −25% move closes it · credit A",
+          "price": 207.92,
+          "returnPct": -0.3,
+          "daysHeld": 0,
+          "horizonClass": "long",
+          "scoreNow": 0.30970131408846935,
+          "markSource": null,
+          "catalyst": {
+            "date": "2027-02-01",
+            "days": 39,
+            "time": "AMC"
+          }
+        },
+        "reviews": [
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (0/15 sessions) - only a −25% move closes it · credit A",
+            "price": 207.92,
+            "returnPct": -0.3,
+            "daysHeld": 0,
+            "horizonClass": "long",
+            "scoreNow": 0.30970131408846935,
+            "markSource": null,
+            "catalyst": {
+              "date": "2027-02-01",
+              "days": 39,
+              "time": "AMC"
+            }
+          }
+        ],
+        "_fromRepo": true,
+        "_runnerSynced": true
+      },
+      {
+        "id": "ZSL-2026-12-24-runner-1798124849",
+        "ticker": "ZSL",
+        "name": "ProShares UltraShort Silver",
+        "sector": "Unknown",
+        "direction": "long",
+        "instrument": "shares",
+        "style": "momentum",
+        "horizonType": "swing",
+        "horizonDays": 10,
+        "entryDate": "2026-12-24",
+        "exitDate": null,
+        "entryPrice": 48.43,
+        "exitPrice": null,
+        "peakPrice": 48.72,
+        "priceBasis": "USD",
+        "currency": "USD",
+        "entryPriceLocal": 48.43,
+        "fxAtEntry": 1,
+        "shares": 32.1621,
+        "notional": 1557.61,
+        "dollars": 1557.61,
+        "allocationPct": 1.46,
+        "leverage": 1,
+        "hedge": false,
+        "stopPrice": 45.0399,
+        "targetPrice": 54.2416,
+        "trimTier": 0,
+        "trims": [],
+        "fees": 0.78,
+        "realizedPL": 0,
+        "pnl": 6.43,
+        "returnPct": 0,
+        "won": false,
+        "exitReason": "open",
+        "status": "open",
+        "conviction": 0.36,
+        "confidence": 0.618,
+        "longTermLean": 0,
+        "components": {
+          "trend": 1,
+          "momentum": 0.995,
+          "meanReversion": 0,
+          "optionsIV": -1
+        },
+        "signalBasis": "z192",
+        "etp": {
+          "lev": -2,
+          "underlying": "commodity",
+          "basis": "table",
+          "dragPerSession": 0.003233
+        },
+        "topDrivers": [
+          {
+            "signal": "trend",
+            "value": 1
+          },
+          {
+            "signal": "momentum",
+            "value": 0.995
+          }
+        ],
+        "signalsThatHelped": [
+          "trend",
+          "momentum"
+        ],
+        "rationale": [
+          "SWING · conf 0.62 · score 0.36. Triggers: trend +1.00, momentum +0.99",
+          "SHORT horizon (~10 sessions, min hold 2): daily-reset -2x product: short horizon, held only while its signal is >= 0.10 in its direction"
+        ],
+        "cashAfter": 28671.3,
+        "placedBy": "runner",
+        "mode": "explore",
+        "entryReason": "blend",
+        "primaryTrigger": "trend",
+        "regimeContext": {
+          "regime": "neutral",
+          "quad": 4,
+          "quadOfficial": 2,
+          "certainty": 0.5,
+          "dialedIn": false,
+          "botMode": "risk-on",
+          "bondTrend": {
+            "trend": "mixed",
+            "tlt": 79.89,
+            "ma20": 80.87,
+            "ma50": 80.85,
+            "slope10Pct": -1.46,
+            "stockBondCorr60": -0.33
+          },
+          "fed": {
+            "stance": "Stable / reinvesting",
+            "monthlyPaceBn": 1,
+            "netLiquidityBn": 5890.1,
+            "netLiquidity13wBn": 26,
+            "statementTone": 1,
+            "toneChange": 0,
+            "statementDate": "2026-12-09T19:00+00:00",
+            "asOf": "2026-12-24T14:00:02+00:00"
+          },
+          "curve": {
+            "date": "2026-12-22",
+            "y2": 4.85,
+            "y10": 5.02,
+            "s2s10": 17,
+            "s3m10y": 57,
+            "real10": 2.86,
+            "be10": 2.16,
+            "be5": 2.16,
+            "fwd5y5y": 2.16,
+            "move1m": {
+              "label": "bear flattener",
+              "d2": 22,
+              "d10": 10,
+              "vs": "2026-11-20"
+            }
+          },
+          "credit": {
+            "date": "2026-12-22",
+            "hyOas": 358,
+            "hy1m": -18,
+            "cccOas": 1341,
+            "cccMinusBb": 1130,
+            "igOas": 97,
+            "band": "normal"
+          },
+          "labor": {
+            "pctCutting": 34.3,
+            "pctGrowing": 37.1,
+            "aggregateYoY": -0.79,
+            "medianYoY": 0,
+            "companies": 760,
+            "read": "spreading",
+            "asOf": "2026-12-24T11:56:22Z"
+          },
+          "dataHealth": {
+            "asOf": "2026-12-24T14:49:00Z",
+            "botInputsDown": [],
+            "summary": {
+              "ok": 44,
+              "stale": 0,
+              "missing": 0,
+              "notDue": 0,
+              "unknown": 0
+            }
+          },
+          "volatility": {
+            "vix": 15.68,
+            "vix3m": 19.16,
+            "vixTo3m": 0.818,
+            "structure": "contango",
+            "vixPctile1y": 19,
+            "skew": 154.8,
+            "skewPctile1y": 95,
+            "date": "2026-12-23"
+          }
+        },
+        "horizonClass": "short",
+        "horizonReason": "daily-reset -2x product: short horizon, held only while its signal is >= 0.10 in its direction",
+        "steered": false,
+        "explore": false,
+        "horizonDaysPlanned": 10,
+        "minHoldDays": 2,
+        "plannedExitBy": "2027-01-07",
+        "catalyst": null,
+        "risk": {
+          "riskPct": 0.224,
+          "sizedBy": "risk budget",
+          "effStopPct": 15.36,
+          "dailyVolPct": 6.14,
+          "beta": -1.94,
+          "throttle": 0.5
+        },
+        "headcount": {
+          "employees": 957,
+          "yoyPct": 19.03,
+          "fromPeakPct": 0,
+          "date": "2025-01-01",
+          "scale": "small (<1k)"
+        },
+        "filings": {
+          "red30": [],
+          "caution30": [],
+          "events30": 0,
+          "insiderNet90": 0,
+          "insiderBuyers90": 0,
+          "insiderSellers90": 0,
+          "clusterBuy": false,
+          "shortVol5d": 39.5,
+          "shortVolZ": -0.89,
+          "shortInterestChgPct": 7.1,
+          "daysToCover": 1
+        },
+        "valuation": {
+          "sector": "Unknown",
+          "note": null,
+          "points": null
+        },
+        "liquidity": null,
+        "creditAtEntry": {
+          "r": "NR",
+          "n": null,
+          "o": "stable",
+          "sig": null,
+          "tr": null,
+          "src": "nr",
+          "k": "etp",
+          "asOf": "2026-12-23",
+          "stale": false
+        },
+        "warningAtEntry": {
+          "risk": 51.1,
+          "level": "moderate",
+          "regime": "late cycle (debt-fuelled)",
+          "fund": 57.8,
+          "mkt": 36,
+          "frag": 84.1,
+          "growth": 56.7,
+          "blind": false,
+          "exposure": 0,
+          "why": null,
+          "asOf": "2026-12-24",
+          "stale": false,
+          "labOn": [
+            "X3de4f621",
+            "X33777d05",
+            "X52c49700"
+          ]
+        },
+        "ipoAtEntry": null,
+        "trendsAtEntry": {
+          "state": "sell-off",
+          "overlay": null,
+          "label": "sell-off",
+          "on": 3,
+          "of": 7,
+          "spxChg": 0.328,
+          "spxFinal": false,
+          "gap": 0.243,
+          "fromOpen": 0.085,
+          "run": 1,
+          "runThrough": "2026-12-23",
+          "runNow": 2,
+          "dd52": -5.32,
+          "vix": 15.41,
+          "pctUp": 82.6,
+          "ew": 0.382,
+          "cw": 0.512,
+          "date": "2026-12-24",
+          "etTime": "09:33",
+          "session": "intraday",
+          "stale": false,
+          "flows": {
+            "label": null,
+            "z": {
+              "si": 0,
+              "mom": -0.03,
+              "rev": -0.11,
+              "beta": -0.07
+            },
+            "flags": [],
+            "after": null,
+            "provisional": true,
+            "source": "tapes",
+            "reported": {
+              "settle": "2026-11-30",
+              "basketChg": 1.7,
+              "universeChg": 3.33,
+              "partial": false
+            },
+            "dealer": {
+              "gex": 2305039903,
+              "flip": 732.24,
+              "flipPct": -0.88,
+              "putOIChg": 0
+            }
+          },
+          "proxy": null,
+          "atOpen": {
+            "state": "selloff",
+            "on": 3,
+            "of": 6,
+            "asOf": "2026-12-23",
+            "run": 1,
+            "dd": -5.63
+          }
+        },
+        "quantSignalsAtEntry": null,
+        "mgmtAtEntry": {
+          "score": 60,
+          "label": "steady",
+          "evidence": 1,
+          "asOf": "2026-12-24T12:35:24Z",
+          "stale": false,
+          "mode": "on"
+        },
+        "webAtEntry": {
+          "asOf": "2026-12-24T14:22:30Z"
+        },
+        "entryAt": "2026-12-24T15:05:00+00:00",
+        "entryQuoteAt": "2026-12-24T15:03:18+00:00",
+        "entrySession": "early close (1:00 pm ET)",
+        "updatedAt": "2026-12-24T15:07:29+00:00",
+        "lastMarketCap": 7968607844.25,
+        "lastPrice": 48.63,
+        "lastPriceLocal": 48.63,
+        "scoreNow": 0.36,
+        "lastReview": {
+          "at": "2026-12-24",
+          "decision": "hold",
+          "reason": "minimum hold (0/2 sessions) - only a −12% move closes it",
+          "price": 48.63,
+          "returnPct": 0.41,
+          "daysHeld": 0,
+          "horizonClass": "short",
+          "scoreNow": 0.36018850038634104,
+          "markSource": null
+        },
+        "reviews": [
+          {
+            "at": "2026-12-24",
+            "decision": "hold",
+            "reason": "minimum hold (0/2 sessions) - only a −12% move closes it",
+            "price": 48.63,
+            "returnPct": 0.41,
+            "daysHeld": 0,
+            "horizonClass": "short",
+            "scoreNow": 0.36018850038634104,
+            "markSource": null
           }
         ],
         "_fromRepo": true,
@@ -55958,7 +56822,7 @@
       },
       {
         "date": "2026-12-24",
-        "value": 92057.94
+        "value": 92326.69
       }
     ],
     "transactions": [
@@ -56001,8 +56865,8 @@
       "trendEngine": 1.067,
       "warning": 1.0166
     },
-    "runnerJournalAt": "2026-12-23T20:35:22.180134+00:00",
-    "mirroredAt": "2026-12-24T02:46:32.434Z",
+    "runnerJournalAt": "2026-12-24T17:35:20.987034+00:00",
+    "mirroredAt": "2026-12-24T17:45:05.565Z",
     "learning": {
       "closed": 114,
       "taught": 83,
@@ -56017,7 +56881,7 @@
         4
       ],
       "forcedWeight": 0.5,
-      "at": "2026-12-23T20:35:04Z",
+      "at": "2026-12-24T17:35:05Z",
       "weakest": [
         [
           "momentum",
